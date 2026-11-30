@@ -197,8 +197,8 @@ positions = {
         "discard waypoint": [20, 250-5, 350, 180, 45, 90], # new discard bath location
         "discard": [20, 250-5, 117+120, 180, 45, 90],
         
-        "2nd bath waypoint": [280+4, 240+3, 300, 180, 45, 89+2], # leave in bath
-        "2nd bath": [286+4, 247+3, 113, 180, 45, 89+2],
+        "2nd bath waypoint": [280-2, 240+3, 300, 180, 45, 89+2], # leave in bath
+        "2nd bath": [286-2, 247+3, 113, 180, 45, 89+2],
         "hover bath waypoint": [270, 225, 310, 180, 45, 90], # arm holds coupon in bath
         "hover bath": [270, 225, 170, 180, 45, 90],
         
