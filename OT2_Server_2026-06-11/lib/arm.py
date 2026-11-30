@@ -109,8 +109,8 @@ items = {
 # use "$NAME waypoint" to specify a specific position to take just before or after going to the position of $NAME
 positions = {
     "opentrons": {
-        "knife stand waypoint": [35+2, -365, 240, 180, 20, -90],
-        "knife stand": [35+2, -365, 220, 180, 20, -90],
+        "knife stand waypoint": [35+2, -365+2, 240, 180, 20, -90],
+        "knife stand": [35+2, -365+2, 220, 180, 20, -90],
         
         "knife bath waypoint": [35, -430, 240, 180, 0, -90],
         "knife bath": [35, -460, 218, 180, 20, -90],
