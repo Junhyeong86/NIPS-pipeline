@@ -176,7 +176,7 @@ positions = {
         "coupon angled waypoint": [371+4, 333+3, 350, 180, 45, 91],
         "coupon angled": [371+4, 333+3, 314, 182, 45, 91],
         "coupon flat waypoint": [380, 259, 270, 180, 0, 91],
-        "coupon flat": [380, 259, 224, 180, 0, 91],
+        "coupon flat": [380, 259, 222, 180, 0, 91],
 
         # coupon tests positions
         "coupon test 1 waypoint": [175, 260, 224, 180, 0, 91],
