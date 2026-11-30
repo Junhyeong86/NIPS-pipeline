@@ -1,0 +1,29 @@
+# Bath temperature and composition
+
+Updated 2026-11-30. The operator's corrected current bath contains 0 wt%
+casting solvent. Preserve the historical 10 wt% rows with their recorded
+composition when comparing observations.
+
+Across the 103 selected water-bath films, bath temperature correlations are
++0.047 with modulus and -0.159 with fitted pore fraction. Campaign-specific
+directions differ. These data do not provide a reliable unconditional temperature
+direction for improving both objectives. Temperature may change exchange,
+solution viscosity and solidification jointly, but those pathways remain
+hypotheses in this material/process setting.
+
+The November V1/V2 contrast also changes prebath wait, so it cannot isolate bath
+temperature. The 10 wt% V3 recast series contains five independently made films
+but only one passing archived punch in total. None meets the two-passing-punch
+sensitivity used in this restart. A bath improvement cannot be inferred from
+that series. Its unusable outcomes warrant recording and an examination of
+fit/film quality when that bath context becomes relevant.
+
+The next temperature comparison should hold polymer concentration, stock,
+casting, nitrogen, exposure time and bath residence fixed. Evaluate both modulus
+and compression-estimated pore fraction. An apparent improvement in one with
+loss of the other establishes a tradeoff to investigate. Revisit the explanation
+when a controlled contrast repeatedly disagrees with its prospective expectation.
+
+Sources and processing limits are in the
+[inquiry](../../results/begins_2026-11-30/mas/rounds/restart/attempt-1/inquiry.md)
+and [recast summary](../../results/begins_2026-11-30/mas/rounds/restart/attempt-1/artifacts/evidence_summary.json).

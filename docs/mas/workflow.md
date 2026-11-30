@@ -1,5 +1,11 @@
 # Dynamic experiment MAS: target inquiry and production boundary
 
+For the current file-based dynamic mode, use the
+[Polysulfone/PolarClean restart guide](polysulfone-polarclean-resume.md).
+The scientific inquiry and review guidance below remains applicable. The SDK
+runtime, private-index publication, native receipts and queue APIs described
+below record the earlier implementation.
+
 ## Scope and activation
 
 This workflow governs an explicitly invoked experiment campaign main and its

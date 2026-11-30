@@ -40,7 +40,8 @@ Historical bath correction (operator confirmed 2026-10-23): all recorded histori
 NIPS baths contained **0 wt% solvent**. Warm-start exports and historical campaign
 CSV rows now explicitly record `nips_bath_solvent=none` and
 `nips_bath_solvent_wt_percent=0.0`, with a `bath_context_source` provenance column.
-This is separate from the current **10 wt% PolarClean** bath used for future runs.
+The earlier 10 wt% PolarClean bath was a separate operator setting. For the
+2026-11-30 restart the operator confirmed **0 wt%** casting solvent in the bath.
 The fixed condition list in `historical_zero_bath_conditions.json` limits the
 backfill to confirmed history; future/unlisted conditions do not default to zero,
 and explicit nonzero records are preserved. The exporter preserves the notebook's
@@ -51,6 +52,9 @@ This does not recompute fits, change measurements, or regenerate LLM suggestions
 The current Polysulfone selection includes the August 21/22, September 21/25,
 and October 15 source campaigns and the notebook's manual sample exclusion.
 The Primospire selection includes September 10, September 30, and October 30.
+The November 16 Polysulfone recasts remain in their separate result directories
+and are outside this export. The [restart guide](../../docs/mas/polysulfone-polarclean-resume.md)
+explains how their findings enter the campaign guidance alongside this history.
 Unknown property measurements remain unknown when the notebook retains the row.
 
 In `src/pipeline/run_loop.py`, set:

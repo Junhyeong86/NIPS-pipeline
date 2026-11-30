@@ -4,6 +4,9 @@ This section preserves the previous scientific workflow and SDK integration
 as historical reference. See [Dynamic active learning](../../README.md#dynamic-active-learning)
 for the current `run_loop` mode and Codex CLI prompt editing.
 
+The [Polysulfone/PolarClean restart guide](polysulfone-polarclean-resume.md)
+binds the 2026-11-30 campaign, evidence and current operator settings.
+
 Start here for the scientific agent contracts and shared material/process
 knowledge. The revised contracts have received independent development review;
 actual MAS testing, observed-defect repair and re-evaluation are now requested.
@@ -106,5 +109,5 @@ uses the external pinned shared source, STANDARD_CONTROLLER_WRITER and ordinary
 explicit-file Git. The [earlier Harness](../../harnessing/2026-10-29-mas-agent-contract-redesign/README.md)
 retains historical scientific-contract work. Scientific roles do not inherit
 repository Writer ownership or physical execution authority. Preserve measurements,
-operator settings and non-MAS single/double/explore/double_explore routes. The
-default remains double_explore; reading docs does not switch modes or start work.
+operator settings and single/double/explore/double_explore routes. The
+2026-11-30 configuration selects the file-based dynamic mode in the restart guide.

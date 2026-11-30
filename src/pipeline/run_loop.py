@@ -51,8 +51,8 @@ from camera_recording import control_recording, recording_port
 
 # Semi-batch material choices. Recorded with every condition and provided to LLM_AL as context,
 # but never selected or changed by the model.
-POLYMER_TYPE = "Primospire"  # Set before starting the campaign.
-SOLVENT_TYPE = "NMP"  # Base casting solvent identity.
+POLYMER_TYPE = "Polysulfone"  # Operator-confirmed campaign, 2026-11-30.
+SOLVENT_TYPE = "PolarClean"  # Base casting solvent identity.
 COSOLVENT_TYPE = "none"
 NIPS_BATH_SOLVENT = "none"
 NIPS_BATH_SOLVENT_WT_PERCENT = 0.0
@@ -109,19 +109,19 @@ ITERATE_POLYMER = False
 #   "dynamic": render dynamic_prompt.jinja from the current campaign folder for each recommendation
 # Double mode needs measured pore fractions in performance reports or the LLM CSV's
 # pore_fraction_report column, with units/scale. Missing measurements remain unknown.
-LLM_AL_SEARCH_MODE = "double_explore"
+LLM_AL_SEARCH_MODE = "dynamic"
 LLM_AL_SEARCH_MODE = LLM_AL_SEARCH_MODE.strip().lower()
 llm_context.resolve_al_mode(LLM_AL_SEARCH_MODE)  # Fail early on a misspelled mode.
 # Historical context; also generates the first suggestion for a new campaign.
 # Set to None to start without historical context.
-LLM_AL_WARM_START_CSV = _REPO_ROOT / "data/warm_start/primospire_nmp.csv"
+LLM_AL_WARM_START_CSV = _REPO_ROOT / "data/warm_start/polysulfone_polarclean.csv"
 # Number of recent unique points provided as diversity context in explore,
 # double_explore, and dynamic modes. None keeps all unique points.
 LLM_AL_EXPLORATION_HISTORY_POINTS = None
 #basically if None, it'll make a new thing but it'll be put automatically in old_csv... or. possibly
 #in another csv thing so there'd be campaign csvs (like REAL campaigns) so yea
 #otherwise put the date of the campaign in YYYY-MM-DD format in a string
-CONTINUE_CAMPAIGN = "2026-10-30"  # Repeat the interrupted condition from the last saved recommendation.
+CONTINUE_CAMPAIGN = None  # New campaign on 2026-11-30. Pin this date when resuming later.
 
 
 def _campaign_date_folder_tag(continue_campaign):

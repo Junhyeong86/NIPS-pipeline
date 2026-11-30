@@ -23,6 +23,8 @@
   recommendation guidance. Read saved campaign results for later updates.
   Keep measured observations, inferred chemistry, selection limits and current
   operator settings explicit.
+- For Polysulfone/PolarClean, use `docs/mas/polysulfone-polarclean-resume.md`
+  for the current evidence set, operator confirmation and supervisor handoff.
 - Keep applicable hypotheses and evidence in `data/knowledge/<material>/`.
   Use the campaign's `mas/rounds/<operation>/attempt-<n>/inquiry.md` for the
   comparisons, remaining uncertainty and next question, and `decision.md` for

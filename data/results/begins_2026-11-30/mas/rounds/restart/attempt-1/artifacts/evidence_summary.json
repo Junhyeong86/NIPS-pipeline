@@ -1,0 +1,261 @@
+{
+  "warm_start_rows": 119,
+  "warm_start_campaigns": {
+    "2026-08-21-exploration-mode": 1,
+    "2026-08-22-exploration-mode": 27,
+    "2026-09-21": 25,
+    "2026-09-25": 12,
+    "2026-10-15": 54
+  },
+  "warm_start_bath_wt": {
+    "0.0": 103,
+    "10.0": 16
+  },
+  "recasts": [
+    {
+      "bath": "psf-water",
+      "candidate": "V1",
+      "total_films": 5,
+      "finite": {
+        "modulus_bar": {
+          "n": 5,
+          "mean": 214.39839158215403,
+          "sample_sd": 44.11640958370197,
+          "min": 148.1243322320049,
+          "max": 268.6707961314799
+        },
+        "pore_fraction": {
+          "n": 5,
+          "mean": 0.5281473051466867,
+          "sample_sd": 0.049418200908935186,
+          "min": 0.4877767341354228,
+          "max": 0.5986740390719865
+        }
+      },
+      "two_good_punches": {
+        "modulus_bar": {
+          "n": 3,
+          "mean": 215.9145130268031,
+          "sample_sd": 61.6634093242065,
+          "min": 148.1243322320049,
+          "max": 268.6707961314799
+        },
+        "pore_fraction": {
+          "n": 3,
+          "mean": 0.5180952508420081,
+          "sample_sd": 0.03782657620724732,
+          "min": 0.4954769340091415,
+          "max": 0.5617642404585379
+        }
+      }
+    },
+    {
+      "bath": "psf-water",
+      "candidate": "V2",
+      "total_films": 5,
+      "finite": {
+        "modulus_bar": {
+          "n": 5,
+          "mean": 246.69548265247514,
+          "sample_sd": 73.09292424470006,
+          "min": 158.44418577259756,
+          "max": 354.9426326247908
+        },
+        "pore_fraction": {
+          "n": 5,
+          "mean": 0.45831172722507896,
+          "sample_sd": 0.0817059806123391,
+          "min": 0.3227542241695001,
+          "max": 0.5257490868273693
+        }
+      },
+      "two_good_punches": {
+        "modulus_bar": {
+          "n": 5,
+          "mean": 246.69548265247514,
+          "sample_sd": 73.09292424470006,
+          "min": 158.44418577259756,
+          "max": 354.9426326247908
+        },
+        "pore_fraction": {
+          "n": 5,
+          "mean": 0.45831172722507896,
+          "sample_sd": 0.0817059806123391,
+          "min": 0.3227542241695001,
+          "max": 0.5257490868273693
+        }
+      }
+    },
+    {
+      "bath": "psf-water",
+      "candidate": "V4",
+      "total_films": 5,
+      "finite": {
+        "modulus_bar": {
+          "n": 4,
+          "mean": 174.8419108723155,
+          "sample_sd": 51.06238980902712,
+          "min": 131.44031431898742,
+          "max": 248.272026823484
+        },
+        "pore_fraction": {
+          "n": 4,
+          "mean": 0.5948770548212172,
+          "sample_sd": 0.037792645383231,
+          "min": 0.5420299966150861,
+          "max": 0.6275643686060579
+        }
+      },
+      "two_good_punches": {
+        "modulus_bar": {
+          "n": 4,
+          "mean": 174.8419108723155,
+          "sample_sd": 51.06238980902712,
+          "min": 131.44031431898742,
+          "max": 248.272026823484
+        },
+        "pore_fraction": {
+          "n": 4,
+          "mean": 0.5948770548212172,
+          "sample_sd": 0.037792645383231,
+          "min": 0.5420299966150861,
+          "max": 0.6275643686060579
+        }
+      }
+    },
+    {
+      "bath": "psf-water",
+      "candidate": "V5",
+      "total_films": 3,
+      "finite": {
+        "modulus_bar": {
+          "n": 3,
+          "mean": 185.85449035347156,
+          "sample_sd": 77.8866751842762,
+          "min": 120.42349916244584,
+          "max": 272.00614613177527
+        },
+        "pore_fraction": {
+          "n": 3,
+          "mean": 0.7019281063462438,
+          "sample_sd": 0.13209121318153125,
+          "min": 0.5501077000479866,
+          "max": 0.7905273509620403
+        }
+      },
+      "two_good_punches": {
+        "modulus_bar": {
+          "n": 2,
+          "mean": 196.21482264711057,
+          "sample_sd": 107.1851175822193,
+          "min": 120.42349916244584,
+          "max": 272.00614613177527
+        },
+        "pore_fraction": {
+          "n": 2,
+          "mean": 0.7778383094953724,
+          "sample_sd": 0.017945014535676387,
+          "min": 0.7651492680287044,
+          "max": 0.7905273509620403
+        }
+      }
+    },
+    {
+      "bath": "psf-bath-10wt",
+      "candidate": "V3",
+      "total_films": 5,
+      "finite": {
+        "modulus_bar": {
+          "n": 1,
+          "mean": 180.43447198089217,
+          "sample_sd": null,
+          "min": 180.43447198089217,
+          "max": 180.43447198089217
+        },
+        "pore_fraction": {
+          "n": 1,
+          "mean": 0.6780307211724645,
+          "sample_sd": null,
+          "min": 0.6780307211724645,
+          "max": 0.6780307211724645
+        }
+      },
+      "two_good_punches": {
+        "modulus_bar": {
+          "n": 0,
+          "mean": null,
+          "sample_sd": null,
+          "min": null,
+          "max": null
+        },
+        "pore_fraction": {
+          "n": 0,
+          "mean": null,
+          "sample_sd": null,
+          "min": null,
+          "max": null
+        }
+      }
+    }
+  ],
+  "same_campaign_water_single_factor_groups": {
+    "polymer_wt": [
+      [
+        "14p5-0add-10deg-cosolv-none-bathSolv-none-0wt-200s-N2-1500s",
+        "14p5-0add-10deg-cosolv-none-bathSolv-none-0wt-200s-N2-1500s_run2",
+        "14-0add-10deg-cosolv-none-bathSolv-none-0wt-200s-N2-1500s",
+        "14p5-0add-10deg-cosolv-none-bathSolv-none-0wt-200s-N2-1500s_run3",
+        "14p5-0add-10deg-cosolv-none-bathSolv-none-0wt-200s-N2-1500s_run4"
+      ],
+      [
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run2",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run3",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run4",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run5",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run6",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run7",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run8",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run9",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run10",
+        "15p5-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s"
+      ]
+    ],
+    "mixing_temp": [],
+    "bath_temp": [
+      [
+        "17-0add-20deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s",
+        "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s"
+      ],
+      [
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run2",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run3",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run4",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run5",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run6",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run7",
+        "15-0add-8deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run8",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run9",
+        "15-0add-9deg-cosolv-none-bathSolv-none-0wt-250s-N2-1600s_run10"
+      ],
+      [
+        "14p5-0add-9deg-cosolv-none-bathSolv-none-0wt-200s-N2-1600s",
+        "14p5-0add-6deg-cosolv-none-bathSolv-none-0wt-200s-N2-1600s"
+      ]
+    ],
+    "pullcast_speed": [],
+    "coupon_to_bath_wait_time": [],
+    "nips_bath_wait_time": [],
+    "nitrogen": []
+  },
+  "input_sha256": {
+    "data/warm_start/polysulfone_polarclean.csv": "5e39f9b02156f2b4e482db3bb93188d6a72b3564d250cce158f25cd9926cdab1",
+    "data/results/begins_psf-reproducibility-2026-11-16/psf-water/reproduce.csv": "fa07a624ae40c660fe5f5764ec3e4f48ea2cf57f548e6865371929b5dc8421e8",
+    "data/results/begins_psf-reproducibility-2026-11-16/psf-water/reps.csv": "af3ecb75531f6767087739fac83e81d823c416d4f9ad6cfd7f1214af586e0adb",
+    "data/results/begins_psf-reproducibility-2026-11-16/psf-bath-10wt/reproduce.csv": "599329ffa2e15dc625153b145125d7ef5131ef6a4d6049dbcd7ffa20b424484e",
+    "data/results/begins_psf-reproducibility-2026-11-16/psf-bath-10wt/reps.csv": "bb57eb92940c73c0ee6f7bc9b2dd3b70f46c51926c015a52c56bafbd8e78ab94"
+  },
+  "method": "Pearson correlations are descriptive selected-history associations. Recast means and sample SD use one selected reproduce.csv row per film. Two-good-punch sensitivity uses archived reps.csv Good Fit=True, without new manual position acceptance. No refitting, imputation or data writes."
+}

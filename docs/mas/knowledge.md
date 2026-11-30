@@ -1,5 +1,10 @@
 # Shared material and process knowledge
 
+For the current CLI campaign, the supervisor maintains these topic documents
+and their linked inquiry and decision records, then updates the campaign Jinja.
+See the [restart guide](polysulfone-polarclean-resume.md). References below to
+SDK checkpoints and Python publication preserve the earlier runtime's history.
+
 Use the [workflow](workflow.md) for inquiry and
 [source/output bindings](workflow.md#source-and-output-bindings), and the
 [data contract](data-contract.md) for original evidence and measurement meaning.

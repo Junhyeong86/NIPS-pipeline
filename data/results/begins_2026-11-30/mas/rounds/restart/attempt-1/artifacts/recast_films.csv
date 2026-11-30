@@ -1,0 +1,24 @@
+bath,candidate,name,good_fit_punches,total_punches,modulus_bar,pore_fraction,cv,discard_reasons
+psf-water,V1,psf-reproducibility-2026-11-16_psf-water_V1_rep1,2,2,230.9484107169245,0.4954769340091415,0.1061650600723076,
+psf-water,V1,psf-reproducibility-2026-11-16_psf-water_V1_rep2,1,2,203.09540557700245,0.4877767341354228,,"1 failed due to plateau slope >= elastic modulus, no real transition"
+psf-water,V1,psf-reproducibility-2026-11-16_psf-water_V1_rep3,1,2,221.1530132533584,0.5986740390719865,,"1 failed due to plateau slope >= elastic modulus, no real transition"
+psf-water,V2,psf-reproducibility-2026-11-16_psf-water_V2_rep1,2,2,256.0428489048994,0.5059986480175949,0.1733833483007391,
+psf-water,V2,psf-reproducibility-2026-11-16_psf-water_V2_rep2,2,2,206.0750781733555,0.4430623390887272,0.0665456390779494,
+psf-water,V2,psf-reproducibility-2026-11-16_psf-water_V2_rep3,2,2,158.44418577259756,0.5257490868273693,0.0690097214232424,
+psf-water,V4,psf-reproducibility-2026-11-16_psf-water_V4_rep1,2,2,152.91510972925334,0.5420299966150861,0.099122144341703,
+psf-water,V4,psf-reproducibility-2026-11-16_psf-water_V4_rep2,2,2,131.44031431898742,0.6154538895475437,0.0796494940005714,
+psf-water,V4,psf-reproducibility-2026-11-16_psf-water_V4_rep3,2,2,166.74019261753728,0.594459964516181,0.1077926918204449,
+psf-water,V5,psf-reproducibility-2026-11-16_psf-water_V5_rep1,1,2,165.13382576619355,0.5501077000479866,,"1 failed due to plateau slope >= elastic modulus, no real transition"
+psf-water,V5,psf-reproducibility-2026-11-16_psf-water_V5_rep2,2,2,272.00614613177527,0.7905273509620403,0.1028538621252739,
+psf-water,V5,psf-reproducibility-2026-11-16_psf-water_V5_rep3,2,2,120.42349916244584,0.7651492680287044,0.3498143455386985,
+psf-water,V1,psf-reproducibility-2026-11-16_psf-water_V1_rep4,2,2,148.1243322320049,0.497044578058345,0.0545572298124072,
+psf-water,V1,psf-reproducibility-2026-11-16_psf-water_V1_rep5,2,2,268.6707961314799,0.5617642404585379,0.102749036850499,
+psf-water,V2,psf-reproducibility-2026-11-16_psf-water_V2_rep4,2,2,354.9426326247908,0.3227542241695001,0.0482142791476736,
+psf-water,V2,psf-reproducibility-2026-11-16_psf-water_V2_rep5,2,2,257.9726677867324,0.4939943380222032,0.1298800160141993,
+psf-water,V4,psf-reproducibility-2026-11-16_psf-water_V4_rep4,2,2,248.272026823484,0.6275643686060579,0.0584237649472241,
+psf-water,V4,psf-reproducibility-2026-11-16_psf-water_V4_rep5,0,2,,,,"1 failed due to poor plateau fit (early); 1 failed due to plateau slope >= elastic modulus, no real transition"
+psf-bath-10wt,V3,psf-reproducibility-2026-11-16_psf-bath-10wt_V3_rep1,1,2,180.43447198089217,0.6780307211724645,,"1 failed due to plateau slope >= elastic modulus, no real transition"
+psf-bath-10wt,V3,psf-reproducibility-2026-11-16_psf-bath-10wt_V3_rep2,0,2,,,,"1 failed due to plateau slope >= elastic modulus, no real transition; 1 failed due to poor plateau fit (early)"
+psf-bath-10wt,V3,psf-reproducibility-2026-11-16_psf-bath-10wt_V3_rep3,0,2,,,,2 failed due to insufficient data to fit
+psf-bath-10wt,V3,psf-reproducibility-2026-11-16_psf-bath-10wt_V3_rep4,0,2,,,,2 failed due to insufficient data to fit
+psf-bath-10wt,V3,psf-reproducibility-2026-11-16_psf-bath-10wt_V3_rep5,0,2,,,,1 failed due to poor plateau fit (early); 1 failed due to insufficient data to fit

@@ -252,12 +252,13 @@ belong in scientific hypothesis/variable coverage and may motivate next-batch
 operator comparisons. Use the case's explicit current context. Do not fill old rows from current defaults or infer installed stocks
 from historical maximum concentrations.
 
-[run_loop.py](../../src/pipeline/run_loop.py) currently records Polysulfone,
-PolarClean, no cosolvent, a PolarClean 10 wt% bath and additive lock 0. This is a
-source snapshot, not evidence of current physical bottles. October example rows
-record a historical 0 wt% bath with operator-confirmation provenance; do not
-overwrite that history with today's source setting. Request operator clarification
-through main if current case context is absent or inconsistent.
+[run_loop.py](../../src/pipeline/run_loop.py) is prepared for the 2026-11-30
+Polysulfone/PolarClean campaign with no cosolvent, stock 17 wt%, bath solvent
+0 wt% and additive lock 0, following the operator's latest confirmation.
+The earlier 10 wt% source snapshot is historical. Keep each historical row's
+recorded bath composition. The [restart guide](polysulfone-polarclean-resume.md)
+records the current binding and its provenance. Request operator clarification
+through main if a later case's current context is absent or inconsistent.
 
 [current_ranges](../../src/pipeline/activeLearning_29.py) supplies current bounds;
 [polymer_additive_bounds.py](../../src/pipeline/polymer_additive_bounds.py) derives
@@ -306,7 +307,9 @@ An operator batch is an explicitly confirmed grouping of physical work/context,
 not automatically a campaign folder or a fixed number of rows. Source
 [robot.json](../../OT2_Server_2026-06-11/robot.json) configures nine coupons/rings;
 [protocol run_test](../../OT2_Server_2026-06-11/protocol-multithreaded.py) processes
-one coupon per request and fixes second-bath residence at `60 * 45` seconds.
+one coupon per request and currently fixes second-bath residence at `60 * 30`
+seconds. Earlier documentation recorded 45 minutes. Check the mini-PC protocol
+and historical execution before claiming matched second-bath exposure.
 The request's `nips_bath_wait_time` is the first-bath time, a different quantity.
 Source capacity/constants are not evidence of current loading or completion.
 Bath composition is operator-prepared and casting additive may be locked.
@@ -324,7 +327,7 @@ grouping/context, available observations and cumulative learning, unresolved
 execution and proposed next-batch comparisons. State a fixed-setting proposal's
 scientific reason, competing prediction, controls and required operator decision;
 it is not an executable field of the next coupon. Never change locks, baths or
-protocol residence from a recommendation. Constant 45-minute data cannot establish
+protocol residence from a recommendation. Constant-residence data cannot establish
 a time effect. An offline historical summary must be labeled report-only/candidate
 and must not invent a completed physical batch.
 

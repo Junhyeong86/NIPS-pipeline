@@ -118,6 +118,8 @@ null when no match can be verified. The record is stored under `dynamic_prompt_r
 condition's `llm.csv` row for later recommendations. A regenerated recommendation
 updates that row's suggestion and prompt record together.
 
-The default remains `double_explore`. Review any existing SDK MAS decision
+The 2026-11-30 configuration selects `dynamic` for Polysulfone/PolarClean.
+Use the [restart guide](docs/mas/polysulfone-polarclean-resume.md) for confirmed
+operator settings and evidence. Review any existing SDK MAS decision
 or submission checkpoint before transitioning an old `dynamic` campaign.
 [Historical SDK workflow and records](docs/mas/README.md) remain available.
