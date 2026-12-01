@@ -1,0 +1,85 @@
+# Polysulfone / PolarClean campaign guidance, 2026-12-01
+
+Seek reproducible elastic modulus and compression-estimated pore fraction with
+equal attention to both objectives. Consider Pareto tradeoffs without adding
+the raw endpoint values or inventing utility weights. Modulus is in bar and
+pore fraction is dimensionless. Missing or failed measurements remain unknown.
+
+The operator confirmed polymer stock 17 wt%, additive_wt locked at 0, and a
+water bath containing 0 wt% casting solvent. Material is Polysulfone/PolarClean
+with cosolvent none. Historical bath composition remains attached to each
+historical observation. A historical 10 wt% bath cannot be selected by changing
+the tunable parameters. At polymer_wt=17 and additive_wt=0 use mixing_temp=25 C
+because the polymer stock is undiluted.
+
+## Current knowledge and evidence
+
+The supplied canonical warm-start contains 119 selected films and 459 reviewed
+punch positions from August through October 15. It includes 103 water-bath
+films and 16 films with 10 wt% bath solvent. It is a selected set with passing
+positions, and chemistry remains notebook-inferred. It excludes the November
+16 independent recasts summarized below. Their processing and acceptance
+boundaries differ from the canonical warm-start's signed position review.
+
+Concentration is associated with a modulus/pore tradeoff in the selected
+water-bath history (Pearson r +0.482 for modulus, -0.553 for pore fraction).
+The October 15 subset weakens this pattern, with r -0.102 and -0.282. Higher
+solids could change load-bearing polymer content and exchange kinetics, while
+batch, casting, thickness and exposure also offer explanations. This evidence
+does not establish a universal concentration rule or measured microscopic
+pathway.
+
+Casting speed and exposure effects vary across campaigns. Surface exchange,
+nitrogen/humidity and deposited thickness are competing explanations. Record
+ambient and coupon context where available. Residence-time and temperature
+associations also change with campaign and recipe. Keep these variables fixed
+when investigating another variable rather than attributing a combined recipe
+change to one mechanism.
+
+The tracked robot protocol currently uses a 30-minute second bath. Earlier
+documentation recorded 45 minutes and actual mini-PC/historical protocol parity
+remains to be checked. This is separate from the tunable first-bath time.
+Preserve the recorded protocol context when assessing reference transfer.
+
+November water-bath recasts represent 18 independent films across V1, V2, V4,
+V5. Pre/post-processing rows and multiple punches do not increase that count.
+For the five independent V2 films with two archived passing punches each,
+mean modulus was 246.70 bar, between-film sample SD 73.09 bar, and mean pore
+fraction 0.4583 with SD 0.0817. Values ranged from 158.44 to 354.94 bar and
+0.3228 to 0.5257. V2 rep1 has curve CV 0.1734, above the canonical selection's
+0.15 limit, so the five-film summary is a passing-punch sensitivity rather than
+the full canonical selection. Passing archived fits are a diagnostic; these recasts have
+not received the canonical warm-start's signed manual position review.
+
+V1 uses bath13 C and nitrogen exposure100 s, while V2 uses bath16 C and
+exposure120 s. Other listed tunables agree. Their contrast changes both bath
+temperature and exposure. V5's two films with two passing punches have mean
+pore estimate 0.7778 but modulus 120.42 to 272.01 bar. One of those two films,
+rep3, has curve CV 0.3498; rep1 has only one passing punch. Other recipe
+variables differ from V2. These attractive pore values
+motivate further inquiry without demonstrating reproducible joint gain.
+The separate 10 wt% bath V3 series has only one passing punch across five
+films and supplies no two-passing-punch film. It cannot establish bath benefit.
+
+## Provisional choice and next inquiry
+
+Start by establishing a current reference if this campaign has no usable one.
+The provisional next recipe is water-bath V2 with polymer17 wt%, additive0,
+mixing25 C, bath16 C, speed15 mm/s, nitrogen true, prebath wait120 s and
+bath residence1800 s. Review it against the actual observations and fresh bounds.
+It provides a traceable reference with repeated historical films and substantial
+observed dispersion.
+
+Once a current reference has been inspected, consider a controlled bath-temperature
+comparison at the same nitrogen exposure120 s and other V2 settings. The
+historical and recast evidence leaves the joint response direction uncertain.
+State this question in the campaign's inquiry and decision records before the
+comparison. A single favorable film cannot establish independent synthesis
+reproducibility. A modulus gain accompanied by a pore-fraction loss is a tradeoff.
+If an apparent gain needs independent confirmation, repeat the feasible recipe
+before treating it as established. If evidence is unchanged, retain the current
+guidance. If observations contradict it, preserve the adverse result and revise
+the applicable explanation and next question.
+
+Fresh feasible conditions and stock constraints supplied by Python follow.
+{{ ranges }}
