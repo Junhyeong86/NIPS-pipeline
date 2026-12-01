@@ -61,25 +61,90 @@ motivate further inquiry without demonstrating reproducible joint gain.
 The separate 10 wt% bath V3 series has only one passing punch across five
 films and supplies no two-passing-punch film. It cannot establish bath benefit.
 
+## Current December 1 campaign observations (V2 reference in progress)
+
+Two current V2 films have been completed under the same recorded settings:
+polymer_wt=17, mixing_temp=25, bath_temp=16, pullcast_speed=15 mm/s,
+nitrogen=True, coupon_to_bath_wait_time=120 s, nips_bath_wait_time=1800 s,
+additive_wt=0, water bath 0 wt% casting solvent.
+
+- run5 (completed 2026-12-01 14:12:55 EST): elastic modulus mean 430.19 bar
+  (SD 77.31, CV 0.056), pore fraction mean 0.32615 (SD 0.0256), 4 punches all
+  Good Fit=True (scores 88-96). Image: top-edge vertical coverage gap.
+  Ambient air/humidity NaN; coupon 24.44 C / 3.83%.
+- run6 (completed 2026-12-01 16:14:47 EST): elastic modulus mean 377.36 bar
+  (SD 21.80, CV 0.087), pore fraction mean 0.53703 (SD 0.0415), 6 punches all
+  Good Fit=True (scores 91-97). Image: top-edge vertical coverage gap (same
+  defect as run5). Air 24.85 C / 18.22%; coupon 24.41 C / 3.81%.
+
+run5 and run6 disagree substantially (modulus differs by 52.83 bar (~12%);
+pore fraction differs by 0.211 (~65% relative)). All punches in both films
+passed quality and Good Fit=True, so this is a real film-to-film difference
+under identical recorded settings, not a measurement failure. The shared
+top-edge vertical coverage gap indicates a consistent placement/coating issue
+rather than a per-film quality problem.
+
+Two films are not yet a stable reference: run5 is high-modulus/low-pore and
+run6 is lower-modulus/higher-pore, straddling but not converging on the
+historical V2 distribution (246.70 +/- 73.09 bar, pore 0.4583 +/- 0.0817).
+The current between-film spread is large enough that a bath-temperature
+contrast would be hard to interpret against it.
+
+## What consistent repeat results would support
+
+If a third V2 film produces modulus and pore fraction consistent with either
+run5 or run6 (or the historical range), it narrows the between-film dispersion
+and strengthens the case that V2 under the current setup/batch yields a
+reproducible but broadly distributed reference. Three independent films with
+passing fits provide a first estimate of current between-film variability and
+make a controlled bath-temperature comparison interpretable against a defined
+baseline.
+
+## When the bath-temperature comparison should follow
+
+Once a current V2 reference is inspected (ideally with at least two to three
+independent passing films so the baseline spread is known), a controlled
+bath-temperature comparison may follow at fixed nitrogen exposure 120 s and all
+other V2 settings. Historical evidence leaves the joint direction uncertain:
+water-history bath-temperature correlation is only +0.047 modulus / -0.159
+pore fraction, and local single-film contrasts are smaller than V2 between-film
+spread. Do not automatically prescribe V2 forever because it was the initial
+recipe. State the exact comparison temperature and repeat allocation
+prospectively in the campaign inquiry and decision records before submission.
+
+## What disagreement or poor measurement quality would require checking
+
+If a repeat film disagrees with both run5 and run6, or shows poor fit quality,
+curve CV above the canonical 0.15 limit, or a failed punch, check fit/curve
+inspection, film placement (top-edge gap), ambient/coupon context, stock batch,
+and mini-PC protocol parity (30-minute vs 45-minute second bath) before
+treating the V2 reference as established. A failed fit is missing evidence, not
+a zero measurement or automatic refutation.
+
+## When another independent repeat is justified
+
+Another V2 repeat is justified when the current two-film spread (53 bar
+modulus, 0.21 pore fraction) is too large to interpret a bath-temperature
+contrast. A third repeat resolves whether the disagreement is ordinary
+film-to-film variability or a systematic shift. It does not by itself establish
+synthesis reproducibility; that requires multiple independent films under
+identical recorded settings.
+
 ## Provisional choice and next inquiry
 
-Start by establishing a current reference if this campaign has no usable one.
-The provisional next recipe is water-bath V2 with polymer17 wt%, additive0,
-mixing25 C, bath16 C, speed15 mm/s, nitrogen true, prebath wait120 s and
-bath residence1800 s. Review it against the actual observations and fresh bounds.
-It provides a traceable reference with repeated historical films and substantial
-observed dispersion.
+Repeat V2 once more as a third independent film: mixing_temp=25 C (required at
+undiluted 17 wt% stock with additive_wt=0), bath_temp=16 C, polymer_wt=17,
+additive_wt=0, pullcast_speed=15 mm/s, nitrogen=True,
+coupon_to_bath_wait_time=120 s, nips_bath_wait_time=1800 s. This is a
+reproducibility check of the current reference, not an automatic indefinite
+V2 repetition.
 
-Once a current reference has been inspected, consider a controlled bath-temperature
-comparison at the same nitrogen exposure120 s and other V2 settings. The
-historical and recast evidence leaves the joint response direction uncertain.
-State this question in the campaign's inquiry and decision records before the
-comparison. A single favorable film cannot establish independent synthesis
-reproducibility. A modulus gain accompanied by a pore-fraction loss is a tradeoff.
-If an apparent gain needs independent confirmation, repeat the feasible recipe
-before treating it as established. If evidence is unchanged, retain the current
-guidance. If observations contradict it, preserve the adverse result and revise
-the applicable explanation and next question.
+If the third film converges with run5 or run6 (or the historical V2 range),
+the reference is usable and the controlled bath-temperature comparison can
+follow. If it disagrees with both, preserve the adverse result, check the
+items above, and revise the applicable explanation and next question before
+proceeding. If evidence is unchanged, retain the current guidance. If
+observations contradict it, preserve the adverse result and revise.
 
 Fresh feasible conditions and stock constraints supplied by Python follow.
 {{ ranges }}
