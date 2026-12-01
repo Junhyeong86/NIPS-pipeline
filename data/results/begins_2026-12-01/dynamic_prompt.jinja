@@ -1,4 +1,4 @@
-# Polysulfone / PolarClean campaign guidance, 2026-12-01
+﻿# Polysulfone / PolarClean campaign guidance, 2026-12-01
 
 Seek reproducible elastic modulus and compression-estimated pore fraction with
 equal attention to both objectives. Consider Pareto tradeoffs without adding
@@ -48,8 +48,8 @@ mean modulus was 246.70 bar, between-film sample SD 73.09 bar, and mean pore
 fraction 0.4583 with SD 0.0817. Values ranged from 158.44 to 354.94 bar and
 0.3228 to 0.5257. V2 rep1 has curve CV 0.1734, above the canonical selection's
 0.15 limit, so the five-film summary is a passing-punch sensitivity rather than
-the full canonical selection. Passing archived fits are a diagnostic; these recasts have
-not received the canonical warm-start's signed manual position review.
+the full canonical selection. Passing archived fits are a diagnostic; these
+recasts have not received the canonical warm-start's signed manual position review.
 
 V1 uses bath13 C and nitrogen exposure100 s, while V2 uses bath16 C and
 exposure120 s. Other listed tunables agree. Their contrast changes both bath
@@ -63,7 +63,7 @@ films and supplies no two-passing-punch film. It cannot establish bath benefit.
 
 ## Current December 1 campaign observations (V2 reference in progress)
 
-Two current V2 films have been completed under the same recorded settings:
+Three current V2 films have been completed under the same recorded settings:
 polymer_wt=17, mixing_temp=25, bath_temp=16, pullcast_speed=15 mm/s,
 nitrogen=True, coupon_to_bath_wait_time=120 s, nips_bath_wait_time=1800 s,
 additive_wt=0, water bath 0 wt% casting solvent.
@@ -76,34 +76,48 @@ additive_wt=0, water bath 0 wt% casting solvent.
   (SD 21.80, CV 0.087), pore fraction mean 0.53703 (SD 0.0415), 6 punches all
   Good Fit=True (scores 91-97). Image: top-edge vertical coverage gap (same
   defect as run5). Air 24.85 C / 18.22%; coupon 24.41 C / 3.81%.
+- run7 (completed 2026-12-01 18:22:37 EST): elastic modulus mean 365.08 bar
+  (SD 23.42, CV 0.095), pore fraction mean 0.37730 (SD 0.0556), 3 punches
+  passing Good Fit=True (scores 83-94), 1 punch discarded due to poor plateau
+  fit (early). Image: complete vertical coverage, no top-edge gap (defect
+  resolved vs run5/run6). Coupon 24.40 C / 3.78%; air data NaN.
 
-run5 and run6 disagree substantially (modulus differs by 52.83 bar (~12%);
+run5 and run6 disagreed substantially (modulus differs by 52.83 bar (~12%);
 pore fraction differs by 0.211 (~65% relative)). All punches in both films
-passed quality and Good Fit=True, so this is a real film-to-film difference
+passed quality and Good Fit=True, so this was a real film-to-film difference
 under identical recorded settings, not a measurement failure. The shared
-top-edge vertical coverage gap indicates a consistent placement/coating issue
+top-edge vertical coverage gap indicated a consistent placement/coating issue
 rather than a per-film quality problem.
 
-Two films are not yet a stable reference: run5 is high-modulus/low-pore and
-run6 is lower-modulus/higher-pore, straddling but not converging on the
-historical V2 distribution (246.70 +/- 73.09 bar, pore 0.4583 +/- 0.0817).
-The current between-film spread is large enough that a bath-temperature
-contrast would be hard to interpret against it.
+run7 partially converges: modulus 365.08 bar is close to run6 (377.36 bar,
+~3% difference), but pore fraction 0.37730 is intermediate between run5
+(0.32615) and run6 (0.53703), closer to run5. run7's discarded punch is missing
+evidence, not a zero measurement or automatic refutation. run7's image shows
+no top-edge gap, suggesting the defect may have been transient or run7-specific
+— a positive quality signal but not by itself a converged reference.
+
+Between-film spread across three films remains large:
+- Modulus range: 365-430 bar (65 bar, ~18% relative)
+- Pore fraction range: 0.326-0.537 (0.211, ~65% relative)
+
+This spread is still too large to interpret a bath-temperature contrast
+reliably, particularly for pore fraction where two of three films cluster at
+low values (0.326, 0.377) and one is high (0.537).
 
 ## What consistent repeat results would support
 
-If a third V2 film produces modulus and pore fraction consistent with either
-run5 or run6 (or the historical range), it narrows the between-film dispersion
-and strengthens the case that V2 under the current setup/batch yields a
-reproducible but broadly distributed reference. Three independent films with
-passing fits provide a first estimate of current between-film variability and
-make a controlled bath-temperature comparison interpretable against a defined
-baseline.
+If another V2 film produces modulus near 365-377 bar and pore fraction near
+0.326-0.377 (consistent with run6/run7 or run5/run7 clustering), it narrows
+the between-film dispersion and strengthens the case that V2 under the current
+setup yields a reproducible but broadly distributed reference. Four independent
+films with passing fits would provide a more stable estimate of current
+between-film variability and make a controlled bath-temperature comparison more
+interpretable.
 
 ## When the bath-temperature comparison should follow
 
-Once a current V2 reference is inspected (ideally with at least two to three
-independent passing films so the baseline spread is known), a controlled
+Once a current V2 reference is inspected with at least three to four
+independent passing films so the baseline spread is known, a controlled
 bath-temperature comparison may follow at fixed nitrogen exposure 120 s and all
 other V2 settings. Historical evidence leaves the joint direction uncertain:
 water-history bath-temperature correlation is only +0.047 modulus / -0.159
@@ -114,34 +128,36 @@ prospectively in the campaign inquiry and decision records before submission.
 
 ## What disagreement or poor measurement quality would require checking
 
-If a repeat film disagrees with both run5 and run6, or shows poor fit quality,
-curve CV above the canonical 0.15 limit, or a failed punch, check fit/curve
-inspection, film placement (top-edge gap), ambient/coupon context, stock batch,
-and mini-PC protocol parity (30-minute vs 45-minute second bath) before
-treating the V2 reference as established. A failed fit is missing evidence, not
-a zero measurement or automatic refutation.
+If a repeat film disagrees with run5, run6, and run7, or shows poor fit
+quality, curve CV above the canonical 0.15 limit, or a failed punch, check
+fit/curve inspection, film placement (top-edge gap), ambient/coupon context,
+stock batch, and mini-PC protocol parity (30-minute vs 45-minute second bath)
+before treating the V2 reference as established. A failed fit is missing
+evidence, not a zero measurement or automatic refutation.
 
 ## When another independent repeat is justified
 
-Another V2 repeat is justified when the current two-film spread (53 bar
-modulus, 0.21 pore fraction) is too large to interpret a bath-temperature
-contrast. A third repeat resolves whether the disagreement is ordinary
-film-to-film variability or a systematic shift. It does not by itself establish
-synthesis reproducibility; that requires multiple independent films under
-identical recorded settings.
+Another V2 repeat is justified when the current between-film spread is too
+large to interpret a bath-temperature contrast. Across three films, the pore
+fraction spread (0.211) is large enough that another independent V2 repeat
+would help determine whether run6's high pore fraction (0.537) is a systematic
+shift or ordinary variability, and whether run7's resolved image defect is
+reproducible. Another repeat does not by itself establish synthesis
+reproducibility; that requires multiple independent films under identical
+recorded settings.
 
 ## Provisional choice and next inquiry
 
-Repeat V2 once more as a third independent film: mixing_temp=25 C (required at
+Repeat V2 once more as a fourth independent film: mixing_temp=25 C (required at
 undiluted 17 wt% stock with additive_wt=0), bath_temp=16 C, polymer_wt=17,
 additive_wt=0, pullcast_speed=15 mm/s, nitrogen=True,
-coupon_to_bath_wait_time=120 s, nips_bath_wait_time=1800 s. This is a
-reproducibility check of the current reference, not an automatic indefinite
-V2 repetition.
+coupon_to_bath_wait_time=120 s, nips_bath_wait_time=1800 s. This narrows the
+between-film dispersion before any bath-temperature comparison.
 
-If the third film converges with run5 or run6 (or the historical V2 range),
-the reference is usable and the controlled bath-temperature comparison can
-follow. If it disagrees with both, preserve the adverse result, check the
+If the fourth film converges with run6/run7 on modulus (~365-377 bar) and with
+run5/run7 on pore fraction (~0.326-0.377), the reference is usable and the
+controlled bath-temperature comparison can follow at fixed nitrogen exposure
+120 s. If it disagrees with all three, preserve the adverse result, check the
 items above, and revise the applicable explanation and next question before
 proceeding. If evidence is unchanged, retain the current guidance. If
 observations contradict it, preserve the adverse result and revise.
