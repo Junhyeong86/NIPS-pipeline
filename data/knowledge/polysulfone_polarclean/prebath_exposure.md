@@ -1,5 +1,11 @@
 # Casting and prebath exposure
 
+Current comparison policy (2026-12-02): apply [repeatability](repeatability.md)
+when forecasting and evaluating exposure effects. Coupon RH acquisition moved
+from early N2 supply to the end of cap hover in October; historical/current RH
+values are not equivalent-time measurements. State this provenance limit before
+attributing a response shift to humidity, nitrogen or drying.
+
 Updated 2026-11-30 from the exposed historical review. The current additive
 concentration is locked at zero. Casting speed, nitrogen state and the time
 between casting and immersion remain coupled candidate variables.

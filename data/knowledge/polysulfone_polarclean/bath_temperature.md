@@ -1,5 +1,11 @@
 # Bath temperature and composition
 
+Current comparison policy (2026-12-02): use the dated V2 baseline and prospective
+effect/variance rules in [repeatability](repeatability.md). Six current films
+supply a provisional reference for a controlled temperature contrast; a broad
+pore range alone is not a requirement for another unspecified V2 repeat.
+Record the expected two-objective change and independent-film assessment plan.
+
 Updated 2026-11-30. The operator's corrected current bath contains 0 wt%
 casting solvent. Preserve the historical 10 wt% rows with their recorded
 composition when comparing observations.

@@ -1,5 +1,31 @@
 # Polysulfone / PolarClean campaign restart
 
+## Current scientific judgment, 2026-12-02
+
+The active campaign is `data/results/begins_2026-12-01/`. Its six saved V2 films
+(run5-run10 in the dated evidence snapshot) supply a provisional current-setup
+reference. Use [repeatability and prospective effect assessment](../../data/knowledge/polysulfone_polarclean/repeatability.md),
+the current [inquiry](../../data/results/begins_2026-12-01/mas/rounds/v2-repeatability/attempt-1/inquiry.md)
+and [decision](../../data/results/begins_2026-12-01/mas/rounds/v2-repeatability/attempt-1/decision.md).
+The [active campaign Jinja](../../data/results/begins_2026-12-01/dynamic_prompt.jinja)
+carries the same reference-spread policy directly into future recommendations.
+Read any subsequently completed films before adopting a later recommendation.
+
+The between-film spread combines fabrication and measurement variability; it
+is not pure instrument error or a fixed +/-SD acceptance band. State expected
+effect size/direction, independent-repeat allocation and support/contradiction/
+inconclusive criteria for new hypotheses. Retain the all-film and numeric-quality
+summaries, run6's high-pore observation and run8's quality caveat. For every
+condition, allocate repeats by their decision value relative to testing another
+condition. State the question, plausible outcomes, resulting next choices and
+stopping rule. Reproducibility is assessed during exploration and targeted
+confirmation, not a fixed-repeat readiness gate. Provisional findings may remain
+uncertain while informative contrasts are run; six V2 films are not a default
+repeat allocation. This update supersedes
+the reference-only scientific judgment in the November30 preparation below,
+which remains historical. It does not change saved suggestions, checkpoints,
+physical journals, stock settings or operator control of server startup.
+
 Prepared on 2026-11-30 for `data/results/begins_2026-11-30/`. The campaign
 supervisor maintains the scientific records and the Jinja guidance while Python
 assembles observations, requests conditions from OpenRouter and manages the

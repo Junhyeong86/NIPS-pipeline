@@ -1,5 +1,7 @@
 # Provisional restart decision, 2026-12-01
 
+> Superseded current judgment, 2026-12-02: see the [V2 repeatability decision](../../v2-repeatability/attempt-1/decision.md). The earlier observations, repeat rationale and operational notes below are preserved as history; they do not describe current execution state or impose a new repeat requirement.
+
 Prepared 2026-12-01 from the exposed V2 reference inquiry and operator confirmation.
 The scientific priority is a current-batch V2 reference, followed by a controlled
 bath-temperature question with nitrogen exposure fixed at 120 s. The objective

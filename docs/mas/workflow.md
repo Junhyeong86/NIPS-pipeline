@@ -119,6 +119,25 @@ Neither generative reuse of those data nor another review is independent
 confirmation. Retain original meanings, origins and contrary evidence. Main then
 publishes accepted changes, selects a test and obtains design/review.
 
+## Allocate repeats by decision value
+
+Apply this principle to every material and condition. Assess reproducibility
+throughout exploration and targeted confirmation; do not make a fixed number
+of clean same-condition films, a precise mean/SD, or a narrowing observed range
+a prerequisite for exploring another condition. Exploratory findings may remain
+provisional while informative contrasts are run.
+
+Before choosing a repeat, record the unresolved question, plausible outcomes,
+how those outcomes would change the next experiment or conclusion, and a stopping
+rule. Compare its information and decision value with testing another condition
+under the available experiment budget. Target independent confirmation to
+promising improvements, consequential surprises and justified reference-drift
+checks. Deprioritize repeats whose plausible outcomes would not change the next
+choice. Repeating a recipe improves estimates of its mean and variability; it
+does not itself reduce intrinsic manufacturing variation. More punch positions
+are not independent synthesis repeats. Preserve quality failures and uncertainty
+and state what would trigger later confirmation of a provisional finding.
+
 ## When main splits and rejoins inquiry
 
 Main checks routing at the initial handoff and again after each substantive draft

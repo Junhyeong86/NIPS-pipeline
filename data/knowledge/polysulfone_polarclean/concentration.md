@@ -1,5 +1,10 @@
 # Polysulfone / PolarClean concentration
 
+Current comparison policy (2026-12-02): the current V2 baseline is documented in
+[repeatability](repeatability.md). The November spread below is historical;
+compare new concentration hypotheses with the appropriate current cohort, state
+expected effect sizes and repeat criteria, and record dilution/mixing changes.
+
 Updated 2026-11-30 from an exposed retrospective review. The current operator
 setting is 17 wt% polymer stock, zero additive and a water bath containing
 0 wt% casting solvent. These settings bound the current experiment choices.

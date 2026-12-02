@@ -1,0 +1,34 @@
+{
+  "input_sha256": {
+    "data/results/begins_2026-09-25/llm.csv": "4b052ce4c0babe8aa5d34a905e70528ffcef4b27f5307790cc280388bdf5b429",
+    "data/results/begins_2026-09-25/reps.csv": "d70108266e5845b6409f916a7a0c8b81e375042b73a6a645c42270cb1d66f409",
+    "data/results/begins_2026-09-25/agg.csv": "9a4ad25ea9a2ae9822cba5eebf58e17110e6518b60cb3cacdbf4f68042245fcd",
+    "data/results/begins_psf-reproducibility-2026-11-16/psf-water/reproduce.csv": "fa07a624ae40c660fe5f5764ec3e4f48ea2cf57f548e6865371929b5dc8421e8",
+    "data/results/begins_psf-reproducibility-2026-11-16/psf-water/reps.csv": "af3ecb75531f6767087739fac83e81d823c416d4f9ad6cfd7f1214af586e0adb",
+    "data/results/begins_psf-reproducibility-2026-11-16/psf-water/agg.csv": "e166b390a2e61b5bfe5f7416af27c58b3f003536e7f81ad7a868ca515a950681",
+    "mini-pc:data/results/begins_2026-12-01/llm.csv": "9f499b056ddd30300da591ab0f17994d7f6a669485f83ac9cf332c1b8dafa3c3",
+    "mini-pc:data/results/begins_2026-12-01/reps.csv": "07ac9f4419888c5a7e348f6b27a267d5cb0dcb213e63f1fd9b780170846d28de",
+    "mini-pc:data/results/begins_2026-12-01/agg.csv": "48a3807a13c718ebac03943424b4370923075f33caf1dd57c2ee24b6283524fa"
+  },
+  "method": "Equal film weights; archived selected film means; ddof=1 between films. Paired position means independently reconciled. No refits, imputation or source edits.",
+  "scope": "All exact eight-control matches with Polysulfone/PolarClean, no cosolvent, water bath 0 wt%; 4 September + 5 November + 6 current.",
+  "numeric_screen": "At least 2 archived Good Fit=True finite positive-E and pore [0,1] positions; pre-discard curve CV <=0.15. This is NOT canonical manual acceptance.",
+  "independent_unit": "One physical film, not one punch, processing variant, or CSV export.",
+  "current_origin": "C:/Users/opentrons/Documents/Auto-Membranes/data/results/begins_2026-12-01. Retrieved read-only as base64 of raw bytes via SSH on 2026-12-02.",
+  "limitations": [
+    "Recipe equality does not prove protocol, batch, calibration or environment equality.",
+    "September code recorded second bath 10 min; November/current code 30 min. Historical execution revisions not bound to each measurement.",
+    "Coupon RH sampling moved from early N2 supply to end of cap hover in October; RH values are not directly exchangeable.",
+    "November first 3 V2 films use test 2/4; last 2 use test 1/3. Current location mapping raw JSON retrieval unavailable; four positions per film verified in reps.",
+    "Toe correction occurs on detected subsets; both corrected and unsubtracted pore estimates included.",
+    "Archived post-discard Thickness and Strain at 50 bar retain all measured positions; other fit endpoints use passing fits. Paired-only metrics are separate columns.",
+    "No raw-curve refitting or new manual curve/image acceptance performed. No independent porosimetry.",
+    "Temperature, RH, formulation labels and automatic fit acceptance do not establish cause of observed differences."
+  ],
+  "retained_current_snapshots": {
+    "current-reps.csv": "07ac9f4419888c5a7e348f6b27a267d5cb0dcb213e63f1fd9b780170846d28de",
+    "current-agg.csv": "48a3807a13c718ebac03943424b4370923075f33caf1dd57c2ee24b6283524fa"
+  },
+  "supersession": "Frozen through six current films, run5-run10; update when newly completed independent films or protocol/quality judgments change. Subsequent source changes do not rewrite this snapshot.",
+  "previous_template_sha256": "f2ea66407ae29a72fbbc0cc3ddb9051a0a3b6162b6b9bb699b9be16f3c89ed9b"
+}

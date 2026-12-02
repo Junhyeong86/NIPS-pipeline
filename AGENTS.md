@@ -18,6 +18,14 @@
 - Preserve pre-existing uncommitted implementation. Report actual validation
   results and remaining limitations; plans and mocked tests do not establish
   live SDK, sandbox, provider or physical readiness.
+- During scientific exploration, allocate same-condition repeats by their
+  decision value relative to testing another condition. State the unresolved
+  question, plausible outcomes, how they change the next choice and a stopping
+  rule. Assess reproducibility throughout exploration and targeted confirmation;
+  do not require a fixed clean-film count or precise mean/SD at every recipe
+  before exploring. Provisional findings may remain uncertain. Target repeats
+  to promising gains, consequential surprises or justified drift checks;
+  repeating a recipe does not itself reduce manufacturing variability.
 - For a `dynamic` campaign, Codex CLI reads the campaign's configured warm-start
   CSV and its companion metadata when available before drafting its first
   recommendation guidance. Read saved campaign results for later updates.

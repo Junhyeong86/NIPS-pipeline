@@ -1,5 +1,7 @@
 # Polysulfone / PolarClean V2 reference inquiry, 2026-12-01
 
+> Superseded current judgment, 2026-12-02: see the [V2 repeatability inquiry](../../v2-repeatability/attempt-1/inquiry.md). The earlier observations, repeat rationale and operational notes below are preserved as history; they do not describe current execution state or impose a new repeat requirement.
+
 This inquiry documents the evidence for establishing a current V2 reference under
 the December 1 campaign and the question that follows it. Operator binding:
 Polysulfone in PolarClean, polymer stock 17 wt%, additive locked to 0 wt%,

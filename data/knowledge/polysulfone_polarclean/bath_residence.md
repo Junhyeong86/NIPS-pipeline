@@ -1,5 +1,11 @@
 # Bath residence
 
+Current comparison policy (2026-12-02): apply the V2 between-film baseline and
+prospective effect-assessment rules in [repeatability](repeatability.md).
+Historical September code has a 10-minute second bath while November/current
+code has 30 minutes; per-film execution parity remains unverified. Separate
+this protocol constant from any first-bath residence hypothesis.
+
 Updated 2026-11-30 from the exposed restart inquiry. The current parameter
 system permits 1200 to 1800 s in the first bath. Keep bath solvent at the confirmed
 0 wt% for this campaign.
