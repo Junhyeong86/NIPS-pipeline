@@ -126,6 +126,8 @@ identical recorded settings: mixing_temp=25, bath_temp=16, pullcast_speed=15,
 nitrogen=True, coupon_to_bath_wait_time=120, nips_bath_wait_time=1800,
 polymer_wt=17, additive_wt=0. The LLM result was saved to
 data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run8.json.
-Robot preflight is failing with connection errors (WinError 10060) and retrying
-at 375-second intervals. No new film results beyond run8 have arrived since
-20:19:09 EST. Do not cancel or alter the submitted experiment.
+The Mini PC exhausted its health checks at 20:53:40 EST after five connection
+timeouts (WinError 10060). The run8 checkpoint ends at `recommendation_saved`,
+and the log confirms the Mini PC sent no experiment command for run9. Resume
+from that checkpoint with the saved V2 repeat. Run8 remains the latest measured
+film at 20:19:09 EST.

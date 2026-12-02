@@ -76,11 +76,12 @@ submission.
 
 ## Operational state
 
-OpenRouter prescribed a fourth V2 repeat (run9) at 20:26:54 EST under identical
-recorded settings. Robot preflight is failing with connection errors
-(WinError 10060) and retrying at 375-second intervals. No new film results
-beyond run8 (20:19:09 EST) have arrived. Do not cancel or alter the submitted
-experiment.
+OpenRouter recommended the next V2 repeat (run9) at 20:26:54 EST under identical
+recorded settings. The Mini PC saved the recipe and exhausted its health checks
+at 20:53:40 EST after five connection timeouts (WinError 10060). The run8
+checkpoint ends at `recommendation_saved`, and the log confirms the Mini PC
+sent no experiment command for run9. Resume from that checkpoint using the saved
+recipe. Run8 remains the latest measured film in the campaign.
 
 ## Records
 
