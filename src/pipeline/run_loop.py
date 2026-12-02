@@ -788,7 +788,10 @@ def _stop_experiment_recording(*, owner=None, params=None):
         active_owner, active_params = _active_recording
         if owner is not None and owner != active_owner:
             return
-        if params is not None and active_params != {k: v for k, v in params.items() if k != 'stock_metadata'}:
+        # The robot adds measurements such as air_data to the completion callback.
+        if params is not None and any(
+            key not in params or params[key] != value for key, value in active_params.items()
+        ):
             return
         control_recording('stop', active_owner)
         _active_recording = None
