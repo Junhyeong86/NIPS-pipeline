@@ -5,6 +5,8 @@ import json
 import socket
 import time
 import uuid
+from concurrent.futures import CancelledError
+from itertools import count
 
 BASE_URL = "http://169.254.46.48:8000"
 ATTEMPTS = 3
@@ -14,10 +16,13 @@ HEALTH_RETRY_WAIT = 375  # 5 * 60 + 4 * 375 = 1800 seconds (30 minutes).
 NETWORK_ERRORS = (urllib.error.URLError, OSError, http.client.HTTPException)
 
 
-def check_health(timeout=HEALTH_TIMEOUT, attempts=HEALTH_ATTEMPTS, expected_journal=None):
-    """Read-only preflight. No robot action is sent by this function."""
+def check_health(timeout=HEALTH_TIMEOUT, attempts=HEALTH_ATTEMPTS, expected_journal=None, *, stop_event=None):
+    """Read-only preflight. Pass attempts=None to wait through network failures indefinitely."""
     destination = f"{BASE_URL}/health"
-    for attempt in range(1, attempts + 1):
+    attempt_numbers = count(1) if attempts is None else range(1, attempts + 1)
+    for attempt in attempt_numbers:
+        if stop_event is not None and stop_event.is_set():
+            raise CancelledError('Robot health wait cancelled')
         try:
             with urllib.request.urlopen(destination, timeout=timeout) as response:
                 health = json.loads(response.read())
@@ -27,14 +32,19 @@ def check_health(timeout=HEALTH_TIMEOUT, attempts=HEALTH_ATTEMPTS, expected_jour
             uuid.UUID(health['journal_id'])
             if expected_journal and health['journal_id'] != expected_journal:
                 raise RuntimeError('Robot journal changed. Stop and inspect robot state; do not discard the checkpoint.')
+            if stop_event is not None and stop_event.is_set():
+                raise CancelledError('Robot health wait cancelled')
+            if attempt > 1:
+                print(f'[robot] destination={destination} stage=preflight connected after {attempt} attempts', flush=True)
             return health
         except urllib.error.HTTPError as exc:
             raise RuntimeError(f'Health endpoint {destination} returned HTTP {exc.code}; deploy/check the robot server.') from exc
         except NETWORK_ERRORS as exc:
-            print(f'[robot] destination={destination} stage=preflight attempt={attempt}/{attempts} error={exc}')
+            progress = str(attempt) if attempts is None else f'{attempt}/{attempts}'
+            print(f'[robot] destination={destination} stage=preflight attempt={progress} error={exc}', flush=True)
             if attempt == attempts:
                 raise RuntimeError(f'Robot preflight failed at {destination}; no POST sent by this call. Check campaign process and port 8000, then resume the same checkpoint.') from exc
-            print(f'[robot] stage=preflight retry_in={HEALTH_RETRY_WAIT}s timeout={timeout}s')
+            print(f'[robot] stage=preflight retry_in={HEALTH_RETRY_WAIT}s timeout={timeout}s', flush=True)
             time.sleep(HEALTH_RETRY_WAIT)
 
 

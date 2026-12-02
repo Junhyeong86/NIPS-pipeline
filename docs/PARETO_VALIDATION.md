@@ -224,6 +224,10 @@ changed old Newton file, extra/missing new CSV, or missing image stops progressi
 Exactly four new Newton CSVs must exist for the active sample; the runner never
 takes the last eight files or fills a missing curve from a previous experiment.
 
+Before submission, the runner waits through OT-2 connection failures until the
+read-only health check succeeds or the operator presses Ctrl+C. The wait occurs
+before video recording for the next sample begins.
+
 Ctrl+C stops the Mini PC service; it is **not a robot emergency stop** and does
 not cancel an accepted physical job. An interrupted robot job needs inspection
 before recovery. A sample times out after four hours by default; change

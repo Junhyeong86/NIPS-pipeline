@@ -204,9 +204,29 @@ class DynamicRoutingTests(unittest.TestCase):
         loop._submit_dynamic_initial(resumed)
         self.assertEqual(self.robot.call_args, first)
         self.assertEqual(self.health.call_args.kwargs["expected_journal"], first.kwargs["journal_id"])
+        self.assertIsNone(self.health.call_args.kwargs["attempts"])
         loop._submit_dynamic_initial(resumed)
         self.assertEqual(self.robot.call_count, 2)
         self.provider.assert_called_once()
+
+    def test_fixed_startup_waits_before_recording_and_submission(self):
+        with patch.multiple(loop, ITERATE_ADDITIVES=True, _active_recording=None), \
+             patch.object(loop, "_find_incomplete_condition", return_value=None), \
+             patch.object(loop, "_next_iteration_params", side_effect=lambda: dict(loop.INITIAL_PARAMS)), \
+             patch.object(loop, "recording_port", return_value=8001), \
+             patch.object(loop, "_next_condition_directory", return_value=Path("sample")), \
+             patch.object(loop, "control_recording") as record:
+            self.health.side_effect = KeyboardInterrupt
+            with self.assertRaises(KeyboardInterrupt):
+                loop._start_campaign()
+            record.assert_not_called()
+            self.robot.assert_not_called()
+
+            self.health.side_effect = None
+            loop._start_campaign()
+            self.assertIsNone(self.health.call_args.kwargs["attempts"])
+            self.assertEqual(self.robot.call_args.kwargs["journal_id"], "journal")
+            self.assertEqual(record.call_args.args[0], "start")
 
     def test_missing_or_invalid_template_stops_recommendation(self):
         with self.assertRaisesRegex(FileNotFoundError, "dynamic_prompt.jinja"):

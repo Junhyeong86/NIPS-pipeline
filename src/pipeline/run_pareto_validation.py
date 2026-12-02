@@ -451,7 +451,7 @@ class Campaign:
         self.save()
 
     def run(self):
-        health = robot.check_health(expected_journal=self.state.get('journal_id'))
+        health = robot.check_health(attempts=None, expected_journal=self.state.get('journal_id'))
         locations = [f'coupon test {n}' for n in self.args.test_locations]
         if (health.get('compression_plan_version') != 1 or health.get('request_status_version') != 1
                 or locations not in health.get('compression_row_pairs', [])):
@@ -472,6 +472,8 @@ class Campaign:
             print(f'{index + 1}/{len(self.jobs)}: {job["name"]}', flush=True)
             if job['status'] != 'collected':
                 # A restart reuses the same durable ID and original file boundary.
+                if not job.get('callback'):
+                    robot.check_health(attempts=None, expected_journal=self.state['journal_id'])
                 try:
                     if not job.get('callback'):
                         control_recording('start', job['request_id'], sample_name=job['name'])

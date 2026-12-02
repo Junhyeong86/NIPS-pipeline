@@ -17,11 +17,12 @@ robot process or repair Ethernet/DNS failures.
 `GET http://169.254.46.48:8000/health` is read-only: it does not move hardware or
 change experiment state. It identifies the server and its persistent request journal.
 It confirms the HTTP service is available, not that every hardware device is healthy.
-Windows checks it before submission, with up to five attempts (60-second network
-timeouts and 375-second waits between attempts, approximately 30 minutes if all
-five connection attempts time out). Immediate connection failures finish sooner;
-success proceeds immediately. Old servers without this endpoint are rejected;
-there is no fallback to unprotected POSTs.
+The Mini PC campaign runners check it at startup and before recording the next
+experiment. They retry transport failures until the service responds or the
+operator stops the runner with Ctrl+C. Each check uses a 60-second network timeout,
+with 375-second waits between failures. The runners continue with the saved
+experiment after recovery. HTTP errors, incompatible servers and changed journals
+stop the submission.
 
 ## Submission and duplicate protection
 
@@ -39,8 +40,9 @@ to clear an error: it is the record preventing duplicate physical experiments.
 Connection refusal/name-resolution failures are logged as `before-send`; generic
 timeouts and broken connections are conservatively `outcome-unknown`. Both get
 at most three POST attempts (30-second network timeouts, 1- and 2-second backoffs),
-with a health check before every attempt. Ambiguous retries are permitted only
-against the same verified journal and request ID. HTTP rejection is not retried.
+with a bounded health check before every attempt (up to five checks). Ambiguous
+retries require the same verified journal and request ID. An HTTP rejection stops
+submission.
 
 For next-experiment submissions from processed conditions, the Windows
 `.pipeline_state.json` stores `submission_request_id` and `submission_journal_id`

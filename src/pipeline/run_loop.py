@@ -13,6 +13,7 @@ Usage:
 
 import json, re, threading, time, shutil, csv, os, sys, datetime, uuid
 import cv2
+from concurrent.futures import CancelledError
 from pathlib import Path
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from urllib.parse import urlparse
@@ -48,6 +49,8 @@ import activeLearning_29 as activeLearning     # <<< IMPORT >>> must be in same 
 import master_processing                       # <<< IMPORT >>> dispatches curve_segmentation + image_processing branches
 import llm_context                             # <<< IMPORT >>> what branch results become CSV/report text for the LLM
 from camera_recording import control_recording, recording_port
+
+_shutdown_requested = threading.Event()
 
 # Semi-batch material choices. Recorded with every condition and provided to LLM_AL as context,
 # but never selected or changed by the model.
@@ -642,7 +645,8 @@ def _submit_dynamic_initial(params):
                 or any(conditions[key] != value for key, value in _current_material_context().items())):
             raise ValueError("Initial submission conditions or operator settings changed; inspect robot state")
 
-    health = url.check_health(expected_journal=submission.get("journal_id"))
+    health = url.check_health(attempts=None, expected_journal=submission.get("journal_id"),
+                              stop_event=_shutdown_requested)
     submission.setdefault("request_id", str(uuid.uuid4()))
     submission["journal_id"] = health["journal_id"]
     saved.update(search_mode="dynamic", next_params=conditions,
@@ -961,9 +965,13 @@ def _run_pipeline_and_trigger_next(params, protocol_log=None, resume_condition=N
                 "Verify robot state, then remove submission_started from the condition checkpoint "
                 "only if the request was not accepted."
             )
-        health = url.check_health(expected_journal=state.get("submission_journal_id"))
         if "submission_started" in completed and not state.get("submission_journal_id"):
             raise RuntimeError("Submission journal identity missing; inspect robot state before recovery.")
+        try:
+            health = url.check_health(attempts=None, expected_journal=state.get("submission_journal_id"),
+                                      stop_event=_shutdown_requested)
+        except CancelledError:
+            return
         state.setdefault("submission_request_id", str(uuid.uuid4()))
         state["submission_journal_id"] = health["journal_id"]
         _complete_stage(condition_name, state, "submission_started")
@@ -1049,26 +1057,7 @@ class LoopHandler(BaseHTTPRequestHandler):
             self.send_response(404)
             self.end_headers()
 
-if __name__ == "__main__":
-    startup(LOCK_ADDITIVE_WT, LOCK_ADDITIVE_WT_VALUE, ITERATE_ADDITIVES, ITERATE_POLYMER, CONTINUE_CAMPAIGN, d)
-    _log_path = _REPO_ROOT / "logs" / f"run_{datetime.datetime.now().strftime('%Y-%m-%d_%H-%M')}.log"
-    sys.stdout = _TeeLogger(_log_path, sys.__stdout__)
-    sys.stderr = _TeeLogger(_log_path, sys.__stderr__)
-
-    cam = cv2.VideoCapture(CAMERA_INDEX)
-    cam.set(cv2.CAP_PROP_FRAME_WIDTH, 1920)
-    cam.set(cv2.CAP_PROP_FRAME_HEIGHT, 1080)
-    # IMAGES_PATH, not a cwd-relative "images" -- must match take_snapshot()'s write path and
-    # get_last_set_img()'s read path, or snapshots land wherever the script happened to be
-    # launched from instead of where the rest of the pipeline looks for them.
-    IMAGES_PATH.mkdir(parents=True, exist_ok=True)
-
-    master_processing.confirm_settings()
-
-    server = HTTPServer((SERVER_IP, SERVER_PORT), LoopHandler)
-    threading.Thread(target=server.serve_forever, daemon=True).start()
-    print(f"server listening on {SERVER_IP}:{SERVER_PORT}")
-
+def _start_campaign():
     new_campaign = False
     dynamic_campaign = LLM_AL_SEARCH_MODE == "dynamic"
     campaign_has_results = dynamic_campaign and CSV_AGG_LLM.exists() and CSV_AGG_LLM.stat().st_size > 0
@@ -1102,13 +1091,40 @@ if __name__ == "__main__":
         if new_campaign and dynamic_campaign:
             _submit_dynamic_initial(first_params)
         else:
-            _submit_recorded_test(first_params)
-    print("server ready — experiment loop active. Ctrl+C to stop.")
+            health = url.check_health(attempts=None, stop_event=_shutdown_requested)
+            _submit_recorded_test(first_params, journal_id=health["journal_id"])
+
+
+if __name__ == "__main__":
+    startup(LOCK_ADDITIVE_WT, LOCK_ADDITIVE_WT_VALUE, ITERATE_ADDITIVES, ITERATE_POLYMER, CONTINUE_CAMPAIGN, d)
+    _log_path = _REPO_ROOT / "logs" / f"run_{datetime.datetime.now().strftime('%Y-%m-%d_%H-%M')}.log"
+    sys.stdout = _TeeLogger(_log_path, sys.__stdout__)
+    sys.stderr = _TeeLogger(_log_path, sys.__stderr__)
+
+    cam = cv2.VideoCapture(CAMERA_INDEX)
+    cam.set(cv2.CAP_PROP_FRAME_WIDTH, 1920)
+    cam.set(cv2.CAP_PROP_FRAME_HEIGHT, 1080)
+    # IMAGES_PATH, not a cwd-relative "images" -- must match take_snapshot()'s write path and
+    # get_last_set_img()'s read path, or snapshots land wherever the script happened to be
+    # launched from instead of where the rest of the pipeline looks for them.
+    IMAGES_PATH.mkdir(parents=True, exist_ok=True)
+
+    master_processing.confirm_settings()
+
+    server = HTTPServer((SERVER_IP, SERVER_PORT), LoopHandler)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    print(f"server listening on {SERVER_IP}:{SERVER_PORT}. Ctrl+C to stop.")
 
     try:
+        _start_campaign()
+        print("server ready — experiment loop active. Ctrl+C to stop.")
         while True:
             time.sleep(1)
     except KeyboardInterrupt:
         print("\nstopping server...")
+    finally:
+        _shutdown_requested.set()
         _stop_experiment_recording()
         server.shutdown()
+        server.server_close()
+        cam.release()

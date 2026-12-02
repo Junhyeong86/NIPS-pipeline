@@ -1,5 +1,6 @@
 """Hardware/API-free recovery tests; loopback HTTP only."""
 import ast
+from concurrent.futures import CancelledError
 from contextlib import contextmanager
 import importlib.util
 import json
@@ -153,6 +154,44 @@ class RobotTests(unittest.TestCase):
 
 
 class ClientTests(unittest.TestCase):
+    def test_indefinite_preflight_recovers_after_the_old_limit(self):
+        health = dict(service='membrane-robot', idempotency_version=1, journal_id=str(uuid.uuid4()))
+        response = Mock()
+        response.__enter__ = Mock(return_value=response)
+        response.__exit__ = Mock()
+        response.read.return_value = json.dumps(health).encode()
+        failures = [TimeoutError('offline')] * 6
+        with patch.object(client.urllib.request, 'urlopen', side_effect=[*failures, response]) as send, \
+             patch.object(client.time, 'sleep') as wait:
+            self.assertEqual(client.check_health(attempts=None, expected_journal=health['journal_id']), health)
+        self.assertEqual(send.call_count, 7)
+        self.assertTrue(all(c.args[0].endswith('/health') and c.kwargs['timeout'] == 60 for c in send.call_args_list))
+        self.assertEqual([c.args[0] for c in wait.call_args_list], [375] * 6)
+
+    def test_indefinite_preflight_stops_on_shutdown_without_another_request(self):
+        stop = threading.Event()
+        with patch.object(client.urllib.request, 'urlopen', side_effect=TimeoutError('offline')) as send, \
+             patch.object(client.time, 'sleep', side_effect=lambda _seconds: stop.set()):
+            with self.assertRaises(CancelledError):
+                client.check_health(attempts=None, stop_event=stop)
+        send.assert_called_once()
+
+    def test_indefinite_preflight_stops_on_http_error_or_journal_change(self):
+        health = dict(service='membrane-robot', idempotency_version=1, journal_id=str(uuid.uuid4()))
+        response = Mock()
+        response.__enter__ = Mock(return_value=response)
+        response.__exit__ = Mock()
+        response.read.return_value = json.dumps(health).encode()
+        rejection = urllib.error.HTTPError('http://robot/health', 503, 'Unavailable', {}, None)
+        for result, message in [(rejection, 'HTTP 503'), (response, 'journal changed')]:
+            with self.subTest(message=message), \
+                 patch.object(client.urllib.request, 'urlopen', side_effect=[TimeoutError(), result]) as send, \
+                 patch.object(client.time, 'sleep') as wait:
+                with self.assertRaisesRegex(RuntimeError, message):
+                    client.check_health(attempts=None, expected_journal=str(uuid.uuid4()))
+                self.assertEqual(send.call_count, 2)
+                wait.assert_called_once()
+
     def test_preflight_exhaustion_never_posts(self):
         with patch.object(client.urllib.request, 'urlopen', side_effect=urllib.error.URLError(socket.gaierror('DNS'))) as send, patch.object(client.time, 'sleep') as wait:
             with self.assertRaisesRegex(RuntimeError, 'no POST sent'):
@@ -198,8 +237,10 @@ class ClientTests(unittest.TestCase):
         body = next(n for n in fn.body if isinstance(n, ast.Try)).body
         start = next(i for i, n in enumerate(body) if isinstance(n, ast.If) and 'submission_started' in ast.unparse(n.test))
         end = next(i for i, n in enumerate(body) if isinstance(n, ast.Expr) and '"next_run_submitted"' in ast.unparse(n).replace("'", '"'))
-        submission = [functions['_submit_recorded_test'], *body[start:end + 1]]
-        code = compile(ast.Module(body=submission, type_ignores=[]), '<checkpoint submission>', 'exec')
+        module = ast.parse('def submit_next(): pass')
+        module.body[0].body = body[start:end + 1]
+        module.body.insert(0, functions['_submit_recorded_test'])
+        code = compile(module, '<checkpoint submission>', 'exec')
         state = {'completed_stages': []}
         api = Mock()
         api.check_health.return_value = {'journal_id': str(uuid.uuid4())}
@@ -209,19 +250,25 @@ class ClientTests(unittest.TestCase):
                 data['completed_stages'].append(stage)
             snapshots.append(json.loads(json.dumps(data)))
         env = dict(state=state, completed=state['completed_stages'], url=api, uuid=uuid,
+                   _shutdown_requested=threading.Event(), CancelledError=CancelledError,
                    condition_name='test', new_params={}, _complete_stage=complete, recording_port=lambda: None)
+        exec(code, env)
+        submit_next = env['submit_next']
         api.check_health.side_effect = RuntimeError('offline')
         with self.assertRaisesRegex(RuntimeError, 'offline'):
-            exec(code, env)
+            submit_next()
+        api.check_health.side_effect = CancelledError
+        submit_next()
         self.assertEqual(snapshots, [])
         api.run_test.assert_not_called()
+        self.assertIsNone(api.check_health.call_args.kwargs['attempts'])
         api.check_health.side_effect = None
         api.run_test.side_effect = TimeoutError('lost reply')
         with self.assertRaises(TimeoutError):
-            exec(code, env)
+            submit_next()
         first_id = snapshots[0]['submission_request_id']
         api.run_test.side_effect = None
-        exec(code, env)
+        submit_next()
         self.assertEqual(api.run_test.call_count, 2)
         for submission_call in api.run_test.call_args_list:
             self.assertEqual(submission_call.kwargs, {
@@ -230,7 +277,7 @@ class ClientTests(unittest.TestCase):
         self.assertIn('next_run_submitted', state['completed_stages'])
         state.pop('submission_request_id')
         with self.assertRaisesRegex(RuntimeError, 'unknown outcome'):
-            exec(code, env)
+            submit_next()
         self.assertEqual(api.run_test.call_count, 2)
 
 

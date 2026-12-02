@@ -394,12 +394,16 @@ class ProtocolTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp, patch.object(runner, 'ROOT', Path(tmp)), \
              patch.object(runner.robot, 'check_health') as health, \
              patch.object(runner.robot, 'run_test') as submit, \
-             patch.object(runner, 'control_recording'), \
+             patch.object(runner, 'control_recording') as record, \
              patch.object(runner, 'save_json', wraps=runner.save_json) as save_json, \
              patch.object(runner.Campaign, 'wait_for_completion'), \
              patch.object(runner, 'process_sample') as process, redirect_stdout(io.StringIO()):
             campaign = self.make_campaign(tmp)
             health.return_value = dict(journal_id=str(uuid.uuid4()), request_status_version=1, **compression.CAPABILITIES)
+            def check_before_recording(action, *_args, **_kwargs):
+                if action == 'start':
+                    health.assert_called_with(attempts=None, expected_journal=campaign.state['journal_id'])
+            record.side_effect = check_before_recording
             old = campaign.args.csv_raw_path / 'unrelated.csv'
             old.write_text('older unrelated measurement')
             def physical_mock(payload, request_id, journal_id):
