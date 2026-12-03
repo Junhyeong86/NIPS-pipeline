@@ -14,6 +14,7 @@ from uno_control import Uno
 import url as url
 from http.server import HTTPServer
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 from request_server import RequestJournal, make_handler
 from compression_plan import resolve_test_locations, CAPABILITIES
 
@@ -37,11 +38,15 @@ compressionTesterLock = threading.Lock() # this is for running the compression t
 chillerLock = threading.Lock() # this is for setting the temperature of the chiller AND for placing coupons into the bath
 opentronsStandLock = threading.Lock() # make sure two processes aren't trying to do stuff here at the same time, as in trying to drop drop solution there with the opentrons while the arm is trying to place a new coupon or something
 cameraLock = threading.Lock() # make sure two processing aren't fighting over the camera box, as in trying to open the box while another process is trying to take a picture
-parametersLock = threading.Lock() # make sure two processes aren't trying to save to the parameters.json file at the same time
+parametersLock = threading.Lock() # serialize checkpoints from this sample's threads
+runLock = threading.Lock() # keep later requests from moving equipment during confirmation
 
 # load robot parameters from .json
-with open('robot.json') as robot_file:
+robot_parameters_path = Path('robot.json')
+with robot_parameters_path.open(encoding='utf-8') as robot_file:
     robot = json.load(robot_file)
+last_saved_robot = robot.copy()
+opentrons_stand_status = robot["opentrons_stand_status"]
 
 runProcess = None # no current process
 
@@ -49,7 +54,7 @@ runProcess = None # no current process
 # SECTION: Error Check
 # ==================================================
 
-def error_check():
+def error_check(robot):
     # make sure we have at least 1 ring and 1 coupon
     errors = ""
     if robot["coupons"] <= 0:
@@ -75,7 +80,7 @@ def error_check():
         print("Please fix errors and update robot.json accordingly. Exiting.")
         sys.exit()
 
-error_check()
+error_check(robot)
         
 # ==================================================
 # SECTION: Equipment Initalization
@@ -161,41 +166,126 @@ print(f'Protocol stdout/stderr log: {_log_path}', flush=True)
 # SECTION: Parameter Helper Functions
 # ==================================================
 
-# helper function to save the current state of the machine into the file, as we will save many times during the protocol incase the protocol is interrupted
+def current_robot_parameters():
+    return {
+        "coupons": xArm.coupons,
+        "rings": xArm.rings,
+        "discard": xArm.discards,
+        "tip_index": opentrons.tip_index,
+        "heater_well_index": opentrons.heater_well_index,
+        "opentrons_stand_status": opentrons_stand_status,
+        "camera_box_open": xArm.camera_box_open,
+    }
+
+
+def apply_robot_parameters(state):
+    global opentrons_stand_status
+    xArm.coupons = state["coupons"]
+    xArm.rings = state["rings"]
+    xArm.discards = state["discard"]
+    opentrons.tip_index = state["tip_index"]
+    opentrons.heater_well_index = state["heater_well_index"]
+    opentrons_stand_status = state["opentrons_stand_status"]
+    xArm.camera_box_open = state["camera_box_open"]
+
+
+def read_robot_parameters():
+    with robot_parameters_path.open(encoding='utf-8') as robot_file:
+        state = json.load(robot_file)
+    if not isinstance(state, dict):
+        raise ValueError("Expected a JSON object.")
+    for key in ("coupons", "rings", "discard", "tip_index", "heater_well_index"):
+        if type(state.get(key)) is not int or state[key] < 0:
+            raise ValueError(f"{key} must be a non-negative integer.")
+    if state["tip_index"] > 96 or state["heater_well_index"] > 24:
+        raise ValueError("Tip or heater well index is out of range.")
+    if type(state.get("camera_box_open")) is not bool:
+        raise ValueError("camera_box_open must be true or false.")
+    if state.get("opentrons_stand_status") not in ("empty", "clean", "dirty"):
+        raise ValueError("opentrons_stand_status must be empty, clean, or dirty.")
+    return state
+
+
+def write_robot_parameters(state, expected_file_state):
+    """Commit atomically after rechecking the file for newer edits."""
+    global last_saved_robot
+    with NamedTemporaryFile(mode='w', encoding='utf-8', dir=robot_parameters_path.parent,
+                            prefix='.robot-', delete=False) as robot_file:
+        temporary_path = Path(robot_file.name)
+        try:
+            json.dump(state, robot_file, indent=4)
+            robot_file.write('\n')
+            robot_file.close()
+            try:
+                temporary_path.chmod(robot_parameters_path.stat().st_mode & 0o777)
+                if read_robot_parameters() != expected_file_state:
+                    return False
+            except (OSError, ValueError):
+                return False
+            temporary_path.replace(robot_parameters_path)
+        finally:
+            try:
+                temporary_path.unlink()
+            except FileNotFoundError:
+                pass
+    last_saved_robot = state.copy()
+    return True
+
+
 def save_parameters():
-    parametersLock.acquire()
-    # serialize robot parameters back into .json
-    robot["coupons"] = xArm.coupons
-    robot["rings"] = xArm.rings
-    robot["discard"] = xArm.discards
-    robot["tip_index"] = opentrons.tip_index
-    robot["heater_well_index"] = opentrons.heater_well_index
-    robot["opentrons_stand_status"] = globals()["opentrons_stand_status"]
-    robot["camera_box_open"] = xArm.camera_box_open
+    """Save routine checkpoints and defer operator edits to a run boundary."""
+    with parametersLock:
+        try:
+            file_state = read_robot_parameters()
+        except (OSError, ValueError) as error:
+            print(f"robot.json cannot be read. Deferring the checkpoint: {error}")
+            return
+        if (file_state != last_saved_robot or
+                not write_robot_parameters({**file_state, **current_robot_parameters()}, file_state)):
+            print("robot.json changed. Deferring the checkpoint until operator confirmation.")
 
-    with open('robot.json', "w") as robot_file:
-        json.dump(robot, robot_file)
-    parametersLock.release()
 
-# load parameters from robot.json file
-def load_parameters():
-    parametersLock.acquire()
-    
-    # load robot parameters from .json
-    with open('robot.json') as robot_file:
-        robot = json.load(robot_file)
-    
-    # update parameters from the file while the program is running
-    # this way we can for example add new coupons and rings without shutting down the server
-    xArm.coupons = robot["coupons"]
-    xArm.rings = robot["rings"]
-    xArm.discards = robot["discard"]
-    opentrons.tip_index = robot["tip_index"]
-    opentrons.heater_well_index = robot["heater_well_index"] 
-    globals()["opentrons_stand_status"] = robot["opentrons_stand_status"]
-    xArm.camera_box_open = robot["camera_box_open"]
+def confirm_robot_parameters(*, after_cleanup=False):
+    """Reconcile edits before device work starts or after cleanup has finished."""
+    review_required = False
+    while True:
+        try:
+            file_state = read_robot_parameters()
+        except (OSError, ValueError) as error:
+            print(f"robot.json cannot be read: {error}")
+            input("Please fix robot.json and press Enter to review it again. ")
+            review_required = True
+            continue
 
-    parametersLock.release()
+        memory_state = current_robot_parameters() if after_cleanup else last_saved_robot
+        proposed = file_state.copy()
+        for key, value in memory_state.items():
+            if key in file_state and file_state[key] == last_saved_robot[key]:
+                proposed[key] = value
+
+        if file_state == last_saved_robot and not review_required:
+            if proposed == file_state or write_robot_parameters(proposed, file_state):
+                if not after_cleanup:
+                    apply_robot_parameters(file_state)
+                return
+            continue
+
+        review_required = True
+        if file_state != last_saved_robot:
+            print("Robot parameters in robot.json differ from the last saved state.")
+        for key, value in memory_state.items():
+            if key in proposed and proposed[key] != value:
+                print(f"  {key}: checkpoint value {value!r}, proposed file value {proposed[key]!r}")
+        print("The robot parameters will be saved as:")
+        print(json.dumps(proposed, indent=4))
+        answer = input("Is this correct? (y/n): ").strip().lower()
+        if answer == 'n':
+            input("Please edit robot.json and press Enter to review it again. ")
+        elif answer == 'y':
+            if write_robot_parameters(proposed, file_state):
+                apply_robot_parameters(proposed)
+                return
+            print("robot.json changed during confirmation. Reviewing it again.")
 
 # ==================================================
 # SECTION: Compression Tester Helper Functions
@@ -348,10 +438,10 @@ def run_test(param = None):
     # One immutable row is shared by this sample's blank and membrane phases.
     # Missing field preserves the historical four-location protocol.
     run_locations = resolve_test_locations(parameters.get("compression_test_locations"))
-    load_parameters()
+    confirm_robot_parameters()
     
     # check for errors
-    error_check()
+    error_check(last_saved_robot)
 
     # variable declaration
     mixing_temp = parameters["mixing_temp"]
@@ -614,6 +704,7 @@ def run_test(param = None):
     armLock.release()
     
     # finish
+    confirm_robot_parameters(after_cleanup=True)
     print("Done")
     url.start_processing(parameters, protocol_log=_capture.lines.copy()) # tell the pc that the test is done so it can go process the files
     _capture.lines.clear()  # reset log buffer for next run
@@ -625,9 +716,14 @@ def run_test(param = None):
 # ==================================================  
 
 # set up server, class definition at top of the document
+def run_exclusively(parameters):
+    with runLock:
+        run_test(parameters)
+
+
 if __name__ == '__main__':
     journal = RequestJournal(Path(__file__).resolve().with_name("request_journal.json"))
-    server = HTTPServer(("169.254.46.48", 8000), make_handler(journal, run_test,
+    server = HTTPServer(("169.254.46.48", 8000), make_handler(journal, run_exclusively,
                         health_details={**CAPABILITIES, 'stock_modes': list(OT2.SUPPORTED_STOCK_MODES)}))
     print("Ready to begin experiments.")
     server.serve_forever()
