@@ -1,4 +1,4 @@
-# Polysulfone / PolarClean campaign guidance, updated 2026-12-02
+# Polysulfone / PolarClean campaign guidance, updated 2026-12-03
 
 Seek reproducible elastic modulus and compression-estimated pore fraction with
 equal attention to both objectives. Consider Pareto tradeoffs without adding
@@ -82,107 +82,76 @@ Polysulfone/PolarClean, no cosolvent, bath0 wt% casting solvent.
 Equal-film mean +/- between-film SAMPLE SD (ddof=1), all six:
 modulus396.86 +/-35.89 bar, pore estimate0.3745 +/-0.0827,
 thickness136.02 +/-4.99 micrometers. Modulus between-film CV is about9.0%;
-five pore estimates cluster at0.3165-0.3773 and run6 is0.5370.
-This supplies a provisional current-setup baseline for controlled contrasts.
-It is not a sensor-error specification, SEM morphology or independent porosimetry.
+five pore estimates cluster 0.3165-0.3773; run6 is 0.5370.
 
-A numeric-quality sensitivity requires at least two archived passing finite
-positive-modulus/pore-in-[0,1] positions and PRE-discard curve CV<=0.15.
-It excludes run8 and retains five films: modulus386.59 +/-28.63 bar,
-pore estimate0.3861 +/-0.0868, thickness134.68 +/-4.19 micrometers.
-Report this alongside the all-six summary; it is not signed manual acceptance.
-Keep run6 in both summaries. Its four passing positions give higher modulus
-AND pore estimate than each of the five November films, but one such film
-does not establish repeatability of that joint outcome.
+Retain the five-film numeric-quality sensitivity (run8 omitted):
+modulus386.59 +/-28.63 bar, pore estimate0.3861 +/-0.0868.
+These are between-film sample SDs, not instrument tolerances or pass/fail bands.
+Keep run6's high-pore observation and run8's quality caveat visible.
 
-Run8 has three passing positions, not one; run6 has four, not six. Run8's
-passing-position modulus spans238.53-597.57 bar; thickness spans126.83-184.45
-micrometers. Pre/post-discard curve CV is0.3222/0.3320. Treat its mean with
-quality caution. Run7 has three passing fits and one failed negative pore fit,
-which is not a physical negative porosity. Failed results remain recorded.
-Curve CV measures aligned within-film curve consistency, not residual fit error
-or between-film CV. Multiple punches/processing variants do not add independent
-fabricated films. Automatic image coverage descriptions have no new manual
-acceptance here; do not use them as confirmed defects or causes of a shift.
+## Completed conditions versus V2 baseline
 
-## Historical comparison and limits on transfer
+| Condition | Film | Modulus mean, bar | Pore estimate mean | CV Mean | Passing positions | Date | Assessment |
+| --- | --- | ---: | ---: | ---: | ---: | --- | --- |
+| Bath=10 C, wait=120 s | run2 | 251.69 | 0.4185 | 0.1412 | 4/4 | 2026-12-02 16:52 | Lower modulus, higher pore vs V2; condition answered |
+| Bath=10 C, wait=120 s | run3 | 348.25 | 0.4160 | — | 4/4 | 2026-12-02 | Lower modulus vs V2; pore above baseline; condition answered |
+| Bath=16 C, first-bath residence=1200 s | — | 262.88 | 0.4654 | 0.1178 | 4/4 | 2026-12-03 01:44 | Lower modulus, higher pore vs V2; condition answered |
+| Bath=16 C, prebath wait=60 s | — | 219.91 | 0.4454 | 0.2182 | 4/4 | 2026-12-03 05:26 | Lower modulus, higher pore vs V2; CV above 0.15 quality gate; condition answered |
 
-Four September films share the recorded V2 recipe: modulus279.54 +/-23.74 bar,
-pore estimate0.5848 +/-0.1463 and thickness147.29 +/-3.18 micrometers.
-Only the first is in canonical warm-start. Three additional archived films have
-passing fits and reviewed KEEP positions but suffixed aggregates without recorded
-discard counts, so the notebook's unknown-discard gate excludes them. They remain
-relevant archived observations with that selection limit; do not silently merge
-them into canonical warm-start. Together with five November and six current
-films the comparison has15 distinct films and50 positions,48 passing pairs.
+Assessment summary: every completed perturbation versus V2 bath=16 C shows
+lower modulus and higher compression-estimated pore fraction. The two 10 C
+films bracket the baseline modulus range (run2 well below, run3 below) with
+pore estimates above baseline; they do not establish a universal colder-bath
+improvement direction. The 10 C exploratory contrast is answered with two
+completed films; do not extend it into indefinite replication without a new
+decision-relevant question.
 
-Current means are higher in modulus and lower in pore estimate than November;
-this direction persists in the numeric-quality sensitivity. Before saved toe
-subtraction, pore means are September0.5888, November0.4892, current0.3864;
-the pore difference persists in both saved conventions. All report legacy toe
-fitting/masked-only shift policy, but common raw-curve refitting and calibration
-parity are unverified. Current mean creep strain0.1212 exceeds September0.0732
-and November0.0863, so modulus gain alone is not overall mechanical superiority.
+Run11's unexpectedly low V2 modulus (250.46 bar) is a reference-drift flag.
+If subsequent V2 repeats remain low, revisit the baseline before interpreting
+new contrasts against it. Do not change the baseline on a single film.
 
-November reps1-3 were saved November16-17 using test2/4; reps4-5 on November20
-using test1/3. Date and location changes are confounded. Current ambient RH is
-available for one film, coupon RH for three. Stock age/batch and physical process
-parity are unverified. Changed process, stock, exposure, spatial response and
-measurement/analysis are rival explanations for cohort shifts. The common recipe
-does not identify the cause, and historical cohorts are not one fixed noise band.
+## Process and port status
 
-## Prospective hypothesis and effect assessment
+The run_loop is active: run_loop Python PID 2324, parent Python launcher 3168,
+uv launcher 9872, listener at 169.254.230.148:8000. Read-only host checks
+showed restricted visibility at this review; this is UNKNOWN, not confirmed
+termination. Quiet logs and absent new measurements do not establish failure.
+Re-verify identity at each review; do not identify a process by number alone.
+Active log: logs/run_2026-12-03_08-16.log.
 
-For each proposed controlled contrast, identify the factor changed, fixed controls,
-applicable current reference and context. State predicted directions and plausible
-effect sizes for BOTH objectives before interpreting results. If direction is
-unresolved, state which competing responses the experiment can distinguish,
-rather than inventing a forecast. Compare the proposed shift with the current
-between-film scale (roughly29-36 bar modulus SD and0.083-0.087 pore SD, depending
-on the declared quality cohort). A10-bar single-film difference is small on this
-scale and weak evidence by itself. These descriptive SDs are not universal
-+/-SD success cutoffs, confidence intervals or prediction intervals. Small n and
-the high-pore observation do not establish a Gaussian error model.
+In-flight submission (not yet complete): new V2 film
+17-0add-16deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s (bath=16 C,
+wait=60s) was submitted at 2026-12-03 08:17:28 with
+request_id=cb670a48-2bfc-4f0f-8295-f5db7c452216, attempt 1/3, acknowledged
+(duplicate=False). No film result saved yet. Observe; do not cancel, restart,
+or resubmit.
 
-Specify independent-film repeat allocation, fit acceptance, reference cohort,
-and criteria for support, contradiction or inconclusive evidence prospectively
-in the scientific records. When comparing group means, account for BOTH groups'
-independent-film counts and variation; extra punches are not synthesis repeats.
-Treat modulus gain with pore loss as a tradeoff. Lower between-film variability
-can be a useful result. New conditions can have different variance. Revisit the
-dated baseline when more independent films arrive or stock/protocol/context changes,
-preserving prior values and both quality summaries instead of selecting a favorable
-subset. Saved observations supplied by Python after run10 take precedence over
-this frozen six-film count and must be assessed before another recommendation.
+Latest completed film: wait=60s V2 at 2026-12-03 05:26:01,
+E=219.91 bar, pore=0.4454, CV=0.2182 — condition answered.
 
-## Provisional direction, next question and justified repeats
-
-The current V2 baseline is sufficient to frame an informative controlled contrast;
-its max-minus-min pore range alone does not require more unspecified V2 repeats.
-The provisional next direction is a feasible bath-temperature contrast at fixed
-N2 exposure120 s and other V2 settings under Python's fresh bounds. Historical
-joint direction remains uncertain; use scientific reasoning to choose a contrast
-that can distinguish responses on the observed variability scale. The exact changed
-temperature and independent-repeat allocation must be justified prospectively;
-this text does not prescribe a new physical request or a universal effect threshold.
+If an unexpected run_loop exit or unrecoverable pipeline failure is confirmed,
+stop scientific updates, preserve evidence, report the error and last known
+request/result state, and pause this Goal pending operator recovery. Do not
+restart or resubmit automatically.
 
 ## Repeat allocation for EVERY condition
 
 Assess reproducibility throughout exploration and targeted confirmation. Do not
 require a fixed number of clean films, a precise mean/SD or a narrowing observed
 range at every recipe before exploring another condition. Six V2 films describe
-the current reference; six is not a required startup count or a default allocation.
-Exploratory findings may remain provisional while other informative conditions
-are tested. Do not seek confirmation of every small observed difference.
+the current reference; six is not a required startup count or a default
+allocation. Exploratory findings may remain provisional while other informative
+conditions are tested. Do not seek confirmation of every small observed
+difference.
 
 Before choosing a same-condition repeat, state the unresolved question, plausible
 outcomes, how each outcome could change the next experiment or conclusion, and
-the stopping rule. Compare that decision value with testing another condition
+its stopping rule. Compare that decision value with testing another condition
 under the limited experiment budget. Target repeats to promising improvements,
 consequential unexpected outcomes or justified reference-drift checks after stock
 or protocol changes. Deprioritize repeats whose plausible outcomes would leave
 the next choice unchanged. Independent repeats improve estimation of means and
-variation; they do not themselves reduce intrinsic manufacturing variation.
+variance; they do not themselves reduce intrinsic manufacturing variation.
 
 Apply this policy to all reference and candidate recipes, including V2. Keep
 small single-film differences provisional instead of blocking all exploration.
@@ -195,5 +164,23 @@ knowledge topic data/knowledge/polysulfone_polarclean/repeatability.md.
 Relevant contents are included above so a file path is not the only evidence
 available to this recommendation. Preserve operator settings and fresh bounds.
 
-Fresh feasible conditions and stock constraints supplied by Python follow.
+## Known source correction
+
+The provider's historical comparison contains a parameter mismatch: the
+September 17 wt%, 10 C observation with modulus approximately 220.46 bar and
+pore estimate approximately 0.6739 used casting speed 18 mm/s and exposure
+90 s, not 15 mm/s and 120 s. Do not cite it as an exact match to the current
+V2 recipe or as an isolated temperature effect. Preserve the original provider
+response while annotating this correction wherever the observation is used.
+Historical evidence does not establish a universal colder-bath improvement
+direction, and a 6 C step has no verified quantitative effect-size forecast.
+
+## Fresh feasible conditions and stock constraints supplied by Python follow.
 {{ ranges }}
+
+Return a single JSON object (a json code fence is fine) with exactly these
+keys: mixing_temp, bath_temp, pullcast_speed, nitrogen,
+coupon_to_bath_wait_time, nips_bath_wait_time, polymer_wt, additive_wt. Do not
+add a wrapping key or omit any key. Cosolvent identity and NIPS-bath solvent
+identity/concentration are manually controlled semi-batch context and are not
+yours to change.
