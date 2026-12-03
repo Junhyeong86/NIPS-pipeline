@@ -89,6 +89,19 @@ modulus386.59 +/-28.63 bar, pore estimate0.3861 +/-0.0868.
 These are between-film sample SDs, not instrument tolerances or pass/fail bands.
 Keep run6's high-pore observation and run8's quality caveat visible.
 
+V2 repeat results showing reference drift:
+
+| Film | Modulus mean, bar | Pore estimate mean | CV Mean | Passing positions | Date | Assessment |
+| --- | ---: | ---: | ---: | ---: | --- | --- |
+| run11 | 250.46 | 0.5690 | 0.0382 | 4/4 | 2026-12-02 18:48 | Low modulus, high pore vs V2 baseline; reference-drift flag |
+| run12 | 220.75 | 0.5192 | 0.1205 | 4/4 | 2026-12-03 08:18 | Low modulus, high pore vs V2 baseline; reference-drift flag |
+
+run11 and run12 are V2 repeats with unexpectedly low modulus (250.46 and
+220.75 bar respectively) and high pore estimates (0.5690 and 0.5192).
+This is a strengthening reference-drift flag. If subsequent V2 repeats
+remain low, revisit the baseline before interpreting new contrasts against
+it. Do not change the baseline on a single film.
+
 ## Completed conditions versus V2 baseline
 
 | Condition | Film | Modulus mean, bar | Pore estimate mean | CV Mean | Passing positions | Date | Assessment |
@@ -97,6 +110,8 @@ Keep run6's high-pore observation and run8's quality caveat visible.
 | Bath=10 C, wait=120 s | run3 | 348.25 | 0.4160 | — | 4/4 | 2026-12-02 | Lower modulus vs V2; pore above baseline; condition answered |
 | Bath=16 C, first-bath residence=1200 s | — | 262.88 | 0.4654 | 0.1178 | 4/4 | 2026-12-03 01:44 | Lower modulus, higher pore vs V2; condition answered |
 | Bath=16 C, prebath wait=60 s | — | 219.91 | 0.4454 | 0.2182 | 4/4 | 2026-12-03 05:26 | Lower modulus, higher pore vs V2; CV above 0.15 quality gate; condition answered |
+| Bath=16 C, wait=120 s (V2 repeat) | run11 | 250.46 | 0.5690 | 0.0382 | 4/4 | 2026-12-02 18:48 | Reference-drift flag: low modulus, high pore |
+| Bath=16 C, wait=120 s (V2 repeat) | run12 | 220.75 | 0.5192 | 0.1205 | 4/4 | 2026-12-03 08:18 | Reference-drift flag: low modulus, high pore |
 
 Assessment summary: every completed perturbation versus V2 bath=16 C shows
 lower modulus and higher compression-estimated pore fraction. The two 10 C
@@ -106,28 +121,30 @@ improvement direction. The 10 C exploratory contrast is answered with two
 completed films; do not extend it into indefinite replication without a new
 decision-relevant question.
 
-Run11's unexpectedly low V2 modulus (250.46 bar) is a reference-drift flag.
-If subsequent V2 repeats remain low, revisit the baseline before interpreting
-new contrasts against it. Do not change the baseline on a single film.
+run11's unexpectedly low V2 modulus (250.46 bar) was a reference-drift flag;
+run12 (220.75 bar) confirms the drift is strengthening across repeated V2
+films. If subsequent V2 repeats remain low, revisit the baseline before
+interpreting new contrasts against it. Do not change the baseline on a single
+film.
 
 ## Process and port status
 
 The run_loop is active: run_loop Python PID 2324, parent Python launcher 3168,
-uv launcher 9872, listener at 169.254.230.148:8000. Read-only host checks
+uv launcher 9872, listener at 169.254.46.48:8000. Read-only host checks
 showed restricted visibility at this review; this is UNKNOWN, not confirmed
 termination. Quiet logs and absent new measurements do not establish failure.
 Re-verify identity at each review; do not identify a process by number alone.
 Active log: logs/run_2026-12-03_08-16.log.
 
-In-flight submission (not yet complete): new V2 film
-17-0add-16deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s (bath=16 C,
-wait=60s) was submitted at 2026-12-03 08:17:28 with
-request_id=cb670a48-2bfc-4f0f-8295-f5db7c452216, attempt 1/3, acknowledged
-(duplicate=False). No film result saved yet. Observe; do not cancel, restart,
-or resubmit.
+In-flight submission (not yet complete): bath=5 C film
+17-0add-5deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s was submitted at
+2026-12-03 10:23:21 with request_id=031a9461-66fe-476a-9b0e-0cba10a15c30,
+attempt 1/3, acknowledged (duplicate=False). Camera recording started. No film
+result saved yet. Observe; do not cancel, restart, or resubmit.
 
-Latest completed film: wait=60s V2 at 2026-12-03 05:26:01,
-E=219.91 bar, pore=0.4454, CV=0.2182 — condition answered.
+Latest completed film: V2 bath=16 C, wait=120 s (run12) at
+2026-12-03 08:17:54, E=220.75 bar, pore=0.5192, CV=0.1205 — confirms
+low-modulus/high-pore pattern across multiple V2 deviations.
 
 If an unexpected run_loop exit or unrecoverable pipeline failure is confirmed,
 stop scientific updates, preserve evidence, report the error and last known
