@@ -1,0 +1,10 @@
+{
+  "data/knowledge/polysulfone_polarclean/concentration.md": "f6cb2a4b54e56f1106df1712a399df037b07a6feaec7227964af7299899d58e4",
+  "data/knowledge/polysulfone_polarclean/prebath_exposure.md": "a2d498199350d4df3feabd3c0870b282025be81be551b2368a319dcb72539465",
+  "data/knowledge/polysulfone_polarclean/bath_temperature.md": "0748e24d196685a4191ac64cffa7781b3248e7430f8e89898651a8676c29c99b",
+  "data/knowledge/polysulfone_polarclean/bath_residence.md": "ea0e2b19f31b63e2a7ddc60fbd0706b59a26d95d9dd8ee7c109f0f6bde4660af",
+  "data/knowledge/polysulfone_polarclean/repeatability.md": "672e48043ad20413b7045321b3f862a381da889d1978c3b9bae83c0ba2943b59",
+  "data/results/begins_2026-12-01/mas/rounds/hypothesis-reassessment/attempt-1/inquiry.md": "d16afa31f240adc19084e3f38efff23edc4ccd371f46de5d9f5d899d1ff00a13",
+  "data/results/begins_2026-12-01/mas/rounds/hypothesis-reassessment/attempt-1/decision.md": "1f1374d880ed7e89f34dba12188149228eb2fb4db720f8c0d00a63635c47aae9",
+  "data/results/begins_2026-12-01/dynamic_prompt.jinja": "7120dd8a3fa7bb3b6c5a4f2d677406642d13d4376e5e027f989d75ecef0e185b"
+}

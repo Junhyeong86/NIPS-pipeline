@@ -1,0 +1,17 @@
+ordinal,name,reference,delta_E_bar,delta_F,interpretation
+7,17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run2,early_V2_six,-145.17073149046493,0.04394204402875057,Descriptive alternative-period sensitivity; not a matched causal effect
+7,17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run2,late_V2_three,16.74277018962522,-0.09962509961329757,Descriptive alternative-period sensitivity; not a matched causal effect
+8,17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run3,early_V2_six,-48.605908400437386,0.04148617447515118,Descriptive alternative-period sensitivity; not a matched causal effect
+8,17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run3,late_V2_three,113.30759327965276,-0.10208096916689696,Descriptive alternative-period sensitivity; not a matched causal effect
+9,17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run11,early_V2_six,-146.40085424557074,0.19444402657082593,Descriptive alternative-period sensitivity; not a matched causal effect
+9,17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run11,late_V2_three,15.512647434519408,0.05087688292877779,Descriptive alternative-period sensitivity; not a matched causal effect
+10,17-0add-16deg-cosolv-none-bathSolv-none-0wt-300s-N2-1800s,early_V2_six,-200.30017188645718,0.09162674612842286,Descriptive alternative-period sensitivity; not a matched causal effect
+10,17-0add-16deg-cosolv-none-bathSolv-none-0wt-300s-N2-1800s,late_V2_three,-38.38667020636703,-0.05194039751362528,Descriptive alternative-period sensitivity; not a matched causal effect
+11,17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s,early_V2_six,-179.43895050749893,0.07419867559244508,Descriptive alternative-period sensitivity; not a matched causal effect
+11,17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s,late_V2_three,-17.52544882740878,-0.06936846804960306,Descriptive alternative-period sensitivity; not a matched causal effect
+12,17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1200s,early_V2_six,-133.97773727071848,0.09085071419624519,Descriptive alternative-period sensitivity; not a matched causal effect
+12,17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1200s,late_V2_three,27.93576440937167,-0.05271642944580296,Descriptive alternative-period sensitivity; not a matched causal effect
+13,17-0add-16deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s,early_V2_six,-176.94758254580321,0.07090245295609698,Descriptive alternative-period sensitivity; not a matched causal effect
+13,17-0add-16deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s,late_V2_three,-15.034080865713065,-0.07266469068595116,Descriptive alternative-period sensitivity; not a matched causal effect
+15,17-0add-5deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s,early_V2_six,-83.29881886850438,0.08931440401098995,Descriptive alternative-period sensitivity; not a matched causal effect
+15,17-0add-5deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s,late_V2_three,78.61468281158577,-0.0542527396310582,Descriptive alternative-period sensitivity; not a matched causal effect

@@ -1,0 +1,197 @@
+﻿# Polysulfone / PolarClean campaign guidance, updated 2026-12-03
+
+Seek reproducible elastic modulus and compression-estimated pore fraction with
+equal attention to both objectives. Consider Pareto tradeoffs without adding
+the raw endpoint values or inventing utility weights. Modulus is in bar and
+pore fraction is dimensionless. Missing or failed measurements remain unknown.
+
+The operator confirmed polymer stock 17 wt%, additive_wt locked at 0, and a
+water bath containing 0 wt% casting solvent. Material is Polysulfone/PolarClean
+with cosolvent none. Historical bath composition remains attached to each
+historical observation. A historical 10 wt% bath cannot be selected by changing
+the tunable parameters. At polymer_wt=17 and additive_wt=0 use mixing_temp=25 C
+because the polymer stock is undiluted.
+
+## Current knowledge and evidence
+
+The supplied canonical warm-start contains 119 selected films and 459 reviewed
+punch positions from August through October 15. It includes 103 water-bath
+films and 16 films with 10 wt% bath solvent. It is a selected set with passing
+positions, and chemistry remains notebook-inferred. It excludes the November
+16 independent recasts summarized below. Their processing and acceptance
+boundaries differ from the canonical warm-start's signed position review.
+Concentration is associated with a modulus/pore tradeoff in the selected
+water-bath history (Pearson r +0.482 for modulus, -0.553 for pore fraction).
+The October 15 subset weakens this pattern, with r -0.102 and -0.282. Higher
+solids could change load-bearing polymer content and exchange kinetics, while
+batch, casting, thickness and exposure also offer explanations. This evidence
+does not establish a universal concentration rule or measured microscopic
+pathway.
+
+Casting speed and exposure effects vary across campaigns. Surface exchange,
+nitrogen/humidity and deposited thickness are competing explanations. Record
+ambient and coupon context where available. Residence-time and temperature
+associations also change with campaign and recipe. Keep these variables fixed
+when investigating another variable rather than attributing a combined recipe
+change to one mechanism.
+
+September source code has a 10-minute second bath; November/current source
+has 30 minutes. Historical per-film execution parity remains unverified. This
+is separate from the tunable first-bath time. Coupon RH acquisition moved from
+early N2 supply to the end of cap hover in October, so values measured at those
+two stages cannot by themselves establish an environmental change or mechanism.
+
+November water-bath recasts represent 18 independent films across V1, V2, V4,
+V5. Pre/post-processing rows and multiple punches do not increase that count.
+For the five independent V2 films with two archived passing punches each,
+mean modulus was 246.70 bar, between-film sample SD 73.09 bar, and mean pore
+fraction 0.4583 with SD 0.0817. Values ranged from 158.44 to 354.94 bar and
+0.3228 to 0.5257. V2 rep1 has curve CV 0.1734, above the canonical selection's
+0.15 limit, so the five-film summary is a passing-punch sensitivity rather than
+the full canonical selection. Passing archived fits are a diagnostic; these
+recasts have not received the canonical warm-start's signed manual position review.
+
+V1 uses bath13 C and nitrogen exposure100 s, while V2 uses bath16 C and
+exposure120 s. Other listed tunables agree. Their contrast changes both bath
+temperature and exposure. V5's two films with two passing punches have mean
+pore estimate 0.7778 but modulus 120.42 to 272.01 bar. One of those two films,
+rep3, has curve CV 0.3498; rep1 has only one passing punch. Other recipe
+variables differ from V2. These attractive pore values
+motivate further inquiry without demonstrating reproducible joint gain.
+The separate 10 wt% bath V3 series has only one passing punch across five
+films and supplies no two-passing-punch film. It cannot establish bath benefit.
+
+## Adopted current baseline and observed clustering, 2026-12-02
+
+The earlier request to keep repeating V2 until its range narrows is superseded.
+Six distinct current films, run5-run10, are saved through 2026-12-02 03:13:59
+mini-PC time under the same V2 controls: polymer17, additive0, mixing25 C,
+bath16 C, speed15 mm/s, nitrogen true, prebath wait120 s, first bath1800 s,
+Polysulfone/PolarClean, no cosolvent, bath0 wt% casting solvent.
+
+| Film | Modulus mean, bar | Pore estimate mean | Passing positions / total |
+| --- | ---: | ---: | ---: |
+| run5 | 430.19 | 0.32615 | 4/4 |
+| run6 | 377.36 | 0.53703 | 4/4 |
+| run7 | 365.08 | 0.37730 | 3/4 |
+| run8 | 448.18 | 0.31655 | 3/4 |
+| run9 | 399.50 | 0.35783 | 4/4 |
+| run10 | 360.83 | 0.33225 | 4/4 |
+
+Equal-film mean +/- between-film SAMPLE SD (ddof=1), all six:
+modulus396.86 +/-35.89 bar, pore estimate0.3745 +/-0.0827,
+thickness136.02 +/-4.99 micrometers. Modulus between-film CV is about9.0%;
+five pore estimates cluster 0.316...0.3773; run6 is 0.5370.
+
+## Bath-temperature contrast (16->10->5 C) — answered
+
+Three completed colder-bath films under the V2 recipe otherwise fixed:
+
+| Film | bath_temp | Modulus mean, bar | Pore estimate mean | CV Mean |
+| --- | ---: | ---: | ---: | ---: |
+| run2 | 10 C | 251.69 | 0.4185 | 0.1412 |
+| run3 | 10 C | 348.25 | 0.4160 | — |
+| run4 | 5 C | 313.56 | 0.4638 | 0.1306 |
+
+All colder baths show lower modulus + higher pore estimate vs the V2 baseline
+(396.86 bar, pore 0.3745). The exploratory temperature contrast is answered:
+no universal colder-bath improvement direction is established, and the 6 C step
+has no verified quantitative effect-size forecast. Do not extend into
+indefinite replication without a new decision-relevant question.
+
+Known source correction: the September 17 wt%, 10 C observation (E˜220.46 bar,
+pore˜0.6739) used casting speed 18 mm/s and exposure 90 s, not 15 mm/s and
+120 s. Do not cite it as an exact match to the current V2 recipe or as an
+isolated temperature effect.
+
+## V2 repeat drift check — run13 completed, run14 in-flight
+
+run13 completed (saved 2026-12-03 12:22:12 EST): modulus 284.20 bar, pore
+estimate 0.5098, CV 0.2034, four position-level fits passed. This is an
+intermediate stopping-rule zone — clearly below the run5-run10 range but not
+in the ~220-250 bar bin seen for run11 (250.46) and run12 (220.75). The high
+CV (0.2034) reduces confidence. Three V2 repeats now all lean below baseline:
+run11=250.46, run12=220.75, run13=284.20.
+
+run14 in-flight (submitted 2026-12-03 14:29:33 EST): V2 drift-check repeat
+under identical controls (bath_temp=16, mixing_temp=25, pullcast_speed=15,
+nitrogen=true, coupon_to_bath_wait_time=120, nips_bath_wait_time=1800,
+polymer_wt=17, additive_wt=0). request_id=d29e175d-92c3-44c9-a27c-fc501041c094,
+attempt 1/3, acknowledged duplicate=False. Not yet in llm.csv. Observe; do
+not cancel, restart, or resubmit.
+
+Drift-check stopping rule (one film, applied to run14):
+- if run14 returns modulus ~360-430 bar (run5-run10 range): drift was
+  transient, exploration resumes;
+- if run14 returns modulus ~220-285 bar: the baseline has shifted, operator
+  review is warranted before further exploration;
+- intermediate with high CV: state uncertainty, compare decision value of
+  another V2 repeat vs. another condition.
+
+Do not require a fixed number of clean films or increasingly narrow uncertainty
+before exploring. Provisional findings may remain uncertain.
+
+## Process and port status
+
+run_loop is active (verified at this review; identity must be re-verified at
+each review, not pinned to a process number). Listener port ownership was
+access-denied: UNKNOWN, not confirmed termination. Quiet logs and absent new
+measurements do not establish failure. Active log:
+logs/run_2026-12-03_08-16.log.
+
+If an unexpected run_loop exit or unrecoverable pipeline failure is confirmed,
+stop scientific updates, preserve evidence, report the error and last known
+request/result state, and pause this Goal pending operator recovery. Do not
+restart or resubmit automatically.
+
+## Repeat allocation for EVERY condition
+
+Assess reproducibility throughout exploration and targeted confirmation. Do not
+require a fixed number of clean films, a precise mean/SD or a narrowing observed
+range at every recipe before exploring another condition. Six V2 films describe
+the current reference; six is not a required startup count or a default
+allocation. Exploratory findings may remain provisional while other informative
+conditions are tested. Do not seek confirmation of every small observed
+difference.
+
+Before choosing a same-condition repeat, state the unresolved question, plausible
+outcomes, how each outcome could change the next experiment or conclusion, and
+its stopping rule. Compare that decision value with testing another condition
+under the limited experiment budget. Target repeats to promising improvements,
+consequential unexpected outcomes or justified reference-drift checks after stock
+or protocol changes. Deprioritize repeats whose plausible outcomes would leave
+the next choice unchanged. Independent repeats improve estimation of means and
+variance; they do not themselves reduce intrinsic manufacturing variation.
+
+Apply this policy to all reference and candidate recipes, including V2. Keep
+small single-film differences provisional instead of blocking all exploration.
+Do not move a required clean-film count or promise to reduce an existing range;
+estimated SD may rise or fall. Retain run6 and the run8 quality sensitivity.
+
+The adopted reasoning and source tables are in the current campaign's
+mas/rounds/v2-repeatability/attempt-1/inquiry.md and decision.md, and the shared
+knowledge topic data/knowledge/polysulfone_polarclean/repeatability.md.
+Relevant contents are included above so a file path is not the only evidence
+available to this recommendation. Preserve operator settings and fresh bounds.
+
+## Known source correction
+
+The provider's historical comparison contains a parameter mismatch: the
+September 17 wt%, 10 C observation with modulus approximately 220.46 bar and
+pore estimate approximately 0.6739 used casting speed 18 mm/s and exposure
+90 s, not 15 mm/s and 120 s. Do not cite it as an exact match to the current
+V2 recipe or as an isolated temperature effect. Preserve the original provider
+response while annotating this correction wherever the observation is used.
+Historical evidence does not establish a universal colder-bath improvement
+direction, and a 6 C step has no verified quantitative effect-size forecast.
+
+## Fresh feasible conditions and stock constraints supplied by Python follow.
+{{ ranges }}
+
+Return a single JSON object (a json code fence is fine) with exactly these
+keys: mixing_temp, bath_temp, pullcast_speed, nitrogen,
+coupon_to_bath_wait_time, nips_bath_wait_time, polymer_wt, additive_wt. Do not
+add a wrapping key or omit any key. Cosolvent identity and NIPS-bath solvent
+identity/concentration are manually controlled semi-batch context and are not
+yours to change.
+

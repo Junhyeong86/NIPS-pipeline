@@ -92,3 +92,14 @@ The old failed request is preserved. New request 1b04d4d3-54ed-4c3a-90cc-107d4b2
 ## Operator-discarded 10 C attempt, 2026-12-02T14:30:37-05:00
 
 The operator chose to discard the interrupted first 10 C film and prepare a fresh film under the same saved 10 C recipe. This is replacement of an incomplete attempt, not an independent completed replicate or a zero-valued result. Six completed V2 films remain in the campaign. Request 1b04d4d3-54ed-4c3a-90cc-107d4b2d35b1 is preserved as an abandoned incomplete attempt; its robot terminal status was not re-queried. New request b2767c52-9e16-4a27-a63c-06010d1a5441 is prepared and unsubmitted. No new OpenRouter call was made. Operator manages coupon removal, OT-2 state and inventory. Mini PC loop remains stopped; operator startup will submit the new request using the cached recipe. Evidence and receipt: C:\Users\opentrons\Documents\Auto-Membranes-recovery-backups\begins_2026-12-01\discarded-10c-2026-12-02_14-30-37.
+
+## Superseding correction — 2026-12-03, 17-film reassessment
+
+The original text above is preserved as dated history. Any classification of run11
+as an identical V2 repeat is withdrawn: params.json records casting20mm/s versus
+V2's15mm/s. There are nine exact V2 films through run14: early run5–10 and late
+run12–14. Counts and drift deductions that included run11 as V2 are superseded.
+Use [the new integrated inquiry](../../hypothesis-reassessment/attempt-1/inquiry.md)
+and [decision](../../hypothesis-reassessment/attempt-1/decision.md) for the complete
+17-film record, directional physical rivals, contradictory evidence and current
+provisional question. The original provider response is not rewritten.

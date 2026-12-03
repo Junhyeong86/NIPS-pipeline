@@ -1,0 +1,49 @@
+{
+  "review_scope": "report-only exact design; no physical release or device calls",
+  "candidate": {
+    "mixing_temp": 25,
+    "bath_temp": 20,
+    "pullcast_speed": 15,
+    "nitrogen": true,
+    "coupon_to_bath_wait_time": 120,
+    "nips_bath_wait_time": 1800,
+    "polymer_wt": 17,
+    "additive_wt": 0
+  },
+  "source_base_ranges": "The \"mixing_temp\" can be between 25 and 80 degrees Celsius. The \"bath_temp\" can be between 5 and 25 degrees Celsius. The \"pullcast_speed\" can be between 1 and 20 mm/s. The \"coupon_to_bath_wait_time\" can be between 0 and 600 seconds. The \"nips_bath_wait_time\" can be between 1200 and 1800seconds. The \"nitrogen\" can be either True or False.",
+  "stock_vertices": [
+    [
+      17.0,
+      0.0
+    ],
+    [
+      17.0,
+      4.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "stock_metadata_source_initial_suggestion": {
+    "polymer_stock_wt_percent": 17.0,
+    "additive_stock_polymer_wt_percent": 17.0,
+    "additive_stock_additive_wt_percent": 4.0,
+    "stock_mode": "two_bottle"
+  },
+  "checks": {
+    "mixing_temp": true,
+    "bath_temp": true,
+    "pullcast_speed": true,
+    "coupon_to_bath_wait_time": true,
+    "nips_bath_wait_time": true,
+    "nitrogen_boolean": true,
+    "additive_lock_zero": true,
+    "joint_target_unchanged": true,
+    "undiluted_stock": true,
+    "stock_mixing_rule": true,
+    "comparator_differs_only_bath": true,
+    "fixed_context_preserved": true
+  },
+  "all_checks_pass": true
+}

@@ -1,5 +1,13 @@
 # V2 repeatability and prospective effect assessment
 
+Current judgment: the **2026-12-03 retrospective 17-film amendment below**
+and its [integrated inquiry](../../results/begins_2026-12-01/mas/rounds/hypothesis-reassessment/attempt-1/inquiry.md) supersede conflicting older claims.
+
+The intervening earlier text is retained as dated history, not a current
+instruction to use an invariant six-film baseline.
+
+## Preserved earlier record
+
 Updated 2026-12-02 after the operator reviewed the complete same-recipe
 comparison and agreed to use the observed spread when judging future hypotheses.
 This is an adopted descriptive baseline, not an independently reviewed causal
@@ -153,3 +161,43 @@ and [provenance](../../results/begins_2026-12-01/mas/rounds/v2-repeatability/att
 contain the numerical evidence and input hashes. Raw-byte current `agg.csv` and
 `reps.csv` snapshots are retained in that artifact directory. This dated snapshot
 ends at run10; later saved films must be read before later decisions are made.
+
+## 2026-12-03 retrospective 17-film reassessment
+
+This amendment supersedes conflicting undated/current claims above while preserving
+their dated meanings. New explanations are outcome-exposed hypotheses, not original
+prospective predictions. See the [integrated inquiry](../../results/begins_2026-12-01/mas/rounds/hypothesis-reassessment/attempt-1/inquiry.md), its original numerical
+artifacts and actual independent review. The prospective choice and criteria are in
+[decision.md](../../results/begins_2026-12-01/mas/rounds/hypothesis-reassessment/attempt-1/decision.md). No physical experiment was run
+for this reassessment.
+
+**Corrected units and dated regimes:**17 films contain nine exact V2 films:
+run5–10 early(n6) and run12–14 late(n3). run11 is speed20 and must never increase
+the identical-recipe count. Early equal-film E396.86+/-35.89/F0.37452+/-0.08268
+contrasts with late E234.94+/-43.92/F0.51808+/-0.00779. Late CV<=0.15 retains
+only run12; do not claim tight precision from the three-film F SD or replace
+the measured other films with missing/zero values. No-toe sensitivities still
+differ: early n5 E386.59/F0.38611; late n2 E252.48/F0.51451.
+
+The older table's 'current six' is a dated early snapshot, not the entire current
+campaign. November's five recasts E246.70+/-73.09 overlap the later current E
+range, so the shift does not by itself establish equipment failure. Do not pool
+all periods as one immutable error band or declare a unique drift cause from
+one modulus bin. Repeats estimate variation; they do not shrink manufacturing
+variability or guarantee convergence.
+
+**Data tests of simple physical rivals:** Reported thickness changes136.02->132.98um
+cannot alone explain E396.86->234.94. Mean E/thickness changes2.9195->1.7630,
+and F*thickness50.9488->68.8840um. Mean densification-slope/E changes1.3085->3.0802,
+remaining1.3548->2.9278 without toe-subtracted films. Thus one vertical stress
+scale or reported thickness scale alone does not describe the curves. These
+dependent descriptors do not verify a morphology, sensor or solvent mechanism;
+combined processing and physical accounts remain possible.
+
+Logged couponRH changes with period, whereas pooled historical RH/E association
+is weak(r≈−0.019 across water records). Treat current RH as an applicability clue,
+not a universal humidity direction. No new SEM, independent porosimetry, calibration
+or common raw-curve refit was performed. State unresolved state changes and
+review actual context before using initial-film comparisons as causal effects.
+The next question is a bounded new-temperature screen, not another default V2
+repeat or an attempt to force E back into360–430bar.

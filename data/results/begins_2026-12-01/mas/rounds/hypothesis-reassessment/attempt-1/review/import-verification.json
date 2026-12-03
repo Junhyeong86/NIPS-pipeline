@@ -1,0 +1,91 @@
+{
+  "snapshot_films": 17,
+  "raw_file_hashes_checked": 207,
+  "conditions": [
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run5",
+      "csvs": 8,
+      "images": 2
+    },
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run6",
+      "csvs": 8,
+      "images": 2
+    },
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run7",
+      "csvs": 8,
+      "images": 2
+    },
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run8",
+      "csvs": 8,
+      "images": 2
+    },
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run9",
+      "csvs": 8,
+      "images": 2
+    },
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10",
+      "csvs": 8,
+      "images": 2
+    },
+    {
+      "name": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run2",
+      "csvs": 8,
+      "images": 2
+    },
+    {
+      "name": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run3",
+      "csvs": 8,
+      "images": 2
+    },
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run11",
+      "csvs": 8,
+      "images": 2
+    },
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-300s-N2-1800s",
+      "csvs": 8,
+      "images": 2
+    },
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s",
+      "csvs": 8,
+      "images": 2
+    },
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1200s",
+      "csvs": 8,
+      "images": 2
+    },
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+      "csvs": 8,
+      "images": 2
+    },
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run12",
+      "csvs": 8,
+      "images": 2
+    },
+    {
+      "name": "17-0add-5deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s",
+      "csvs": 8,
+      "images": 2
+    },
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run13",
+      "csvs": 8,
+      "images": 2
+    },
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run14",
+      "csvs": 8,
+      "images": 2
+    }
+  ]
+}

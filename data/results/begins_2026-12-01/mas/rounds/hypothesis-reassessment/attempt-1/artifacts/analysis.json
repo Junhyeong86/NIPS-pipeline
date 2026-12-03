@@ -1,0 +1,967 @@
+{
+  "analysis_unit": "one completed synthesis/film; punches and processing variants are not independent films",
+  "completed_films": 17,
+  "true_V2_completed": 9,
+  "cohorts": {
+    "early_V2_six": {
+      "n_films": 6,
+      "Elastic Modulus Mean": {
+        "n": 6,
+        "mean": 396.857672690937,
+        "sample_sd": 35.88894486376429,
+        "min": 360.83488330304834,
+        "max": 448.1842481701226
+      },
+      "Pore Fraction Mean": {
+        "n": 6,
+        "mean": 0.37451691841333823,
+        "sample_sd": 0.08268363148339603,
+        "min": 0.316548222075276,
+        "max": 0.5370293894910337
+      },
+      "Thickness Mean": {
+        "n": 6,
+        "mean": 136.0232239309109,
+        "sample_sd": 4.987239945475392,
+        "min": 129.8653280194668,
+        "max": 142.74496555256567
+      },
+      "Slope Plateau Mean": {
+        "n": 6,
+        "mean": 175.88725823931432,
+        "sample_sd": 21.83933920030636,
+        "min": 135.77734550732677,
+        "max": 193.9584981639645
+      },
+      "Slope Densification Mean": {
+        "n": 6,
+        "mean": 515.6423518799222,
+        "sample_sd": 50.78193127728663,
+        "min": 433.2865904990611,
+        "max": 564.7905485840231
+      },
+      "Creep Strain Mean": {
+        "n": 6,
+        "mean": 0.12119366645974283,
+        "sample_sd": 0.0371371779444014,
+        "min": 0.054058782008287,
+        "max": 0.1538725360757208
+      },
+      "Coupon Humidity Mean": {
+        "n": 3,
+        "mean": 3.8066666666666666,
+        "sample_sd": 0.02516611478423597,
+        "min": 3.78,
+        "max": 3.83
+      },
+      "Humidity Mean": {
+        "n": 1,
+        "mean": 18.22,
+        "sample_sd": null,
+        "min": 18.22,
+        "max": 18.22
+      }
+    },
+    "early_V2_numeric_five": {
+      "n_films": 5,
+      "Elastic Modulus Mean": {
+        "n": 5,
+        "mean": 386.5923575950999,
+        "sample_sd": 28.63032045169475,
+        "min": 360.83488330304834,
+        "max": 430.1869279875556
+      },
+      "Pore Fraction Mean": {
+        "n": 5,
+        "mean": 0.38611065768095065,
+        "sample_sd": 0.08681945471818057,
+        "min": 0.3261491595435167,
+        "max": 0.5370293894910337
+      },
+      "Thickness Mean": {
+        "n": 5,
+        "mean": 134.6788756065799,
+        "sample_sd": 4.187619814846592,
+        "min": 129.8653280194668,
+        "max": 139.09140237194467
+      },
+      "Slope Plateau Mean": {
+        "n": 5,
+        "mean": 173.3938986809462,
+        "sample_sd": 23.442900987884464,
+        "min": 135.77734550732677,
+        "max": 193.9584981639645
+      },
+      "Slope Densification Mean": {
+        "n": 5,
+        "mean": 522.221738043389,
+        "sample_sd": 53.84090696815659,
+        "min": 433.2865904990611,
+        "max": 564.7905485840231
+      },
+      "Creep Strain Mean": {
+        "n": 5,
+        "mean": 0.11535818757950954,
+        "sample_sd": 0.03832187859278693,
+        "min": 0.054058782008287,
+        "max": 0.1538725360757208
+      },
+      "Coupon Humidity Mean": {
+        "n": 3,
+        "mean": 3.8066666666666666,
+        "sample_sd": 0.02516611478423597,
+        "min": 3.78,
+        "max": 3.83
+      },
+      "Humidity Mean": {
+        "n": 1,
+        "mean": 18.22,
+        "sample_sd": null,
+        "min": 18.22,
+        "max": 18.22
+      }
+    },
+    "late_V2_three": {
+      "n_films": 3,
+      "Elastic Modulus Mean": {
+        "n": 3,
+        "mean": 234.94417101084687,
+        "sample_sd": 43.918759943372926,
+        "min": 199.87430513300177,
+        "max": 284.20347715785795
+      },
+      "Pore Fraction Mean": {
+        "n": 3,
+        "mean": 0.5180840620553864,
+        "sample_sd": 0.007787229013009168,
+        "min": 0.5097913447064764,
+        "max": 0.5252410792839399
+      },
+      "Thickness Mean": {
+        "n": 3,
+        "mean": 132.9841633232289,
+        "sample_sd": 4.307682439921837,
+        "min": 128.59726053879066,
+        "max": 137.2079942300036
+      },
+      "Slope Plateau Mean": {
+        "n": 3,
+        "mean": 96.22518970414656,
+        "sample_sd": 4.750571653557618,
+        "min": 91.10355838187166,
+        "max": 100.4873579109384
+      },
+      "Slope Densification Mean": {
+        "n": 3,
+        "mean": 707.9609967479738,
+        "sample_sd": 41.07892717304679,
+        "min": 676.5665307909537,
+        "max": 754.4522045940389
+      },
+      "Creep Strain Mean": {
+        "n": 3,
+        "mean": 0.06685656723062057,
+        "sample_sd": 0.006981505427642876,
+        "min": 0.0627396028977964,
+        "max": 0.074917496526987
+      },
+      "Coupon Humidity Mean": {
+        "n": 3,
+        "mean": 35.60666666666667,
+        "sample_sd": 1.8517649238856766,
+        "min": 33.71,
+        "max": 37.41
+      },
+      "Humidity Mean": {
+        "n": 3,
+        "mean": 32.36,
+        "sample_sd": 2.2570112981551516,
+        "min": 30.05,
+        "max": 34.56
+      }
+    },
+    "late_V2_numeric_only": {
+      "n_films": 1,
+      "Elastic Modulus Mean": {
+        "n": 1,
+        "mean": 220.7547307416809,
+        "sample_sd": null,
+        "min": 220.7547307416809,
+        "max": 220.7547307416809
+      },
+      "Pore Fraction Mean": {
+        "n": 1,
+        "mean": 0.519219762175743,
+        "sample_sd": null,
+        "min": 0.519219762175743,
+        "max": 0.519219762175743
+      },
+      "Thickness Mean": {
+        "n": 1,
+        "mean": 128.59726053879066,
+        "sample_sd": null,
+        "min": 128.59726053879066,
+        "max": 128.59726053879066
+      },
+      "Slope Plateau Mean": {
+        "n": 1,
+        "mean": 97.08465281962962,
+        "sample_sd": null,
+        "min": 97.08465281962962,
+        "max": 97.08465281962962
+      },
+      "Slope Densification Mean": {
+        "n": 1,
+        "mean": 754.4522045940389,
+        "sample_sd": null,
+        "min": 754.4522045940389,
+        "max": 754.4522045940389
+      },
+      "Creep Strain Mean": {
+        "n": 1,
+        "mean": 0.0627396028977964,
+        "sample_sd": null,
+        "min": 0.0627396028977964,
+        "max": 0.0627396028977964
+      },
+      "Coupon Humidity Mean": {
+        "n": 1,
+        "mean": 33.71,
+        "sample_sd": null,
+        "min": 33.71,
+        "max": 33.71
+      },
+      "Humidity Mean": {
+        "n": 1,
+        "mean": 30.05,
+        "sample_sd": null,
+        "min": 30.05,
+        "max": 30.05
+      }
+    },
+    "early_V2_no_toe": {
+      "n_films": 5,
+      "Elastic Modulus Mean": {
+        "n": 5,
+        "mean": 386.5923575950999,
+        "sample_sd": 28.63032045169475,
+        "min": 360.83488330304834,
+        "max": 430.1869279875556
+      },
+      "Pore Fraction Mean": {
+        "n": 5,
+        "mean": 0.38611065768095065,
+        "sample_sd": 0.08681945471818057,
+        "min": 0.3261491595435167,
+        "max": 0.5370293894910337
+      },
+      "Thickness Mean": {
+        "n": 5,
+        "mean": 134.6788756065799,
+        "sample_sd": 4.187619814846592,
+        "min": 129.8653280194668,
+        "max": 139.09140237194467
+      },
+      "Slope Plateau Mean": {
+        "n": 5,
+        "mean": 173.3938986809462,
+        "sample_sd": 23.442900987884464,
+        "min": 135.77734550732677,
+        "max": 193.9584981639645
+      },
+      "Slope Densification Mean": {
+        "n": 5,
+        "mean": 522.221738043389,
+        "sample_sd": 53.84090696815659,
+        "min": 433.2865904990611,
+        "max": 564.7905485840231
+      },
+      "Creep Strain Mean": {
+        "n": 5,
+        "mean": 0.11535818757950954,
+        "sample_sd": 0.03832187859278693,
+        "min": 0.054058782008287,
+        "max": 0.1538725360757208
+      },
+      "Coupon Humidity Mean": {
+        "n": 3,
+        "mean": 3.8066666666666666,
+        "sample_sd": 0.02516611478423597,
+        "min": 3.78,
+        "max": 3.83
+      },
+      "Humidity Mean": {
+        "n": 1,
+        "mean": 18.22,
+        "sample_sd": null,
+        "min": 18.22,
+        "max": 18.22
+      }
+    },
+    "late_V2_no_toe": {
+      "n_films": 2,
+      "Elastic Modulus Mean": {
+        "n": 2,
+        "mean": 252.4791039497694,
+        "sample_sd": 44.86503884866444,
+        "min": 220.7547307416809,
+        "max": 284.20347715785795
+      },
+      "Pore Fraction Mean": {
+        "n": 2,
+        "mean": 0.5145055534411096,
+        "sample_sd": 0.0066668979283761145,
+        "min": 0.5097913447064764,
+        "max": 0.519219762175743
+      },
+      "Thickness Mean": {
+        "n": 2,
+        "mean": 132.90262738439714,
+        "sample_sd": 6.0887081840481425,
+        "min": 128.59726053879066,
+        "max": 137.2079942300036
+      },
+      "Slope Plateau Mean": {
+        "n": 2,
+        "mean": 98.78600536528401,
+        "sample_sd": 2.4060758444424253,
+        "min": 97.08465281962962,
+        "max": 100.4873579109384
+      },
+      "Slope Densification Mean": {
+        "n": 2,
+        "mean": 723.6582297264838,
+        "sample_sd": 43.54925689707259,
+        "min": 692.8642548589288,
+        "max": 754.4522045940389
+      },
+      "Creep Strain Mean": {
+        "n": 2,
+        "mean": 0.06882854971239169,
+        "sample_sd": 0.008611071165769127,
+        "min": 0.0627396028977964,
+        "max": 0.074917496526987
+      },
+      "Coupon Humidity Mean": {
+        "n": 2,
+        "mean": 34.705,
+        "sample_sd": 1.407142494561231,
+        "min": 33.71,
+        "max": 35.7
+      },
+      "Humidity Mean": {
+        "n": 2,
+        "mean": 31.259999999999998,
+        "sample_sd": 1.7111984104714437,
+        "min": 30.05,
+        "max": 32.47
+      }
+    }
+  },
+  "shape_diagnostics": {
+    "early_V2_six": {
+      "plateau_over_E": 0.44472976637036865,
+      "densification_over_E": 1.3085357312149264,
+      "E_over_thickness": 2.9194895952837197,
+      "F_times_thickness": 50.948790818198404
+    },
+    "early_V2_numeric_five": {
+      "plateau_over_E": 0.4496236554319316,
+      "densification_over_E": 1.354820125304718,
+      "E_over_thickness": 2.875436473916443,
+      "F_times_thickness": 52.10141597066585
+    },
+    "late_V2_three": {
+      "plateau_over_E": 0.4163882681610854,
+      "densification_over_E": 3.0801599944382834,
+      "E_over_thickness": 1.7630406888254286,
+      "F_times_thickness": 68.88402814566143
+    },
+    "late_V2_numeric_only": {
+      "plateau_over_E": 0.4397851520257318,
+      "densification_over_E": 3.4176037906832955,
+      "E_over_thickness": 1.7166363405936742,
+      "F_times_thickness": 66.77023903340294
+    },
+    "early_V2_no_toe": {
+      "plateau_over_E": 0.4496236554319316,
+      "densification_over_E": 1.354820125304718,
+      "E_over_thickness": 2.875436473916443,
+      "F_times_thickness": 52.10141597066585
+    },
+    "late_V2_no_toe": {
+      "plateau_over_E": 0.3966802756494958,
+      "densification_over_E": 2.927759984433014,
+      "E_over_thickness": 1.89398478270079,
+      "F_times_thickness": 68.35884345819747
+    }
+  },
+  "bath5_temporal_bracket": {
+    "test": "17-0add-5deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s",
+    "reference_names": [
+      "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run12",
+      "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run13"
+    ],
+    "delta_E_vs_prior_V2": 92.80412308075174,
+    "delta_E_vs_following_V2": 29.355376664574692,
+    "delta_F_vs_prior_V2": -0.055388439751414775,
+    "delta_F_vs_following_V2": -0.04596002228214818
+  },
+  "historical": {
+    "n": 119,
+    "water": 103,
+    "bath_10wt": 16,
+    "selected_position_count": 459,
+    "strata": {
+      "all_water": {
+        "n": 103,
+        "correlations": {
+          "polymer_wt": {
+            "Elastic Modulus Mean": {
+              "n": 103,
+              "r": 0.48245306069484545
+            },
+            "Pore Fraction Mean": {
+              "n": 103,
+              "r": -0.5533221579463569
+            }
+          },
+          "bath_temp": {
+            "Elastic Modulus Mean": {
+              "n": 103,
+              "r": 0.04681804383302491
+            },
+            "Pore Fraction Mean": {
+              "n": 103,
+              "r": -0.15937934004723708
+            }
+          },
+          "pullcast_speed": {
+            "Elastic Modulus Mean": {
+              "n": 103,
+              "r": 0.19331309438164662
+            },
+            "Pore Fraction Mean": {
+              "n": 103,
+              "r": -0.351203303160792
+            }
+          },
+          "coupon_to_bath_wait_time": {
+            "Elastic Modulus Mean": {
+              "n": 103,
+              "r": 0.024588760378841102
+            },
+            "Pore Fraction Mean": {
+              "n": 103,
+              "r": 0.22646925404589283
+            }
+          },
+          "nips_bath_wait_time": {
+            "Elastic Modulus Mean": {
+              "n": 103,
+              "r": 0.3388117873288038
+            },
+            "Pore Fraction Mean": {
+              "n": 103,
+              "r": -0.2001868844551734
+            }
+          },
+          "Coupon Humidity Mean": {
+            "Elastic Modulus Mean": {
+              "n": 102,
+              "r": -0.018724060992018145
+            },
+            "Pore Fraction Mean": {
+              "n": 102,
+              "r": -0.3195930193828452
+            }
+          }
+        }
+      },
+      "2026-08-21-exploration-mode": {
+        "n": 1,
+        "correlations": {
+          "polymer_wt": {
+            "Elastic Modulus Mean": {
+              "n": 1,
+              "r": null
+            },
+            "Pore Fraction Mean": {
+              "n": 1,
+              "r": null
+            }
+          },
+          "bath_temp": {
+            "Elastic Modulus Mean": {
+              "n": 1,
+              "r": null
+            },
+            "Pore Fraction Mean": {
+              "n": 1,
+              "r": null
+            }
+          },
+          "pullcast_speed": {
+            "Elastic Modulus Mean": {
+              "n": 1,
+              "r": null
+            },
+            "Pore Fraction Mean": {
+              "n": 1,
+              "r": null
+            }
+          },
+          "coupon_to_bath_wait_time": {
+            "Elastic Modulus Mean": {
+              "n": 1,
+              "r": null
+            },
+            "Pore Fraction Mean": {
+              "n": 1,
+              "r": null
+            }
+          },
+          "nips_bath_wait_time": {
+            "Elastic Modulus Mean": {
+              "n": 1,
+              "r": null
+            },
+            "Pore Fraction Mean": {
+              "n": 1,
+              "r": null
+            }
+          },
+          "Coupon Humidity Mean": {
+            "Elastic Modulus Mean": {
+              "n": 0,
+              "r": null
+            },
+            "Pore Fraction Mean": {
+              "n": 0,
+              "r": null
+            }
+          }
+        }
+      },
+      "2026-08-22-exploration-mode": {
+        "n": 27,
+        "correlations": {
+          "polymer_wt": {
+            "Elastic Modulus Mean": {
+              "n": 27,
+              "r": 0.6452710293825478
+            },
+            "Pore Fraction Mean": {
+              "n": 27,
+              "r": -0.6971043024064042
+            }
+          },
+          "bath_temp": {
+            "Elastic Modulus Mean": {
+              "n": 27,
+              "r": 0.2466184143119094
+            },
+            "Pore Fraction Mean": {
+              "n": 27,
+              "r": -0.04812190677548885
+            }
+          },
+          "pullcast_speed": {
+            "Elastic Modulus Mean": {
+              "n": 27,
+              "r": -0.12201615204975239
+            },
+            "Pore Fraction Mean": {
+              "n": 27,
+              "r": -0.024367624675021935
+            }
+          },
+          "coupon_to_bath_wait_time": {
+            "Elastic Modulus Mean": {
+              "n": 27,
+              "r": 0.24470373731450354
+            },
+            "Pore Fraction Mean": {
+              "n": 27,
+              "r": 0.2144290692922678
+            }
+          },
+          "nips_bath_wait_time": {
+            "Elastic Modulus Mean": {
+              "n": 27,
+              "r": 0.15288405585436357
+            },
+            "Pore Fraction Mean": {
+              "n": 27,
+              "r": -0.39148346534121475
+            }
+          },
+          "Coupon Humidity Mean": {
+            "Elastic Modulus Mean": {
+              "n": 27,
+              "r": 0.01624468889843164
+            },
+            "Pore Fraction Mean": {
+              "n": 27,
+              "r": -0.3092372056107209
+            }
+          }
+        }
+      },
+      "2026-09-21": {
+        "n": 25,
+        "correlations": {
+          "polymer_wt": {
+            "Elastic Modulus Mean": {
+              "n": 25,
+              "r": 0.39154485107869647
+            },
+            "Pore Fraction Mean": {
+              "n": 25,
+              "r": -0.07674373434037336
+            }
+          },
+          "bath_temp": {
+            "Elastic Modulus Mean": {
+              "n": 25,
+              "r": -0.4420164093270441
+            },
+            "Pore Fraction Mean": {
+              "n": 25,
+              "r": 0.29818513520845463
+            }
+          },
+          "pullcast_speed": {
+            "Elastic Modulus Mean": {
+              "n": 25,
+              "r": 0.39557849211472423
+            },
+            "Pore Fraction Mean": {
+              "n": 25,
+              "r": -0.09604715554326579
+            }
+          },
+          "coupon_to_bath_wait_time": {
+            "Elastic Modulus Mean": {
+              "n": 25,
+              "r": -0.15022017458363002
+            },
+            "Pore Fraction Mean": {
+              "n": 25,
+              "r": 0.23384586957072098
+            }
+          },
+          "nips_bath_wait_time": {
+            "Elastic Modulus Mean": {
+              "n": 25,
+              "r": 0.3067819877333237
+            },
+            "Pore Fraction Mean": {
+              "n": 25,
+              "r": -0.026568094458760506
+            }
+          },
+          "Coupon Humidity Mean": {
+            "Elastic Modulus Mean": {
+              "n": 25,
+              "r": -0.1765719135723972
+            },
+            "Pore Fraction Mean": {
+              "n": 25,
+              "r": -0.06166158048513028
+            }
+          }
+        }
+      },
+      "2026-09-25": {
+        "n": 12,
+        "correlations": {
+          "polymer_wt": {
+            "Elastic Modulus Mean": {
+              "n": 12,
+              "r": null
+            },
+            "Pore Fraction Mean": {
+              "n": 12,
+              "r": null
+            }
+          },
+          "bath_temp": {
+            "Elastic Modulus Mean": {
+              "n": 12,
+              "r": 0.12975600737453605
+            },
+            "Pore Fraction Mean": {
+              "n": 12,
+              "r": -0.19551474345290976
+            }
+          },
+          "pullcast_speed": {
+            "Elastic Modulus Mean": {
+              "n": 12,
+              "r": -0.5080042318653613
+            },
+            "Pore Fraction Mean": {
+              "n": 12,
+              "r": 0.5767631773176525
+            }
+          },
+          "coupon_to_bath_wait_time": {
+            "Elastic Modulus Mean": {
+              "n": 12,
+              "r": 0.44574053089910926
+            },
+            "Pore Fraction Mean": {
+              "n": 12,
+              "r": -0.22756091967962344
+            }
+          },
+          "nips_bath_wait_time": {
+            "Elastic Modulus Mean": {
+              "n": 12,
+              "r": null
+            },
+            "Pore Fraction Mean": {
+              "n": 12,
+              "r": null
+            }
+          },
+          "Coupon Humidity Mean": {
+            "Elastic Modulus Mean": {
+              "n": 12,
+              "r": -0.1063628999653876
+            },
+            "Pore Fraction Mean": {
+              "n": 12,
+              "r": 0.10142519120455323
+            }
+          }
+        }
+      },
+      "2026-10-15": {
+        "n": 38,
+        "correlations": {
+          "polymer_wt": {
+            "Elastic Modulus Mean": {
+              "n": 38,
+              "r": 0.45544556822405147
+            },
+            "Pore Fraction Mean": {
+              "n": 38,
+              "r": -0.2943066582515274
+            }
+          },
+          "bath_temp": {
+            "Elastic Modulus Mean": {
+              "n": 38,
+              "r": 0.26571402585449044
+            },
+            "Pore Fraction Mean": {
+              "n": 38,
+              "r": -0.044468156610947406
+            }
+          },
+          "pullcast_speed": {
+            "Elastic Modulus Mean": {
+              "n": 38,
+              "r": 0.22906068912464794
+            },
+            "Pore Fraction Mean": {
+              "n": 38,
+              "r": -0.12149487153330664
+            }
+          },
+          "coupon_to_bath_wait_time": {
+            "Elastic Modulus Mean": {
+              "n": 38,
+              "r": 0.0906016754528827
+            },
+            "Pore Fraction Mean": {
+              "n": 38,
+              "r": 0.03575219908416269
+            }
+          },
+          "nips_bath_wait_time": {
+            "Elastic Modulus Mean": {
+              "n": 38,
+              "r": 0.23244499085951467
+            },
+            "Pore Fraction Mean": {
+              "n": 38,
+              "r": -0.12768617672154614
+            }
+          },
+          "Coupon Humidity Mean": {
+            "Elastic Modulus Mean": {
+              "n": 38,
+              "r": 0.05027059332947373
+            },
+            "Pore Fraction Mean": {
+              "n": 38,
+              "r": 0.2607093821125415
+            }
+          }
+        }
+      }
+    },
+    "V2_control_matched_factor_slices": {
+      "mixing_temp": [
+        {
+          "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s",
+          "campaign": "2026-09-25",
+          "mixing_temp": "25",
+          "Elastic Modulus Mean": "273.47075026831334",
+          "Pore Fraction Mean": "0.5185762309024867"
+        }
+      ],
+      "bath_temp": [
+        {
+          "name": "17-0add-20deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s",
+          "campaign": "2026-09-25",
+          "bath_temp": "20",
+          "Elastic Modulus Mean": "251.39863773583357",
+          "Pore Fraction Mean": "0.41955639934991656"
+        },
+        {
+          "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s",
+          "campaign": "2026-09-25",
+          "bath_temp": "16",
+          "Elastic Modulus Mean": "273.47075026831334",
+          "Pore Fraction Mean": "0.5185762309024867"
+        }
+      ],
+      "pullcast_speed": [
+        {
+          "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s",
+          "campaign": "2026-09-25",
+          "pullcast_speed": "15.0",
+          "Elastic Modulus Mean": "273.47075026831334",
+          "Pore Fraction Mean": "0.5185762309024867"
+        }
+      ],
+      "nitrogen": [
+        {
+          "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s",
+          "campaign": "2026-09-25",
+          "nitrogen": "True",
+          "Elastic Modulus Mean": "273.47075026831334",
+          "Pore Fraction Mean": "0.5185762309024867"
+        }
+      ],
+      "coupon_to_bath_wait_time": [
+        {
+          "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s",
+          "campaign": "2026-09-25",
+          "coupon_to_bath_wait_time": "120",
+          "Elastic Modulus Mean": "273.47075026831334",
+          "Pore Fraction Mean": "0.5185762309024867"
+        }
+      ],
+      "nips_bath_wait_time": [
+        {
+          "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s",
+          "campaign": "2026-09-25",
+          "nips_bath_wait_time": "1800",
+          "Elastic Modulus Mean": "273.47075026831334",
+          "Pore Fraction Mean": "0.5185762309024867"
+        }
+      ],
+      "polymer_wt": [
+        {
+          "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s",
+          "campaign": "2026-09-25",
+          "polymer_wt": "17.0",
+          "Elastic Modulus Mean": "273.47075026831334",
+          "Pore Fraction Mean": "0.5185762309024867"
+        }
+      ],
+      "additive_wt": [
+        {
+          "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s",
+          "campaign": "2026-09-25",
+          "additive_wt": "0.0",
+          "Elastic Modulus Mean": "273.47075026831334",
+          "Pore Fraction Mean": "0.5185762309024867"
+        }
+      ]
+    },
+    "october_all_baths_concentration": {
+      "n": 54,
+      "note": "Mixed bath contexts; not the water-only October stratum",
+      "Elastic Modulus Mean": {
+        "n": 54,
+        "r": -0.10191428784648693
+      },
+      "Pore Fraction Mean": {
+        "n": 54,
+        "r": -0.28216723414110145
+      }
+    }
+  },
+  "november_V2": {
+    "n_films": 5,
+    "Elastic Modulus Mean": {
+      "n": 5,
+      "mean": 246.69548265247514,
+      "sample_sd": 73.09292424470006,
+      "min": 158.44418577259756,
+      "max": 354.9426326247908
+    },
+    "Pore Fraction Mean": {
+      "n": 5,
+      "mean": 0.45831172722507896,
+      "sample_sd": 0.0817059806123391,
+      "min": 0.3227542241695001,
+      "max": 0.5257490868273693
+    },
+    "Thickness Mean": {
+      "n": 5,
+      "mean": 134.3316728946633,
+      "sample_sd": 8.908559796658555,
+      "min": 125.2847112152428,
+      "max": 146.19728927136833
+    },
+    "Slope Plateau Mean": {
+      "n": 5,
+      "mean": 106.85913528019111,
+      "sample_sd": 47.64020397341217,
+      "min": 61.71641564745946,
+      "max": 175.44190747280803
+    },
+    "Slope Densification Mean": {
+      "n": 5,
+      "mean": 597.0770526860632,
+      "sample_sd": 112.51087250201222,
+      "min": 449.70630464495696,
+      "max": 740.0037032856494
+    },
+    "Creep Strain Mean": {
+      "n": 5,
+      "mean": 0.08633041251371136,
+      "sample_sd": 0.04291971073845213,
+      "min": 0.0429277081908286,
+      "max": 0.1337607839383816
+    },
+    "Coupon Humidity Mean": {
+      "n": 5,
+      "mean": 30.334,
+      "sample_sd": 22.98087639756152,
+      "min": 5.05,
+      "max": 68.04
+    },
+    "Humidity Mean": {
+      "n": 4,
+      "mean": 26.46,
+      "sample_sd": 1.7018225524419395,
+      "min": 25.28,
+      "max": 28.95
+    }
+  },
+  "position_mean_mismatches": [],
+  "limitations": [
+    "All contrasts retrospective; no causal identification from time-confounded sequence.",
+    "CV sensitivity is numerical, not signed manual acceptance or a repeat quota.",
+    "F, thickness and curve slopes share the compression acquisition/fit.",
+    "Observed RH lacks certified sensor/timing parity and does not verify effective N2 delivery."
+  ]
+}
