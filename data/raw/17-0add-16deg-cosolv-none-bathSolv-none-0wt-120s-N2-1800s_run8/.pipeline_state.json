@@ -20,7 +20,9 @@
     "files_saved",
     "branches_processed",
     "results_attached",
-    "recommendation_saved"
+    "recommendation_saved",
+    "submission_started",
+    "next_run_submitted"
   ],
   "branch_results": {
     "image_processing": {
@@ -28,9 +30,7 @@
     }
   },
   "condition_name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run8",
-  "updated_at": "2026-12-01T20:53:40",
-  "last_error": {
-    "type": "RuntimeError",
-    "message": "Robot preflight failed at http://169.254.46.48:8000/health; no POST sent by this call. Check campaign process and port 8000, then resume the same checkpoint."
-  }
+  "updated_at": "2026-12-01T22:38:17",
+  "submission_request_id": "85435c42-7f5a-414a-b26c-e8968c03f62d",
+  "submission_journal_id": "6cebe9ff-fcf1-41af-a3c9-f74ba8c1ff25"
 }

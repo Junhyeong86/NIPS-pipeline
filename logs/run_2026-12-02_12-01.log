@@ -1,0 +1,180 @@
+[2026-12-02 12:01:15] [master_processing] active branches: ['curve_segmentation', 'image_processing']
+
+[2026-12-02 12:01:20] server listening on 169.254.230.148:8000. Ctrl+C to stop.
+
+[2026-12-02 12:01:20] Recovering incomplete pipeline condition: 17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10
+
+[2026-12-02 12:01:20] 
+[1/5] organising files...
+
+[2026-12-02 12:01:20] [RESUME] continuing existing condition: 17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10
+
+[2026-12-02 12:01:20] [START] condition=17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10
+
+[2026-12-02 12:01:20] [2/5] processing pipeline for: 17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10
+
+[2026-12-02 12:01:20] [3/5] generating initial report...
+
+[2026-12-02 12:01:20] [5/5] next params: {'mixing_temp': 25, 'bath_temp': 10, 'pullcast_speed': 15.0, 'nitrogen': True, 'coupon_to_bath_wait_time': 120, 'nips_bath_wait_time': 1800, 'polymer_wt': 17.0, 'additive_wt': 0.0, 'polymer_type': 'Polysulfone', 'solvent_type': 'PolarClean', 'cosolvent_type': 'none', 'nips_bath_solvent': 'none', 'nips_bath_solvent_wt_percent': 0.0, 'stock_metadata': {'polymer_stock_wt_percent': 17.0, 'additive_stock_polymer_wt_percent': 17.0, 'additive_stock_additive_wt_percent': 4.0, 'stock_mode': 'two_bottle'}}
+
+[2026-12-02 12:01:21] [CAMERA] Recording start: 2026-12-02/17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s.mp4
+
+[2026-12-02 12:01:21] [robot] destination=http://169.254.46.48:8000/run stage=submission request_id=1b04d4d3-54ed-4c3a-90cc-107d4b2d35b1 attempt=1/3
+
+[2026-12-02 12:01:21] [robot] request_id=1b04d4d3-54ed-4c3a-90cc-107d4b2d35b1 stage=acknowledged duplicate=False
+
+[2026-12-02 12:01:21] [DONE] 17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10  elapsed=1.3s
+
+[2026-12-02 12:01:21] server ready — experiment loop active. Ctrl+C to stop.
+
+[2026-12-02 13:29:08] [CAMERA] Snapshot requested; warming up camera.
+
+[2026-12-02 13:29:13] [CAMERA] Snapshot saved: C:\Users\opentrons\Documents\auto-membranes\images\2026-12-02_13-29-13.jpg
+
+[2026-12-02 13:46:51] Exception in thread 
+[2026-12-02 13:46:51] Thread-1 (serve_forever)
+[2026-12-02 13:46:51] :
+[2026-12-02 13:46:51] Traceback (most recent call last):
+[2026-12-02 13:46:51]   File "C:\Users\opentrons\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\threading.py", line 1045, in _bootstrap_inner
+    [2026-12-02 13:46:52] self.run()
+
+[2026-12-02 13:46:52]   File "C:\Users\opentrons\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\threading.py", line 982, in run
+    [2026-12-02 13:46:52] self._target(*self._args, **self._kwargs)
+
+[2026-12-02 13:46:52]   File "C:\Users\opentrons\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\socketserver.py", line 233, in serve_forever
+    [2026-12-02 13:46:52] ready = selector.select(poll_interval)
+
+            [2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+[2026-12-02 13:46:52] ^
+
+[2026-12-02 13:46:52]   File "C:\Users\opentrons\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\selectors.py", line 323, in select
+    [2026-12-02 13:46:53] r, w, _ = self._select(self._readers, self._writers, [], timeout)
+
+              [2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+
+[2026-12-02 13:46:53]   File "C:\Users\opentrons\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\selectors.py", line 314, in _select
+    [2026-12-02 13:46:53] r, w, x = select.select(r, w, w, timeout)
+
+              [2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+[2026-12-02 13:46:53] ^
+
+[2026-12-02 13:46:53] OSError
+[2026-12-02 13:46:53] : 
+[2026-12-02 13:46:53] [WinError 10055] An operation on a socket could not be performed because the system lacked sufficient buffer space or because a queue was full
+
+[2026-12-02 14:12:43] 
+stopping server...
+
+[2026-12-02 14:12:43] [CAMERA WARNING] Recording stop failed: Recording did not produce a playable file
+

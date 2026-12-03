@@ -1,0 +1,46 @@
+{
+  "archive": "C:\\Users\\opentrons\\Documents\\Auto-Membranes-recovery-backups\\begins_2026-12-01\\openrouter-2026-12-02_11-18-58",
+  "condition": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10",
+  "state": "ready",
+  "previous_request_id": "4e77ba3e-ddbb-437f-a18b-07253778d4f0",
+  "previous_journal_id": "6cebe9ff-fcf1-41af-a3c9-f74ba8c1ff25",
+  "previous_status": "failed",
+  "status_evidence": "Read-only OT-2 request status was verified failed at 2026-12-02 10:46:58 EST before this preparation; no robot contact in this script.",
+  "operator_scope": "Mini PC only. Operator manages OT-2, physical refill and inventory.",
+  "actual_robot_submissions": 0,
+  "servers_started": 0,
+  "provider_stages": [
+    "experimental-report",
+    "next-experiment-recommendation"
+  ],
+  "new_params": {
+    "mixing_temp": 25,
+    "bath_temp": 10,
+    "pullcast_speed": 15.0,
+    "nitrogen": true,
+    "coupon_to_bath_wait_time": 120,
+    "nips_bath_wait_time": 1800,
+    "polymer_wt": 17.0,
+    "additive_wt": 0.0,
+    "polymer_type": "Polysulfone",
+    "solvent_type": "PolarClean",
+    "cosolvent_type": "none",
+    "nips_bath_solvent": "none",
+    "nips_bath_solvent_wt_percent": 0.0,
+    "stock_metadata": {
+      "polymer_stock_wt_percent": 17.0,
+      "additive_stock_polymer_wt_percent": 17.0,
+      "additive_stock_additive_wt_percent": 4.0,
+      "stock_mode": "two_bottle"
+    }
+  },
+  "new_request_id": "1b04d4d3-54ed-4c3a-90cc-107d4b2d35b1",
+  "template_commit": "27d8069ce6aac3638d07c6448c8d9018c61167ee",
+  "template_sha256": "a3a961c5e1029f5a5b454ab674f015a3b068832545df8f23d63568e578d1bf1f",
+  "checkpoint_sha256": "a0d404d25f325756a5b66dd8cd3e144abe4c375d1a78fc24fb4c40e2c05e4834",
+  "recommendation_sha256": "81b4aa954377227d0e9d595746d5be17c41f9d7cea16df4c8c76a91bb0d32cc8",
+  "offline_cached_resume_verified": true,
+  "measurements_unchanged": true,
+  "generation_log": "C:\\Users\\opentrons\\Documents\\Auto-Membranes-recovery-backups\\begins_2026-12-01\\openrouter-2026-12-02_11-18-58\\generation.log",
+  "finished_at": "2026-12-02T11:40:16-05:00"
+}

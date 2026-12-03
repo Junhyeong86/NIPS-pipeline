@@ -44,3 +44,15 @@ The [repeatability topic](../../../../../../knowledge/polysulfone_polarclean/rep
 and campaign Jinja must carry this reasoning into the next recommendation.
 Jinja changes affect future recommendation calls only; saved suggestions,
 checkpoints and robot request identities retain their existing semantics.
+
+
+## Prepared OpenRouter candidate, 2026-12-02
+
+The operator-requested Mini PC recovery generated a fresh recommendation using committed template 27d8069c and all six completed films. The staged candidate changes bath_temp from 16 to 10 C, holding polymer17 wt%, additive0, mixing25 C, speed15 mm/s, N2 true, exposure120 s and first bath1800 s. This is an OpenRouter proposal, not a new measurement or independent design review. The joint response direction remains unresolved; compare this exploratory contrast with the dated between-film baseline and allocate confirmation by decision value, without prescribing a repeated-condition series.
+
+The old failed request is preserved. New request 1b04d4d3-54ed-4c3a-90cc-107d4b2d35b1 is prepared and unsubmitted. Checkpoint retains completed measurement processing and recommendation_saved. The Mini PC loop was intentionally stopped; await operator startup without automatic restart/resubmission. Operator manages OT-2 and inventory. Receipt and generation log are in Auto-Membranes-recovery-backups/begins_2026-12-01/openrouter-2026-12-02_11-18-58.
+
+
+## Operator-discarded 10 C attempt, 2026-12-02T14:30:37-05:00
+
+The operator chose to discard the interrupted first 10 C film and prepare a fresh film under the same saved 10 C recipe. This is replacement of an incomplete attempt, not an independent completed replicate or a zero-valued result. Six completed V2 films remain in the campaign. Request 1b04d4d3-54ed-4c3a-90cc-107d4b2d35b1 is preserved as an abandoned incomplete attempt; its robot terminal status was not re-queried. New request b2767c52-9e16-4a27-a63c-06010d1a5441 is prepared and unsubmitted. No new OpenRouter call was made. Operator manages coupon removal, OT-2 state and inventory. Mini PC loop remains stopped; operator startup will submit the new request using the cached recipe. Evidence and receipt: C:\Users\opentrons\Documents\Auto-Membranes-recovery-backups\begins_2026-12-01\discarded-10c-2026-12-02_14-30-37.

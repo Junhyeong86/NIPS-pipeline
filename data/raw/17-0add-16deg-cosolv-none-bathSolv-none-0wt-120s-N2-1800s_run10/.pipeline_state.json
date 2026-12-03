@@ -1,0 +1,58 @@
+{
+  "params": {
+    "mixing_temp": 25,
+    "bath_temp": 16,
+    "pullcast_speed": 15,
+    "nitrogen": true,
+    "coupon_to_bath_wait_time": 120,
+    "nips_bath_wait_time": 1800,
+    "polymer_wt": 17.0,
+    "additive_wt": 0.0,
+    "polymer_type": "Polysulfone",
+    "solvent_type": "PolarClean",
+    "cosolvent_type": "none",
+    "nips_bath_solvent": "none",
+    "nips_bath_solvent_wt_percent": 0.0,
+    "coupon_air_data": null,
+    "air_data": null
+  },
+  "completed_stages": [
+    "files_saved",
+    "branches_processed",
+    "results_attached",
+    "recommendation_saved",
+    "submission_started",
+    "next_run_submitted"
+  ],
+  "branch_results": {
+    "image_processing": {
+      "image_path": "C:\\Users\\opentrons\\Documents\\Auto-Membranes\\data\\raw\\17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10\\2026-12-02_02-45-05.jpg"
+    }
+  },
+  "condition_name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10",
+  "updated_at": "2026-12-02T14:55:36",
+  "submission_journal_id": "6cebe9ff-fcf1-41af-a3c9-f74ba8c1ff25",
+  "operator_recovery_history": [
+    {
+      "reason": "Operator requested a fresh OpenRouter recommendation with revised general repeat policy after the previous request failed before solution aspiration.",
+      "previous_request_id": "4e77ba3e-ddbb-437f-a18b-07253778d4f0",
+      "previous_status": "failed",
+      "previous_checkpoint_sha256": "1b284e74b37f5a99e60404089d463ecdfcafc59dcfcd148abe3a2868cfdd0c0e",
+      "archive": "C:\\Users\\opentrons\\Documents\\Auto-Membranes-recovery-backups\\begins_2026-12-01\\openrouter-2026-12-02_11-18-58",
+      "new_recommendation_saved": true,
+      "new_request_submitted": false,
+      "operator_manages_ot2_and_inventory": true
+    }
+  ],
+  "operator_recovery": {
+    "reason": "Operator chose to discard the interrupted 10 C film and prepare a fresh film using the saved recommendation.",
+    "previous_request_id": "1b04d4d3-54ed-4c3a-90cc-107d4b2d35b1",
+    "previous_attempt_disposition": "operator_discarded_incomplete",
+    "robot_terminal_status": "not re-queried; operator manages OT-2",
+    "archive": "C:\\Users\\opentrons\\Documents\\Auto-Membranes-recovery-backups\\begins_2026-12-01\\discarded-10c-2026-12-02_14-30-37",
+    "recommendation_reused": true,
+    "new_request_submitted_during_preparation": false,
+    "physical_cleanup_managed_by_operator": true
+  },
+  "submission_request_id": "9b79910e-6a22-4ca9-8537-5baa9882ed34"
+}

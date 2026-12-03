@@ -1,0 +1,34 @@
+[2026-12-02 14:34:09] [master_processing] active branches: ['curve_segmentation', 'image_processing']
+
+[2026-12-02 14:34:14] server listening on 169.254.230.148:8000. Ctrl+C to stop.
+
+[2026-12-02 14:34:14] Recovering incomplete pipeline condition: 17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10
+
+[2026-12-02 14:34:14] 
+[1/5] organising files...
+
+[2026-12-02 14:34:14] [RESUME] continuing existing condition: 17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10
+
+[2026-12-02 14:34:14] [START] condition=17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10
+
+[2026-12-02 14:34:14] [2/5] processing pipeline for: 17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10
+
+[2026-12-02 14:34:14] [3/5] generating initial report...
+
+[2026-12-02 14:34:14] [5/5] next params: {'mixing_temp': 25, 'bath_temp': 10, 'pullcast_speed': 15.0, 'nitrogen': True, 'coupon_to_bath_wait_time': 120, 'nips_bath_wait_time': 1800, 'polymer_wt': 17.0, 'additive_wt': 0.0, 'polymer_type': 'Polysulfone', 'solvent_type': 'PolarClean', 'cosolvent_type': 'none', 'nips_bath_solvent': 'none', 'nips_bath_solvent_wt_percent': 0.0, 'stock_metadata': {'polymer_stock_wt_percent': 17.0, 'additive_stock_polymer_wt_percent': 17.0, 'additive_stock_additive_wt_percent': 4.0, 'stock_mode': 'two_bottle'}}
+
+[2026-12-02 14:34:15] [CAMERA] Recording start: 2026-12-02/17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run2.mp4
+
+[2026-12-02 14:34:15] [robot] destination=http://169.254.46.48:8000/run stage=submission request_id=b2767c52-9e16-4a27-a63c-06010d1a5441 attempt=1/3
+
+[2026-12-02 14:34:15] [robot] request_id=b2767c52-9e16-4a27-a63c-06010d1a5441 stage=acknowledged duplicate=False
+
+[2026-12-02 14:34:15] [DONE] 17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10  elapsed=0.8s
+
+[2026-12-02 14:34:15] server ready — experiment loop active. Ctrl+C to stop.
+
+[2026-12-02 14:35:42] 
+stopping server...
+
+[2026-12-02 14:35:43] [CAMERA] Recording stop: 2026-12-02/17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run2.mp4
+
