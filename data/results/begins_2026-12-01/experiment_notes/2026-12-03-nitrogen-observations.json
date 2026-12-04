@@ -1,0 +1,336 @@
+{
+  "checked": "2026-12-03T21:18:08.096864-05:00",
+  "count": 18,
+  "rows": [
+    {
+      "ordinal": 1,
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run5",
+      "date": "2026-12-01\n14:12:55",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "120",
+      "bath_temp": "16",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "3.83",
+      "Humidity Mean": "",
+      "Elastic Modulus Mean": "430.1869279875556",
+      "Pore Fraction Mean": "0.3261491595435167",
+      "raw_coupon": {
+        "temperature": "24.44",
+        "humidity": "3.83"
+      },
+      "raw_ambient": null
+    },
+    {
+      "ordinal": 2,
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run6",
+      "date": "2026-12-01\n16:14:47",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "120",
+      "bath_temp": "16",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "3.81",
+      "Humidity Mean": "18.22",
+      "Elastic Modulus Mean": "377.35629986791673",
+      "Pore Fraction Mean": "0.5370293894910337",
+      "raw_coupon": {
+        "temperature": "24.41",
+        "humidity": "3.81"
+      },
+      "raw_ambient": {
+        "temperature": "24.85",
+        "humidity": "18.22"
+      }
+    },
+    {
+      "ordinal": 3,
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run7",
+      "date": "2026-12-01\n18:22:37",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "120",
+      "bath_temp": "16",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "3.78",
+      "Humidity Mean": "",
+      "Elastic Modulus Mean": "365.07915044045575",
+      "Pore Fraction Mean": "0.3772957301210629",
+      "raw_coupon": {
+        "temperature": "24.40",
+        "humidity": "3.78"
+      },
+      "raw_ambient": null
+    },
+    {
+      "ordinal": 4,
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run8",
+      "date": "2026-12-01\n20:19:09",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "120",
+      "bath_temp": "16",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "",
+      "Humidity Mean": "",
+      "Elastic Modulus Mean": "448.1842481701226",
+      "Pore Fraction Mean": "0.316548222075276",
+      "raw_coupon": null,
+      "raw_ambient": null
+    },
+    {
+      "ordinal": 5,
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run9",
+      "date": "2026-12-02\n00:42:20",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "120",
+      "bath_temp": "16",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "",
+      "Humidity Mean": "",
+      "Elastic Modulus Mean": "399.50452637652313",
+      "Pore Fraction Mean": "0.3578309827555793",
+      "raw_coupon": null,
+      "raw_ambient": null
+    },
+    {
+      "ordinal": 6,
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10",
+      "date": "2026-12-02\n03:13:59",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "120",
+      "bath_temp": "16",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "",
+      "Humidity Mean": "",
+      "Elastic Modulus Mean": "360.83488330304834",
+      "Pore Fraction Mean": "0.3322480264935606",
+      "raw_coupon": null,
+      "raw_ambient": null
+    },
+    {
+      "ordinal": 7,
+      "name": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run2",
+      "date": "2026-12-02\n16:52:21",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "120",
+      "bath_temp": "10",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "",
+      "Humidity Mean": "",
+      "Elastic Modulus Mean": "251.6869412004721",
+      "Pore Fraction Mean": "0.4184589624420888",
+      "raw_coupon": null,
+      "raw_ambient": null
+    },
+    {
+      "ordinal": 8,
+      "name": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run3",
+      "date": "2026-12-02\n18:47:32",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "120",
+      "bath_temp": "10",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "",
+      "Humidity Mean": "",
+      "Elastic Modulus Mean": "348.25176429049964",
+      "Pore Fraction Mean": "0.4160030928884894",
+      "raw_coupon": null,
+      "raw_ambient": null
+    },
+    {
+      "ordinal": 9,
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run11",
+      "date": "2026-12-02\n21:12:45",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "120",
+      "bath_temp": "16",
+      "pullcast_speed": "20.0",
+      "Coupon Humidity Mean": "",
+      "Humidity Mean": "",
+      "Elastic Modulus Mean": "250.45681844536628",
+      "Pore Fraction Mean": "0.5689609449841642",
+      "raw_coupon": null,
+      "raw_ambient": null
+    },
+    {
+      "ordinal": 10,
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-300s-N2-1800s",
+      "date": "2026-12-02\n23:36:11",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "300",
+      "bath_temp": "16",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "30.39",
+      "Humidity Mean": "26.61",
+      "Elastic Modulus Mean": "196.55750080447984",
+      "Pore Fraction Mean": "0.4661436645417611",
+      "raw_coupon": {
+        "temperature": "24.47",
+        "humidity": "30.39"
+      },
+      "raw_ambient": {
+        "temperature": "24.69",
+        "humidity": "26.61"
+      }
+    },
+    {
+      "ordinal": 11,
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s",
+      "date": "2026-12-03\n01:42:49",
+      "nitrogen": "False",
+      "coupon_to_bath_wait_time": "120",
+      "bath_temp": "16",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "29.8",
+      "Humidity Mean": "26.69",
+      "Elastic Modulus Mean": "217.4187221834381",
+      "Pore Fraction Mean": "0.4487155940057833",
+      "raw_coupon": {
+        "temperature": "24.75",
+        "humidity": "29.80"
+      },
+      "raw_ambient": {
+        "temperature": "24.73",
+        "humidity": "26.69"
+      }
+    },
+    {
+      "ordinal": 12,
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1200s",
+      "date": "2026-12-03\n03:28:40",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "120",
+      "bath_temp": "16",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "31.81",
+      "Humidity Mean": "27.19",
+      "Elastic Modulus Mean": "262.87993542021854",
+      "Pore Fraction Mean": "0.4653676326095834",
+      "raw_coupon": {
+        "temperature": "24.68",
+        "humidity": "31.81"
+      },
+      "raw_ambient": {
+        "temperature": "24.77",
+        "humidity": "27.19"
+      }
+    },
+    {
+      "ordinal": 13,
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+      "date": "2026-12-03\n05:26:01",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "60",
+      "bath_temp": "16",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "31.8",
+      "Humidity Mean": "28.07",
+      "Elastic Modulus Mean": "219.9100901451338",
+      "Pore Fraction Mean": "0.4454193713694352",
+      "raw_coupon": {
+        "temperature": "24.58",
+        "humidity": "31.80"
+      },
+      "raw_ambient": {
+        "temperature": "24.74",
+        "humidity": "28.07"
+      }
+    },
+    {
+      "ordinal": 14,
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run12",
+      "date": "2026-12-03\n10:14:56",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "120",
+      "bath_temp": "16",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "33.71",
+      "Humidity Mean": "30.05",
+      "Elastic Modulus Mean": "220.7547307416809",
+      "Pore Fraction Mean": "0.519219762175743",
+      "raw_coupon": {
+        "temperature": "25.19",
+        "humidity": "33.71"
+      },
+      "raw_ambient": {
+        "temperature": "25.10",
+        "humidity": "30.05"
+      }
+    },
+    {
+      "ordinal": 15,
+      "name": "17-0add-5deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s",
+      "date": "2026-12-03\n12:21:15",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "120",
+      "bath_temp": "5",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "33.74",
+      "Humidity Mean": "31.24",
+      "Elastic Modulus Mean": "313.55885382243264",
+      "Pore Fraction Mean": "0.4638313224243282",
+      "raw_coupon": {
+        "temperature": "24.96",
+        "humidity": "33.74"
+      },
+      "raw_ambient": {
+        "temperature": "24.93",
+        "humidity": "31.24"
+      }
+    },
+    {
+      "ordinal": 16,
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run13",
+      "date": "2026-12-03\n14:28:47",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "120",
+      "bath_temp": "16",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "35.7",
+      "Humidity Mean": "32.47",
+      "Elastic Modulus Mean": "284.20347715785795",
+      "Pore Fraction Mean": "0.5097913447064764",
+      "raw_coupon": {
+        "temperature": "24.69",
+        "humidity": "35.70"
+      },
+      "raw_ambient": {
+        "temperature": "24.81",
+        "humidity": "32.47"
+      }
+    },
+    {
+      "ordinal": 17,
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run14",
+      "date": "2026-12-03\n16:24:38",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "120",
+      "bath_temp": "16",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "37.41",
+      "Humidity Mean": "34.56",
+      "Elastic Modulus Mean": "199.87430513300177",
+      "Pore Fraction Mean": "0.5252410792839399",
+      "raw_coupon": {
+        "temperature": "24.92",
+        "humidity": "37.41"
+      },
+      "raw_ambient": {
+        "temperature": "25.05",
+        "humidity": "34.56"
+      }
+    },
+    {
+      "ordinal": 18,
+      "name": "17-0add-20deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run2",
+      "date": "2026-12-03\n21:01:46",
+      "nitrogen": "True",
+      "coupon_to_bath_wait_time": "120",
+      "bath_temp": "20",
+      "pullcast_speed": "15.0",
+      "Coupon Humidity Mean": "",
+      "Humidity Mean": "",
+      "Elastic Modulus Mean": "163.28727833877218",
+      "Pore Fraction Mean": "0.5130076154457693",
+      "raw_coupon": null,
+      "raw_ambient": null
+    }
+  ]
+}
