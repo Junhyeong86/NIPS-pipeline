@@ -1,4 +1,4 @@
-# Bath temperature and composition
+﻿# Bath temperature and composition
 
 Current judgment: the **2026-12-03 retrospective 17-film amendment below**
 and its [integrated inquiry](../../results/begins_2026-12-01/mas/rounds/hypothesis-reassessment/attempt-1/inquiry.md) supersede conflicting older claims.
@@ -45,13 +45,13 @@ and [recast summary](../../results/begins_2026-11-30/mas/rounds/restart/attempt-
 ## Known source correction
 
 The provider's historical comparison contains a parameter mismatch: the
-September 17 wt%, 10 °C observation with modulus approximately 220.46 bar and
+September 17 wt%, 10 C observation with modulus approximately 220.46 bar and
 pore estimate approximately 0.6739 used casting speed 18 mm/s and exposure
 90 s, not 15 mm/s and 120 s. Do not cite it as an exact match to the current
 V2 recipe or as an isolated temperature effect. Preserve the original provider
 response while annotating this correction wherever the observation is used.
 Historical evidence does not establish a universal colder-bath improvement
-direction, and a 6 °C step has no verified quantitative effect-size forecast.
+direction, and a 6 C step has no verified quantitative effect-size forecast.
 
 ## 2026-12-03 retrospective 17-film reassessment
 
@@ -71,14 +71,27 @@ down; uniform softening alone does not supply F-up. Both are conditional physica
 accounts, not measured target mechanisms. Temperature also affects thermodynamic
 affinity/solidification, so diffusion alone supplies no universal sign.
 
+**Effective-nitrogen confounding.** The nitrogen cylinder was found empty by the
+operator. Effective dry-N2 delivery is not established by the nitrogen=True
+recipe flag. Of the early V2 films, run5-7 had low coupon RH (3.78-3.83%,
+inferred effective dry exposure), while run8-10 had missing RH (unknown effective
+treatment). Of the late V2 films run12-14, all had high coupon RH (33.71-37.41%)
+and are inferred to have ineffective dry-N2 treatment. The bath20 run2 film
+(E 163.29 bar, F 0.5130) also has missing RH and unknown effective treatment.
+Therefore bath-temperature comparisons across periods are confounded by
+uncertain nitrogen delivery: comparing bath5 with late V2 run12/run13 does not
+isolate temperature when one side may have had effective dry exposure and the
+other may not.
+
 The17-film evidence overturns a blanket 'colder lowers E/raises F' conclusion:
 bath5 E313.56/F0.46383 is below-E/above-F versus earlyV2 E396.86/F0.37452,
 but above-E/below-F versus immediately surrounding lateV2 run12(E220.75/F0.51922)
 and run13(E284.20/F0.50979). Bath10 produced E251.69 and348.25/F0.41846 and0.41600;
-no monotonic cooling response follows. These are context-sensitive associations.
+no monotonic cooling response follows. These are context-sensitive associations,
+and effective treatment must be preserved as a visible confounder.
 
 In the119-row warm-start, water-only bath-temperature E correlations change
-sign across campaigns (August+0.247, September21−0.442, September25+0.130,
+sign across campaigns (August+0.247, September21-0.442, September25+0.130,
 October+0.266); pooled103-water r=+0.047. The controls-matched September16->20
 pair gave E273.47->251.40/F0.51858->0.41956. This is adverse evidence for
 warming F-up and extraction-only E-up, not grounds to erase the source.
@@ -87,3 +100,13 @@ The provisional next question is a single-factor bath20 versus current16 screen,
 with opposite conditional E predictions and F direction explicitly unresolved.
 No numerical gain is forecast; retain E-down/F-down as a genuine possible outcome.
 Neither this screen nor pressure-derived F proves a microscopic pathway.
+
+## Completed film 18 (bath20 run2)
+
+Completed 2026-12-03 21:01:46 EST: bath 20 C, speed 15 mm/s, nitrogen True,
+exposure 120 s, first-bath 1800 s, polymer 17 wt%, additive 0.
+E = 163.29 bar, F = 0.5130, coupon RH missing, ambient RH missing.
+Effective nitrogen treatment: unknown. Do not treat this condition as untested
+or automatically recommend repeating it. Do not pool it silently with either
+early low-RH V2 or late high-RH V2 films; record its unknown nitrogen state
+as a visible limitation.

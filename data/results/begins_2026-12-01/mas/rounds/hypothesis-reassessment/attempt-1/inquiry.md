@@ -1,11 +1,50 @@
 # Integrated inquiry: 17-film hypothesis reassessment
 
+## Operator constraint: nitrogen=False until supply restored
+
 Retrospective update dated 2026-12-03. Candidate prepared for independent scientific
 review; the actual review is recorded in [inquiry-review.md](inquiry-review.md).
 All new hypotheses were developed after outcome exposure. Preserve their
 retrospective origin; later measurements may test newly recorded predictions.
 
-## Evidence boundary and reproducibility
+The operator found the nitrogen cylinder empty on 2026-12-03. Until the operator
+confirms supply restored, **all future experiment recommendations must require
+nitrogen=False**. This is an active operator constraint, not a recommendation to
+rewrite historical measurements. Previously commanded nitrogen=True flags are
+preserved unchanged; they denote the requested protocol branch, not verified dry
+nitrogen delivery.
+
+### Effective-nitrogen treatment classification (18 films)
+
+| Ordinal | Condition | N2 commanded | Coupon RH % | Effective treatment | Basis |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | V2 run5 | True | 3.83 | True (inferred) | low coupon RH, effective dry exposure |
+| 2 | V2 run6 | True | 3.81 | True (inferred) | low coupon RH, effective dry exposure |
+| 3 | V2 run7 | True | 3.78 | True (inferred) | low coupon RH, effective dry exposure |
+| 4 | V2 run8 | True | missing | unknown | missing RH; not imputed |
+| 5 | V2 run9 | True | missing | unknown | missing RH; not imputed |
+| 6 | V2 run10 | True | missing | unknown | missing RH; not imputed |
+| 7 | bath10 run2 | True | missing | unknown | missing RH; not imputed |
+| 8 | bath10 run3 | True | missing | unknown | missing RH; not imputed |
+| 9 | speed20 run11 | True | missing | unknown | missing RH; not imputed |
+| 10 | exposure300 | True | 30.39 | False (inferred) | high coupon RH near/above ambient + empty cylinder |
+| 11 | N2 off | False | 29.80 | False (protocol) | commanded no-nitrogen branch |
+| 12 | first bath1200 | True | 31.81 | False (inferred) | high coupon RH near/above ambient + empty cylinder |
+| 13 | exposure60 | True | 31.80 | False (inferred) | high coupon RH near/above ambient + empty cylinder |
+| 14 | V2 run12 | True | 33.71 | False (inferred) | high coupon RH near/above ambient + empty cylinder |
+| 15 | bath5 | True | 33.74 | False (inferred) | high coupon RH near/above ambient + empty cylinder |
+| 16 | V2 run13 | True | 35.70 | False (inferred) | high coupon RH near/above ambient + empty cylinder |
+| 17 | V2 run14 | True | 37.41 | False (inferred) | high coupon RH near/above ambient + empty cylinder |
+| 18 | bath20 run2 | True | missing | unknown | missing RH; not imputed |
+
+Missing RH values are not zero and do not establish nitrogen failure. Film 11's
+explicitly commanded nitrogen=False follows a different cap-handling branch than
+the cap-on/empty-supply nitrogen=True films; they are not mechanically identical.
+Film 18 (bath20) effective nitrogen state remains unknown unless operator
+confirms supply state; do not pool it silently with either low-RH or high-RH
+films.
+
+### Evidence boundary and reproducibility
 
 The Mini-PC snapshot was captured at 2026-12-03 16:34 EST, HEAD
 `4b59bfb013f8a5400d833aaa0488b60825166091`: 17 completed films, 17 raw
@@ -26,9 +65,12 @@ uv run --no-sync python data/results/begins_2026-12-01/mas/rounds/hypothesis-rea
 One film is one completed synthesis record. Punches and pre/post-discard rows are
 not new syntheses. All 17 saved E/F means reproduce from the corresponding
 passing positions; no measurements were replaced. Passing fits do not establish
-physical homogeneity or sensor accuracy. The late CVs are 0.1205/0.2034/0.1526;
-the CV<=0.15 sensitivity retains only one late film. This is a sensitivity,
-not a command to discard the other films or manufacture a fixed clean-film quota.
+physical homogeneity or sensor accuracy. Film 18 (bath20 run2) is complete:
+E=163.29 bar, F=0.5130, coupon RH missing, ambient RH missing. It is tested,
+not untested; do not treat it as untested or automatically recommend repeating
+it. The late CVs are 0.1205/0.2034/0.1526; the CV<=0.15 sensitivity retains only one
+late film. This is a sensitivity, not a command to discard the other films or
+manufacture a fixed clean-film quota.
 
 E is in bar. F is a fitted strain-coordinate plateau/densification descriptor,
 not independent volumetric porosity, surface porosity, SEM or filtration data.
@@ -41,6 +83,13 @@ V2 fixes polymer17/additive0/mixing25/bath16/speed15/N2true/exposure120/
 first-bath1800, with Polysulfone/PolarClean, no cosolvent, water0wt% casting
 solvent. Folder names omit speed; classify using params.json and CSV fields.
 
+**Effective-nitrogen confounder.** Of the early six V2 films, only run5-7 had
+low coupon RH (3.78-3.83%, inferred effective dry exposure). Run8-10 had missing
+RH (unknown effective treatment). Late V2 run12-14 had high coupon RH
+(33.71-37.41%) and are inferred to have ineffective dry-N2 treatment. The early
+six V2 films are therefore NOT six certified gas-supplied controls: three are
+low-RH-observed and three are unknown.
+
 | Film ordinal | Recorded condition/change from V2 | E, bar | Compression F | CV | Passing positions |
 | ---: | --- | ---: | ---: | ---: | ---: |
 | 1 | V2 run5 | 430.19 | 0.32615 | 0.0563 | 4/4 |
@@ -52,6 +101,7 @@ solvent. Folder names omit speed; classify using params.json and CSV fields.
 | 7 | bath10 run2 | 251.69 | 0.41846 | 0.1412 | 4/4 |
 | 8 | bath10 run3 | 348.25 | 0.41600 | 0.0852 | 4/4 |
 | 9 | speed20 run11 (NOT V2) | 250.46 | 0.56896 | 0.0382 | 4/4 |
+| 18 | bath20 run2 | 163.29 | 0.5130 | unknown | 4/4 |
 | 10 | exposure300 | 196.56 | 0.46614 | 0.0352 | 4/4 |
 | 11 | N2 off | 217.42 | 0.44872 | 0.0723 | 4/4 |
 | 12 | first bath1200 | 262.88 | 0.46537 | 0.1178 | 4/4 |
@@ -70,6 +120,8 @@ compression-F mean is 0.3745. Late exact V2 controls are run12, run13 and
 run14, with E 220.75, 284.20 and 199.87 bar, and F 0.5192, 0.5098 and
 0.5252. These repeated lower-E/higher-F observations justify a dated reference
 comparison, not a declaration that a unique causal drift mechanism is proved.
+Because effective nitrogen delivery differs between periods, this shift cannot
+be interpreted purely as ordinary same-effective-condition reproducibility.
 
 **run11 is not V2:** its recorded speed is 20 mm/s. Its E 250.46 and F
 0.5690 remain valid speed-contrast observations; neither value is discarded.
@@ -83,206 +135,42 @@ for all 17 films. Late V2 equal-film mean is E 234.94 +/-43.92 bar and F
 run12 from the late group, so no tight late-condition precision claim follows.
 The no-toe subset still shows the early/late contrast: E386.59/F0.38611
 (early n5) versus E252.48/F0.51451 (late n2). The shift is not solely the
-single run14 toe correction.
+single run14 toe correction; effective nitrogen delivery is a visible confounder
+and no unique drift cause is declared.
 
-Contemporaneous reference choice changes several signs. Bath 5 C yielded
-E 313.56/F 0.4638: below-E/above-F relative to the early V2 mean, but above-E/
-below-F relative to the late V2 observations. The early baseline is not an
-invariant counterfactual for every later treatment. Bath 10 C returned E
-251.69 and 348.25 with F 0.4185 and 0.4160; this is not a demonstrated
-monotonic cooling curve. The exposure-60 and exposure-300 single films do
-not establish an optimum at 120 s. The no-N2 film has E 217.42/F 0.4487;
-the F contrast reverses when compared with late instead of early V2. The
-1200-s first-bath film has E 262.88/F 0.4654; it does not establish that
-longer residence universally raises stiffness.
+The early/late E shift (396.86 versus 234.94 bar) cannot be interpreted purely
+as ordinary same-effective-condition reproducibility. Early V2 run5-7 had low
+coupon RH (inferred effective dry exposure); run8-10 had missing RH (unknown).
+Late V2 run12-14 had high coupon RH (inferred ineffective dry N2). Temperature,
+speed, exposure-time and bath-residence comparisons across periods are confounded
+by uncertain nitrogen delivery.
 
-Useful context: early V2 run5–7 recorded coupon RH about 3.8%, whereas late
-V2 run12–14 recorded 33.71/35.70/37.41% despite nominal nitrogen=true.
-These are logger values, not certified film water content or proof of failed
-N2 delivery. Measurement timing/location and operator/batch history require
-their actual provenance. Missing intermediate RH values cannot be imputed.
+### Effects reassessed under effective-nitrogen uncertainty
 
-## Sources actually read and their transfer limits
+**Temperature:** Bath5 E313.56/F0.46383 is below-E/above-F versus early V2
+E396.86/F0.37452, but above-E/below-F versus late V2 run12 (220.75/0.51922) and
+run13 (284.20/0.50979). Bath10 produced E251.69 and 348.25/F0.41846 and 0.41600;
+no monotonic cooling response follows. Bath20 run2 E163.29/F0.5130 has unknown
+effective nitrogen. These are context-sensitive associations with effective
+treatment as a visible confounder.
 
-- [Wang et al., automated PSf/PolarClean platform, arXiv:2508.10973v1](https://arxiv.org/html/2508.10973v1),
-  sections 3.2–3.6: compression-F is a fitted plateau/densification
-  intersection. Humidity/N2 changed membrane morphology; the broader data
-  did not establish a clear humidity–F relation. Its ten-minute exposure
-  comparisons do not supply the present 120-s effect size or a universal
-  dry-N2 direction.
-- [Dong et al., Membranes 2018, 8, 23](https://pmc.ncbi.nlm.nih.gov/articles/PMC6026890/),
-  Table 1 and PSf membrane results: PolarClean is water-miscible and has
-  boiling point 278–282 C. The paper reports preparation-dependent structures
-  and mechanical collapse during filtration, not the present compression-E
-  forecast. Short room-temperature exposure cannot simply be assumed to
-  remove much PolarClean.
-- [Impact of Additives on ABS membrane formation, Membranes 2025, 15, 181](https://www.mdpi.com/2077-0375/15/6/181),
-  sections 3.5–3.6: residual PolarClean was quantified, and humidity-induced
-  demixing and residual-solvent plasticization were proposed. This is ABS
-  and tensile testing; it motivates rivals, not a PSf compression prediction.
+**Casting speed:** run11 speed20 E250.46/F0.56896 remains a speed contrast.
+Final thickness137.95um is close to early V2 mean136.02um, so faster->thinner->
+lowerE is not established. Under fixed load/displacement response, scaling
+thickness by `a` scales E by `a` and strain-coordinate F by `1/a`. Current
+differences exceed what the small thickness change alone predicts; no universal
+speed sign is deduced.
 
-## Directional hypotheses with distinct commitments
+**Exposure time:** Exposure300 E196.56/F0.46614 and exposure60 E219.91/F0.44542
+are single films in different contexts; they do not establish an optimum at 120s.
 
-### A. A changed prebath water/solidification state redistributes collapse resistance
+**Bath residence:** First-bath1200 E262.88/F0.46537 is lower than early 1800s
+cohort but higher than late 1800s mean234.94; the apparent time effect depends
+on reference context. Effective nitrogen treatment differs between periods.
 
-**Question:** Can the late E/F shift reflect a redistribution between initial
-load-bearing structure and later pore-collapse/densification resistance, rather
-than one scalar material softening?
-
-**Physical chain and assumptions:** water is a nonsolvent for the PSf solution.
-Different prebath uptake can move the ternary composition toward precipitation
-before immersion, changing how an initial surface region and internal porous
-support form. If the later regime reduces the continuous structure resisting
-initial compression while increasing deformable void space, **E decreases and
-F increases**. Because compacted polymer/substrate engagement can remain stiff,
-**densification slope/E increases**, rather than every stress slope decreasing
-by the same factor. F's direction requires the stated increased-collapse-space
-branch; humidity alone does not supply it.
-
-**Supporting observations:** late same-recipe E is lower and F higher; logged
-RH is higher. Large changes in densification/elastic slope ratio are a useful
-existing-data discriminator from uniform stress scaling. Main's reproducible
-equal-film diagnostics give mean D/E 1.3085 early versus 3.0802 late; the
-no-toe subsets remain 1.3548 versus 2.9278. Plateau/E changes much less
-(0.4447 to 0.4164). Thus a single multiplicative stress scale does not
-describe all curve regions. These are dependent fitted curve descriptors,
-not independent morphological measurements.
-
-**Contrary/limiting evidence:** humidity, calendar time and several possible
-operator changes co-vary; there is no target SEM, film-water-content measurement
-or certified under-cap RH series. Prior platform work also shows that wet and
-dry exposures can generate different structures without a universal E/F sign.
-The causal water-to-geometry link remains proposed, not supported merely because
-the measured direction matches it.
-
-**Rival and distinguishing prediction:** if only the polymer's intrinsic modulus
-is uniformly reduced by plasticization, elastic, plateau and densification
-stress slopes should approximately scale together, their ratios should stay
-similar, and a strain-coordinate intersection F should stay similar. A large
-F increase plus changed slope ratios challenges that *uniform-only* account;
-it does not exclude plasticization combined with changed geometry or fitting.
-
-**A later process test:** an N2 boolean or exposure contrast can test a bounded
-prebath process effect under matched present context. Predict an E/F sign only
-for an explicitly selected branch. These API settings do not certify humidity,
-flow or a moisture mechanism. Wet/dry gas mixing or added humidity sensors are
-separate operator proposals, not newly authorized requirements.
-
-### B. Finite solvent extraction lowers E; uniform softening alone does not predict F up
-
-**Physical chain:** PolarClean must exchange into water. At fixed structure,
-diffusion length and partitioning, lower temperature or shorter extraction time
-can leave more solvent in the polymer-rich phase. If this residual solvent
-plasticizes the load-bearing polymer, **E decreases**. Increasing extraction
-time/temperature or a separately authorized washing treatment should then
-**increase E**, with the largest recovery in originally extraction-limited films.
-
-**Endpoint discipline:** uniform softening by itself predicts approximately
-unchanged strain-coordinate F, not automatically a higher true porosity or F.
-An F increase needs an added geometry, relaxation, thickness or fit mechanism.
-The former assistant's automatic chain “residual solvent -> E down and F up”
-was overcommitted and is not adopted as a supported two-objective forecast.
-
-**Evidence against dominance:** the 5-C film is stiffer than late 16-C V2,
-and the 1200-s film is not softer than the late 1800-s group. Both oppose the
-simplest extraction-dominant sign if those late references are applicable.
-Every film then experiences a separate second bath, so a first-bath extraction
-difference must persist through that step to explain final testing. No residual
-solvent assay establishes that persistence.
-
-**Disposition:** retain as a physically grounded rival, weak as the sole account
-of current temporal and temperature responses. A future extra-wash comparison
-would be informative only if authorized and handling/morphology changes are
-also considered; it is not an available eight-tunable action now. A temperature
-or residence screen can test its process prediction but cannot alone identify
-residual-solvent content.
-
-### C. Temperature controls demixing morphology and reverses the extraction prediction
-
-**Conditional branch:** assume cooling in this particular composition/conditioning
-regime slows mass exchange enough to suppress large, easily collapsing voids and
-produce a more connected sponge-like load-bearing structure. At otherwise
-matched present conditions, **cooling predicts E up and F down**; warming
-predicts **E down and F up**. This is the opposite E prediction to B.
-
-**Why the directions follow:** a better-connected solid path resists initial
-compression; reduced collapsible void capacity reaches densification at smaller
-strain. Both links require the stated morphology branch. Cooling also changes
-thermodynamic affinity and interfacial solidification, so transport arguments
-alone do not establish the branch or its temperature range. This is a testable
-conditional hypothesis, not the generic rule “cold makes stronger membranes.”
-
-**Current assessment:** the 5-C result compared with late 16-C V2 is compatible;
-the original early-reference comparison points oppositely, and 10-C duplicates
-show substantial E separation. The branch is motivated but not identified.
-Do not declare it supported by changing reference after observing the outcome;
-retain both comparisons and their dates prospectively for later use.
-
-The actual warm-start contains a controls-matched September 25 pair:
-bath16 E273.47075/F0.518576 and bath20 E251.39864/F0.419556. Both E and
-F decrease on warming in this historical pair. That is direct contrary
-evidence to C's simple warming F-up prediction, and contrary to B's simple
-warming E-up prediction. The older protocol/context differs and one pair is
-not a law, but it cannot be omitted to make a signed forecast look stronger.
-Therefore C's F-up branch stays a conditional rival only; the next temperature
-screen must leave the actual F direction open and evaluate F-down as a serious
-prospective outcome, not a failed fit or an excuse to redefine the claim.
-
-**Discrimination and limit:** another single-factor temperature contrast under
-the present context could distinguish the opposing E signs of B and C. For
-example, a warmer bath within existing limits is an untested process extension;
-   under C expect E down/F up versus current 16 C, whereas extraction-dominant B
-expects E up and leaves F's sign unidentified. Property agreement favors a
-bounded response branch; it does not prove sponge/macrovoid geometry. No
-mandatory SEM acquisition or arbitrary percentage gain follows.
-
-### D. Casting acts through geometry or measurement, not speed as a material property
-
-**Geometry hypothesis:** increasing speed changes deposited thickness, shear and
-surface renewal; only if these change the solvent-exchange path or solid-network
-geometry should normalized E or F change. “Faster -> thinner -> lower E” is not
-a complete mechanism because E is normalized by thickness.
-
-**Specific falsifiable measurement rival:** with unchanged load-displacement
-response, underestimating thickness by factor a gives **estimated E multiplied
-by a** and strain-coordinate **F divided by a**. It can mimic E-down/F-up.
-If thickness alone explains the observations, E/F transformations and the full
-curve coordinates should follow that reciprocal relation.
-
-**Existing check:** run11's reported final thickness 137.95 um is close to the
-early V2 mean (~136 um); no measured thinning establishes its E loss. Late V2
-thicknesses 128.60/137.21/133.15 um are not a factor-of-two decrease. Reported
-thickness change alone cannot explain E falling roughly from 397 to 235 bar.
-This does not independently validate the thickness measurement or rule out
-speed-dependent wet thickness, contact/blank matching, or true architecture.
-
-**Disposition:** run11 remains a valuable speed20 candidate with a real
-modulus/pore tradeoff against early V2, not an automatic “worse on both” exclusion.
-A speed contrast may be revisited for a current-context Pareto question, but
-its sign is not presently deduced from thinning, and one speed20 film is not a
-confirmed speed law.
-
-## Priority for Main's decision
-
-1. Correct the factual run11 identity and all dependent counts/comparisons.
-   Preserve exact archived statements as evidence, with explicit supersession.
-2. Use all nine exact V2 films in dated groups (early six, late three); do not
-   pool them as one invariant baseline or require further V2 convergence before
-   exploration. Keep high-CV late films visible with position-level sensitivity.
-3. Adopt A/B/D as genuinely competing explanations and C as a conditional process
-   extension. Existing slope/thickness/processing diagnostics can reject simple
-   accounts now. Record what remains unresolved instead of attaching a universal
-   sign to N2, cooling, residence or exposure.
-4. My recommended *question* is a controlled temperature response under the
-   present state, comparing morphology-dominant cooling/warming predictions with
-   extraction-dominant E predictions. A warmer single-factor extension offers
-   new information without another unspecified V2 repeat. Main should weigh it
-   against targeted confirmation of the single 5-C result and a current-context
-   speed20 Pareto comparison using its numeric diagnostics and actual constraints.
-5. Do not adopt the last cached multivariable bath8/speed6/wait200 suggestion as
-   a mechanism test. Its explanation mentioned polymer15 but its JSON used17;
-   its logged robot acceptance survives Mini-PC checkpoint reset. Cancellation
-   is unverified. No document or hypothesis publication resolves physical state.
+**Nitrogen:** N2 off (film11) E217.42/F0.44872 is lower-E/lower-F than late V2
+mean but lower-E/higher-F than early V2 mean. It is one commanded no-nitrogen
+film, not a validation that cap-on/empty-supply films had identical handling.
 
 ## What cannot be completed from the available data
 
@@ -319,34 +207,38 @@ cannot independently validate a concentration direction. Existing warm-start
 support makes this an alternative question; changing concentration simultaneously
 with bath, speed and exposure would not identify which factor produced a gain.
 
-I support a **bounded bath20-versus-current16 process screen** as Main's
-provisional next question, conditional on operator release, not a claim that
-either detailed mechanism has been identified. It offers an untested current
-warm direction with opposite conditional E predictions, while bath5 already
-has one observation bracketed by late controls and speed20 lacks a simple
-thickness-derived sign. This priority is learning-oriented; no source justifies
-promising a joint gain or a specific effect size.
+Under the nitrogen=False operator constraint, the provisional next question is
+reframed: **at nitrogen=False, does changing bath temperature from current16
+toward bath20 (with mixing25/speed15/exposure120/first-bath1800/polymer17/
+additive0 fixed) favor solvent-extraction-associated stiffness recovery (E up)
+or the lower-E response expected under the conditional morphology/kinetic
+branch? What happens to F?** This is a bounded process response screen under
+the active constraint; no nitrogen-on proposal is made.
 
 - E down/F up would be compatible with C's increased-collapse-space branch.
 - E down/F down would agree with the selected historical pair and challenge
   that branch's F prediction; do not rescue it by silently changing the sign.
-- E up with F unchanged/down would favor an extraction or strengthening
-  response over C's simple E-down extension, without proving residual solvent.
+- E up with F unchanged/down would favor a strengthening/extraction response
+  over C's simple E-down extension, without proving residual solvent.
 - E up/F up would motivate targeted confirmation of a potentially useful
   two-objective gain and another explanation check.
 - Changes small relative to reference/context/fit uncertainty remain inconclusive;
   no fixed SD or old V2 band is an automatic acceptance rule.
 
-The operational guidance should predict E conditionally downward for the
-kinetic branch and upward for the extraction branch, while keeping the selected
-test's actual F direction **unidentified**. The historical pair is an explicit
-reason for this limit. One observation screens the extension; no automatic
-second20, V2-repeat quota or SEM/residual-solvent acquisition is prescribed.
-Repeat only if its plausible outcomes can alter the next selection, for example
-to confirm a promising gain or consequential contrary response.
+The operational guidance should predict E conditionally downward for the kinetic
+branch and upward for the extraction branch, while keeping the selected test's
+actual F direction **unidentified**. The historical pair is an explicit reason
+for this limit. One observation screens the extension; no automatic second20,
+V2-repeat quota or SEM/residual-solvent acquisition is prescribed. Repeat only
+if its plausible outcomes can alter the next selection, for example to confirm a
+promising gain or consequential contrary response.
 
 All settings remain operator supplied. Stock17 is not automatically a lower-bound
 polymer lock; changing polymer concentration through permitted dilution would be
 a distinct scientifically justified question. At undiluted17/additive0, mixing25
 is a bypass setting, not a measured mixing duration or an independent thermal
 history. First-bath time and fixed second-bath protocol remain separate.
+
+Under nitrogen=False, distinguish future experiments from historical nitrogen=True
+films performed with an apparently depleted supply: their cap handling differs.
+Preserve original historical settings and measurements.

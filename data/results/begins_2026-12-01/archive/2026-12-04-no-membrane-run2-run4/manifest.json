@@ -1,0 +1,302 @@
+{
+  "status": "applied",
+  "created_at": "2026-12-04T16:51:20.603663-05:00",
+  "campaign": "begins_2026-12-01",
+  "source_csv": "data/results/begins_2026-12-01/llm.csv",
+  "reason": "No opaque membrane covers the test area in the reviewed pre/post photos; physical cause unconfirmed.",
+  "authorization": "Operator requested removal of these three llm.csv records and separate archival on 2026-12-04.",
+  "rows_before": 24,
+  "rows_after": 21,
+  "removed_count": 3,
+  "sha256_before": "ba79d1f91de0bca9b3bc6369c8d4acae9f84df86da20a764dd702ed7e053cf09",
+  "sha256_after": "795c2f5a548764cc7115054654ea6d3b2a3509f570f3c4fac1a2d4a0f2a5e619",
+  "sha256_excluded": "d215407593f9675c03d81df4ae4c843c4e320ff32d0a014678e658f190981a48",
+  "excluded": [
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2",
+      "date": "2026-12-04\n05:41:20"
+    },
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3",
+      "date": "2026-12-04\n07:32:10"
+    },
+    {
+      "name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4",
+      "date": "2026-12-04\n09:36:57"
+    }
+  ],
+  "original_evidence": [
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/.pipeline_state.json",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/.pipeline_state.json",
+      "sha256": "5ae622c5d40e728b3e0db89e17dc19c8fbadf55a2a412da1ab7604df52d0ce94",
+      "bytes": 1283
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/2026-12-04_05-17-03.jpg",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/2026-12-04_05-17-03.jpg",
+      "sha256": "11462b5074d84f84c275b44ba95a47963391490e3f7c7a1fa1d63f24c19c7d49",
+      "bytes": 338240
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/2026-12-04_05-40-02.jpg",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/2026-12-04_05-40-02.jpg",
+      "sha256": "bb647a7617723ac8fc9116b5e43cac2d5ea5e818b88f085b465623f258e976e6",
+      "bytes": 322090
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/params.json",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/params.json",
+      "sha256": "87077383ac1702af0aada88fd31aab54cda599fca16dc03d15236c331434cb71",
+      "bytes": 457
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_192_12042026_035108.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_192_12042026_035108.csv",
+      "sha256": "e9ee706658fdaaafb4a31489327fc45cc26ee2b683839c200b3436f403652eeb",
+      "bytes": 2290660
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_193_12042026_035638.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_193_12042026_035638.csv",
+      "sha256": "1451fc7f174dde7baa4ab17bd904c60680a0ed95c2d4a20428b40be131e79589",
+      "bytes": 2238708
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_194_12042026_040203.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_194_12042026_040203.csv",
+      "sha256": "e73b5065e429e1466c097468942ccdbb8254a8ce86f7f5070441c116bf8e12e2",
+      "bytes": 2215827
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_195_12042026_040727.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_195_12042026_040727.csv",
+      "sha256": "09a5ffef4d585bd1f94ee0cf9ec25646bf9ea94272622f039ea371b19be16693",
+      "bytes": 2206699
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_196_12042026_051739.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_196_12042026_051739.csv",
+      "sha256": "96870eec12944899968e2541ee4b5d0bd8adc13cc3a37f0148949a1e789b1f12",
+      "bytes": 2288389
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_197_12042026_052308.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_197_12042026_052308.csv",
+      "sha256": "273866f4c75671a66e7dec3641f93d6bc5dd2a36eee6483b4749bc89b6b62802",
+      "bytes": 2264607
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_198_12042026_052836.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_198_12042026_052836.csv",
+      "sha256": "624d071d38aa8c74236bef70cdd3c06eb04448413e912e4cd0880bc7b6901732",
+      "bytes": 2233950
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_199_12042026_053401.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_199_12042026_053401.csv",
+      "sha256": "d8afc0357ae27848a78aa5f870ab7957436e56e6386eeb8f0a79e53c47ef9435",
+      "bytes": 2228739
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/.pipeline_state.json",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/.pipeline_state.json",
+      "sha256": "4786a8d25fbee725e1c7e3a70f14b06ceb6bbbf3f1baaeb1fa836370cf85b892",
+      "bytes": 1283
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/2026-12-04_07-08-09.jpg",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/2026-12-04_07-08-09.jpg",
+      "sha256": "db15194324c1ca6c3bad4b4ca6eb92d38d6da96b05a9a54fc4546791d354f660",
+      "bytes": 343681
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/2026-12-04_07-30-52.jpg",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/2026-12-04_07-30-52.jpg",
+      "sha256": "f74b60960e5d03ccfa3bec17d5cf50188908a383978e023b864363448f75245f",
+      "bytes": 347935
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/params.json",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/params.json",
+      "sha256": "f4305a930c5f0413229a4557ea912448021ecb2c711275f77965b0745928e6a5",
+      "bytes": 457
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_200_12042026_054216.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_200_12042026_054216.csv",
+      "sha256": "d37447ffcf222f6665ee7d8ba350966e610db09e12cd265710b2f5df5e80af31",
+      "bytes": 2247248
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_201_12042026_054743.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_201_12042026_054743.csv",
+      "sha256": "1a50e6023755b96c259fad18ad5a461e82dfb4f9fe2149db95763ffee251bbec",
+      "bytes": 2197691
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_202_12042026_055305.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_202_12042026_055305.csv",
+      "sha256": "78b06ef55e456f09f6adaabc4c314b97620289052f7bfbdf23e5a075ff54594b",
+      "bytes": 2244579
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_203_12042026_055831.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_203_12042026_055831.csv",
+      "sha256": "235f9ff83cdd2d299fb12b12ec650bdf19d72194cf58e63b721ab9714a2a8fd7",
+      "bytes": 2208128
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_204_12042026_070844.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_204_12042026_070844.csv",
+      "sha256": "096d33834e54078e2857edd979cb693c67ea8a3ce69974c280fa8a3c1e9e7a5b",
+      "bytes": 2194577
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_205_12042026_071406.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_205_12042026_071406.csv",
+      "sha256": "ebcdcc88d71b7fac5ec9b2213dbb28042652ae734c7dba43cb8a67529f23b959",
+      "bytes": 2184443
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_206_12042026_071927.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_206_12042026_071927.csv",
+      "sha256": "54e11d7261aaa125b4475e6dd810859ce28b22e60427f8242264273b2b07cda4",
+      "bytes": 2238278
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_207_12042026_072453.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_207_12042026_072453.csv",
+      "sha256": "7ffbbc282ba427a2824da7d44f80594725e780c492872a1ae7b58229ec090332",
+      "bytes": 2200695
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/.pipeline_state.json",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/.pipeline_state.json",
+      "sha256": "f76ab3e803c07c91b6bf25b719ae781db46579b211340093580429d1fb47b2a5",
+      "bytes": 1285
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/2026-12-04_09-09-44.jpg",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/2026-12-04_09-09-44.jpg",
+      "sha256": "b022254feb08f9657fc907937cb3d04811676c38c7415f7d5eb77636ebacc247",
+      "bytes": 340480
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/2026-12-04_09-35-39.jpg",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/2026-12-04_09-35-39.jpg",
+      "sha256": "5def746cee551686f701b9b4a68eed152cc038ac50947491694bbff00936c4e9",
+      "bytes": 339873
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/params.json",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/params.json",
+      "sha256": "bfaf7434b5f728786dab10c2ebca719d18d27518c73e852d10fea8ffbe75ee6d",
+      "bytes": 459
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_208_12042026_074030.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_208_12042026_074030.csv",
+      "sha256": "c04bf58e2c010045ddd2043652717c92b35489ea02d9284217b4156a4ae744a1",
+      "bytes": 2931008
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_209_12042026_074654.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_209_12042026_074654.csv",
+      "sha256": "d71e03ab544073f2342feff9cd2220883175ed3352cb41385ac62a0c11a68aff",
+      "bytes": 2813174
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_210_12042026_075307.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_210_12042026_075307.csv",
+      "sha256": "2c6f715810200c2b086975edf2f66ee97275d96875e78146b3d4bd314544fb02",
+      "bytes": 2755316
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_211_12042026_075916.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_211_12042026_075916.csv",
+      "sha256": "11d199cf8cfb2cfd3e16323824b5f6093f18b3098914bc1961125aca1dd5e791",
+      "bytes": 2821229
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_212_12042026_091020.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_212_12042026_091020.csv",
+      "sha256": "fcbb1246b14da33c0629aade7a24a017c959bf52e5906bed6aff57034032f78e",
+      "bytes": 2813203
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_213_12042026_091633.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_213_12042026_091633.csv",
+      "sha256": "e883d127d333752737e75762b44b2dbce0653941a30a2b8792576446d3c419fd",
+      "bytes": 2796940
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_214_12042026_092245.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_214_12042026_092245.csv",
+      "sha256": "0e45a4c65e40d711745f656f25d0c10e0fe2b889368b96ae91e1950ce2062c06",
+      "bytes": 2719112
+    },
+    {
+      "path": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_215_12042026_092851.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_215_12042026_092851.csv",
+      "sha256": "3a6c6407ecdac6969e563587143af16ad6c22e333ae78d9b0b99a433ac1729af",
+      "bytes": 2781300
+    }
+  ],
+  "protected_file_sha256": {
+    "data/results/begins_2026-12-01/agg.csv": "4ba04330d701e55322e5260f558bd2bf1a937b900bfae4aa7286e9a2c7de78de",
+    "data/results/begins_2026-12-01/reps.csv": "709c8dffb6a068dc6c9a7ff3cfe9b8a5d3b81d470eeb1cf24ac2a14af157918f",
+    "data/results/begins_2026-12-01/initial_suggestion.json": "5f245a19db221515ea745dba096542bb83beb8dc8c4b092b63424b0259fe3743",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2.json": "12358f7035f00192aceaf49b530b2d6769cb9699fbf7f4d3cd5ed1c98065524d",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3.json": "00a76e53a6f4124d4c72664bd7040f42ee66958644528d55aa5b0ee9152f441e",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4.json": "00a76e53a6f4124d4c72664bd7040f42ee66958644528d55aa5b0ee9152f441e"
+  },
+  "runtime_state_changed": false,
+  "other_campaign_csvs_changed": false,
+  "latest_log_at_preflight": "C:\\Users\\opentrons\\Documents\\Auto-Membranes\\logs\\run_2026-12-03_17-24.log",
+  "log_tail_at_preflight": [
+    "**Key observations for the bath16 vs bath20 question under nitrogen=False:**",
+    "- bath16 NoN2: E\u2248217, F\u22480.45 (one valid film)",
+    "- bath20 NoN2: E\u2248188\u2013225, F\u22480.50\u20130.53 (two films)",
+    "",
+    "The bath20 NoN2 films show F slightly higher than bath16 NoN2, and E is in a similar range. This is consistent with the kinetic branch prediction (warming \u2192 Fup, E direction ambiguous) but the sample sizes are small and the differences are within noise. The question of whether bath20 genuinely differs from bath16 under nitrogen=False remains open with only 1 bath16 NoN2 film and 2 bath20 NoN2 films.",
+    "",
+    "**Next step rationale:** Add a second bath16 nitrogen=False replicate to better characterize that reference point. This directly enables the bath16 vs bath20 comparison under nitrogen=False. If this film gives E and F similar to the first bath16 NoN2 film, the bath16 reference is established and the bath20 vs bath16 contrast becomes interpretable. If it differs substantially, it reveals within-condition variability that must be understood before the comparison is meaningful. Stopping rule: if this replicate confirms the bath16 NoN2 reference (E and F within ~30 bar and ~0.05 of the first film), proceed to a third bath20 NoN2 film to sharpen the comparison; if it diverges, add another bath16 NoN2 film first.",
+    "",
+    "All other V2 controls (polymer_wt=17, mixing_temp=25, pullcast_speed=15, coupon_to_bath_wait_time=120, nips_bath_wait_time=1800) are held fixed.",
+    "",
+    "```json",
+    "{",
+    "  \"mixing_temp\": 25,",
+    "  \"bath_temp\": 16,",
+    "  \"pullcast_speed\": 15.0,",
+    "  \"nitrogen\": false,",
+    "  \"coupon_to_bath_wait_time\": 120,",
+    "  \"nips_bath_wait_time\": 1800,",
+    "  \"polymer_wt\": 17.0,",
+    "  \"additive_wt\": 0.0",
+    "}",
+    "```",
+    "",
+    "[2026-12-04 09:37:37]   JSON result: C:\\Users\\opentrons\\Documents\\Auto-Membranes\\data\\llm_results\\llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4.json",
+    "",
+    "[2026-12-04 09:37:37] [5/5] next params: {'mixing_temp': 25, 'bath_temp': 16, 'pullcast_speed': 15.0, 'nitrogen': False, 'coupon_to_bath_wait_time': 120, 'nips_bath_wait_time': 1800, 'polymer_wt': 17.0, 'additive_wt': 0.0, 'polymer_type': 'Polysulfone', 'solvent_type': 'PolarClean', 'cosolvent_type': 'none', 'nips_bath_solvent': 'none', 'nips_bath_solvent_wt_percent': 0.0, 'stock_metadata': {'polymer_stock_wt_percent': 17.0, 'additive_stock_polymer_wt_percent': 17.0, 'additive_stock_additive_wt_percent': 4.0, 'stock_mode': 'two_bottle'}}",
+    "",
+    "[2026-12-04 09:37:37] [CAMERA] Recording start: 2026-12-04/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run5.mp4",
+    "",
+    "[2026-12-04 09:37:37] [robot] destination=http://169.254.46.48:8000/run stage=submission request_id=0f6a4f8e-1c80-413f-9cc5-f8187890d7ea attempt=1/3",
+    "",
+    "[2026-12-04 09:37:37] [robot] request_id=0f6a4f8e-1c80-413f-9cc5-f8187890d7ea stage=acknowledged duplicate=False",
+    "",
+    "[2026-12-04 09:37:37] [DONE] 17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4  elapsed=45.8s",
+    "",
+    "[2026-12-04 10:04:34] ",
+    "stopping server...",
+    "",
+    "[2026-12-04 10:04:35] [CAMERA] Recording stop: 2026-12-04/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run5.mp4",
+    ""
+  ],
+  "applied_at": "2026-12-04T16:51:20.719834-05:00",
+  "retained_record_bytes_and_order_unchanged": true,
+  "raw_sources_verified_unchanged": true
+}

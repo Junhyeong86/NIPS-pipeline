@@ -1,4 +1,4 @@
-# Casting and prebath exposure
+﻿# Casting and prebath exposure
 
 Current judgment: the **2026-12-03 retrospective 17-film amendment below**
 and its [integrated inquiry](../../results/begins_2026-12-01/mas/rounds/hypothesis-reassessment/attempt-1/inquiry.md) supersede conflicting older claims.
@@ -52,6 +52,16 @@ artifacts and actual independent review. The prospective choice and criteria are
 [decision.md](../../results/begins_2026-12-01/mas/rounds/hypothesis-reassessment/attempt-1/decision.md). No physical experiment was run
 for this reassessment.
 
+**Effective-nitrogen confounding.** The nitrogen cylinder was found empty by the
+operator. Effective dry-N2 delivery is not established by the nitrogen=True
+recipe flag. Early V2 run5-7 logged couponRH 3.78-3.83% (inferred effective
+dry exposure). Late V2 run12-14 logged couponRH 33.71/35.70/37.41% despite
+N2=true, and are inferred to have ineffective dry-N2 treatment. Run8-10 had
+missing RH (unknown effective treatment). Therefore any prebath exposure effect
+attributed to nitrogen or humidity across periods must retain the effective
+treatment classification and its uncertainty. Missing RH must remain missing;
+it cannot be converted into a False inference.
+
 **Physical hypothesis: prebath moisture changes the solidification starting state.**
 Water uptake can move the PSf/PolarClean/water composition toward demixing before
 immersion. In the branch where it reduces initial solid-path connectivity and
@@ -59,10 +69,10 @@ increases collapsible space, predict E down/F up and densification-slope/E up.
 The last direction distinguishes redistributed collapse resistance from uniform
 stress softening; F-up needs the stated collapse-space assumption. Humidity/N2
 alone does not establish the branch or F sign. Actual platform literature
-[Wang et al., sections3.3–3.6](https://arxiv.org/html/2508.10973v1) supports humidity
-sensitivity but not a universal humidity–F law or the present120-s effect size.
+[Wang et al., sections3.3-3.6](https://arxiv.org/html/2508.10973v1) supports humidity
+sensitivity but not a universal humidity-F law or the present120-s effect size.
 
-EarlyV2 run5–7 logged couponRH3.78–3.83%; lateV2 run12–14 logged33.71/35.70/37.41%
+EarlyV2 run5-7 logged couponRH3.78-3.83%; lateV2 run12-14 logged33.71/35.70/37.41%
 despite N2=true. These records prioritize context assessment, not a diagnosis of
 gas failure or measurement of film water content. Timing/location parity, stock
 age and actual gas exposure are unresolved; missing RH must remain missing.
@@ -70,7 +80,7 @@ age and actual gas exposure are unresolved; missing RH must remain missing.
 N2-off E217.42/F0.44872 is lower-E/higher-F than earlyV2 but lower-E/lower-F than
 lateV2's mean. Exposure60 E219.91/F0.44542 and300 E196.56/F0.46614 are single
 films made in different contexts; they do not establish an optimum at120s.
-PolarClean is low-volatility (bp278–282C); rapid room-temperature solvent
+PolarClean is low-volatility (bp278-282C); rapid room-temperature solvent
 evaporation is not an adopted dominant explanation for the exposure response.
 
 **Casting correction:** run11 was speed20mm/s, NOT a V2 repeat. E250.46/F0.56896

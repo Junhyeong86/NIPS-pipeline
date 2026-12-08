@@ -1,0 +1,8 @@
+{
+  "status": "archived_invalid_measurement",
+  "condition_name": "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3",
+  "archive": "C:\\Users\\opentrons\\Documents\\Auto-Membranes-recovery-backups\\begins_2026-12-01\\2026-12-04-no-membrane-run2-run4",
+  "reason": "No membrane in test area; physical cause unknown.",
+  "identity_reserved": true,
+  "operational_state": "No cancellation or resubmission; original checkpoint and request IDs are preserved in the archive."
+}

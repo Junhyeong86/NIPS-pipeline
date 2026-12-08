@@ -1,0 +1,11 @@
+[2026-12-04 17:32:11] [master_processing] active branches: ['curve_segmentation', 'image_processing']
+
+[2026-12-04 17:32:16] server listening on 169.254.230.148:8000. Ctrl+C to stop.
+
+[2026-12-04 17:32:16] [RESUME] next experiment already submitted for 17-0add-20deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2
+
+[2026-12-04 17:32:16] server ready — experiment loop active. Ctrl+C to stop.
+
+[2026-12-04 17:51:57] 
+stopping server...
+

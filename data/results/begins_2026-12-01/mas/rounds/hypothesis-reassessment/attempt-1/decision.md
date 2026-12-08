@@ -4,6 +4,13 @@ Date: 2026-12-03. Scientific recommendation for a future operator-authorized
 restart only. This work does not run the loop, call OpenRouter, contact OT-2,
 change stocks, perform washing, or submit an experiment.
 
+## Active operator constraint: nitrogen=False until supply restored
+
+The operator found the nitrogen cylinder empty on 2026-12-03. Until the operator
+confirms supply restored, **all future experiment recommendations must require
+nitrogen=False**. Previously commanded nitrogen=True flags are preserved unchanged;
+they denote the requested protocol branch, not verified dry nitrogen delivery.
+
 ## Adopted understanding and corrected history
 
 Use the [integrated inquiry](inquiry.md), [numerical artifacts](artifacts/analysis.json),
@@ -28,9 +35,16 @@ or a monotonic first-bath effect. Lower E/higher F is a tradeoff, not 'worse on 
 
 ## Selected next question and why
 
-**Question:** At the present recorded process state, does a warmer first bath
-favor solvent-extraction-associated stiffness recovery, or the lower-E response
-expected under the conditional morphology/kinetic branch? What happens to F?
+**Question:** At nitrogen=False (per the active operator constraint), does
+changing bath temperature from current16 toward bath20 favor solvent-extraction-
+associated stiffness recovery (E up) or the lower-E response expected under the
+conditional morphology/kinetic branch? What happens to F?
+
+This question must be answered under nitrogen=False. The former bath20-vs-16
+preference that assumed nitrogen=True is weakened by effective-nitrogen
+confounding: historical nitrogen=True films with high coupon RH may not have
+received effective dry-N2 delivery. Do not treat bath20 as already performed
+under effective dry nitrogen.
 
 Choose a bounded bath20-versus-recent16 process screen. Change bath temperature
 alone; all seven other V2 controls remain fixed. The kinetic branch predicts
@@ -66,7 +80,7 @@ Alternatives considered:
 | mixing_temp | 25 C |
 | bath_temp | 20 C |
 | pullcast_speed | 15 mm/s |
-| nitrogen | true |
+| nitrogen | false |
 | coupon_to_bath_wait_time | 120 s |
 | nips_bath_wait_time | 1800 s (first bath) |
 | polymer_wt | 17 wt% |
@@ -74,10 +88,17 @@ Alternatives considered:
 
 Unchanged operator context: Polysulfone/PolarClean; no cosolvent; water bath
 with0wt% casting solvent; current stock17wt%. Undiluted stock requires mixing25
-and bypasses separate mixing/heating. Preserve the fixed second-bath protocol;
-it is not nips_bath_wait_time. Do not silently change stock, bath composition,
-blade gap, gas supply, washing or calibration. Actual physical context is not
-certified by a software bounds check.
+and bypasses separate mixing/heating.
+
+**Constraint carried forward:** nitrogen=False in all future recommendations
+until the operator confirms supply restored. Do not propose nitrogen-on
+experiments. Distinguish future nitrogen=False experiments from historical
+nitrogen=True films performed with an apparently depleted supply, whose cap
+handling differs.
+
+Preserve the fixed second-bath protocol; it is not nips_bath_wait_time. Do not
+silently change stock, bath composition, blade gap, gas supply, washing or
+calibration. Actual physical context is not certified by a software bounds check.
 
 ## Prospective reading of outcomes and repeat allocation
 
@@ -98,7 +119,7 @@ thickness, toe handling and recorded environment before interpreting differences
   inconclusive. SDs provide scale, not fixed acceptance bins. An invalid fit or
   unavailable F is missing endpoint evidence, not a zero or physical refutation.
 
-One film initially screens the new region. No automatic second20 or V2 repeat is
+One film initially screens the new region under nitrogen=False. No automatic second20 or V2 repeat is
 prescribed. Repeat only when stated plausible outcomes alter the next decision,
 particularly a promising gain or consequential surprise; otherwise retain the
 uncertainty and select a more informative contrast. Do not force every recipe

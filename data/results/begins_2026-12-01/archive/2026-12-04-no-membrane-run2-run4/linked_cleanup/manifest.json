@@ -1,0 +1,1037 @@
+{
+  "status": "applied",
+  "created_at": "2026-12-04T17:16:56.354193-05:00",
+  "authorization": "Operator requested archival of all data linked to the three failed experiments on 2026-12-04.",
+  "targets": {
+    "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2": "2026-12-04\n05:41:20",
+    "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3": "2026-12-04\n07:32:10",
+    "17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4": "2026-12-04\n09:36:57"
+  },
+  "csv_changes": [
+    {
+      "path": "data/results/begins_2026-12-01/agg.csv",
+      "rows_before": 29,
+      "rows_removed": 6,
+      "rows_after": 23,
+      "sha256_before": "4ba04330d701e55322e5260f558bd2bf1a937b900bfae4aa7286e9a2c7de78de",
+      "sha256_after": "12d2fe394cc29f34ccfadf9d80dcfb036c7e59a514c8bcb65bc353fcb44ab5c0",
+      "sha256_excluded": "42e02cee7ab4d9948fe57f46d32136bc64e72209122fafae68929e32ed7bba14"
+    },
+    {
+      "path": "data/results/begins_2026-12-01/reps.csv",
+      "rows_before": 96,
+      "rows_removed": 12,
+      "rows_after": 84,
+      "sha256_before": "709c8dffb6a068dc6c9a7ff3cfe9b8a5d3b81d470eeb1cf24ac2a14af157918f",
+      "sha256_after": "e22b75a8c04ed2f5387d53b4347b0a5aa0182732b10814d24aa09e955ab15034",
+      "sha256_excluded": "84447234d8d1387dafddf293988a16248a8f6912dfb3b86f93adcb62740c2281"
+    }
+  ],
+  "files": [
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/.pipeline_state.json",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/.pipeline_state.json",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/.pipeline_state.json",
+      "bytes": 1283,
+      "sha256": "5ae622c5d40e728b3e0db89e17dc19c8fbadf55a2a412da1ab7604df52d0ce94",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/2026-12-04_05-17-03.jpg",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/2026-12-04_05-17-03.jpg",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/2026-12-04_05-17-03.jpg",
+      "bytes": 338240,
+      "sha256": "11462b5074d84f84c275b44ba95a47963391490e3f7c7a1fa1d63f24c19c7d49",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/2026-12-04_05-40-02.jpg",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/2026-12-04_05-40-02.jpg",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/2026-12-04_05-40-02.jpg",
+      "bytes": 322090,
+      "sha256": "bb647a7617723ac8fc9116b5e43cac2d5ea5e818b88f085b465623f258e976e6",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/params.json",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/params.json",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/params.json",
+      "bytes": 457,
+      "sha256": "87077383ac1702af0aada88fd31aab54cda599fca16dc03d15236c331434cb71",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_192_12042026_035108.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_192_12042026_035108.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_192_12042026_035108.csv",
+      "bytes": 2290660,
+      "sha256": "e9ee706658fdaaafb4a31489327fc45cc26ee2b683839c200b3436f403652eeb",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_193_12042026_035638.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_193_12042026_035638.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_193_12042026_035638.csv",
+      "bytes": 2238708,
+      "sha256": "1451fc7f174dde7baa4ab17bd904c60680a0ed95c2d4a20428b40be131e79589",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_194_12042026_040203.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_194_12042026_040203.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_194_12042026_040203.csv",
+      "bytes": 2215827,
+      "sha256": "e73b5065e429e1466c097468942ccdbb8254a8ce86f7f5070441c116bf8e12e2",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_195_12042026_040727.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_195_12042026_040727.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_195_12042026_040727.csv",
+      "bytes": 2206699,
+      "sha256": "09a5ffef4d585bd1f94ee0cf9ec25646bf9ea94272622f039ea371b19be16693",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_196_12042026_051739.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_196_12042026_051739.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_196_12042026_051739.csv",
+      "bytes": 2288389,
+      "sha256": "96870eec12944899968e2541ee4b5d0bd8adc13cc3a37f0148949a1e789b1f12",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_197_12042026_052308.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_197_12042026_052308.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_197_12042026_052308.csv",
+      "bytes": 2264607,
+      "sha256": "273866f4c75671a66e7dec3641f93d6bc5dd2a36eee6483b4749bc89b6b62802",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_198_12042026_052836.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_198_12042026_052836.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_198_12042026_052836.csv",
+      "bytes": 2233950,
+      "sha256": "624d071d38aa8c74236bef70cdd3c06eb04448413e912e4cd0880bc7b6901732",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_199_12042026_053401.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_199_12042026_053401.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Specimen_199_12042026_053401.csv",
+      "bytes": 2228739,
+      "sha256": "d8afc0357ae27848a78aa5f870ab7957436e56e6386eeb8f0a79e53c47ef9435",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Comparison_CV_postDiscard.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Comparison_CV_postDiscard.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Comparison_CV_postDiscard.png",
+      "bytes": 249223,
+      "sha256": "c7861f3862cd35d63ef71f1a903009146b200c48ecec2fc0aadeb43c3a05d88d",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Comparison_CV_preDiscard.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Comparison_CV_preDiscard.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/Comparison_CV_preDiscard.png",
+      "bytes": 249918,
+      "sha256": "840607fa60613e06ae232a6e46d697707cf6b76dbd0170d05b835d06018a648a",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/plot_source.json",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/plot_source.json",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/plot_source.json",
+      "bytes": 165,
+      "sha256": "b8a3ed0a7f88498aa68e0c7e85a2223a41c57b9e5eee063c85bfcfd1afe14159",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-1/Pre-Processing_rep-1.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-1/Pre-Processing_rep-1.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-1/Pre-Processing_rep-1.png",
+      "bytes": 164746,
+      "sha256": "bac3838064ce007a4612486e5726590bc970d50b72ab3aff8ee426a809f82368",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-1/Segmentation_rep-1.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-1/Segmentation_rep-1.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-1/Segmentation_rep-1.png",
+      "bytes": 81217,
+      "sha256": "de3d1f97b38e4814b456e1748aa47e65837241d9c8ac578876cb1d10e66a57fb",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-2/Pre-Processing_rep-2.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-2/Pre-Processing_rep-2.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-2/Pre-Processing_rep-2.png",
+      "bytes": 163020,
+      "sha256": "0d8951701d0081fa27ce0b4f147a336e5f28cb51ceee76a980f83838a22e841c",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-2/Segmentation_rep-2.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-2/Segmentation_rep-2.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-2/Segmentation_rep-2.png",
+      "bytes": 83038,
+      "sha256": "19780bade7d34de17e67a20bd6db1fd76a295dc8a8a371db29cde0cc5e76b4ee",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-3/Pre-Processing_rep-3.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-3/Pre-Processing_rep-3.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-3/Pre-Processing_rep-3.png",
+      "bytes": 154085,
+      "sha256": "25269ded998d4d523f74e55944c77aa827d38bd2d23d2e9b8a9853d11029f137",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-3/Segmentation_rep-3.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-3/Segmentation_rep-3.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-3/Segmentation_rep-3.png",
+      "bytes": 79690,
+      "sha256": "ad8c37a1325a8c5fa06b4121c579565df2482f825ffb0c016f40638781cc62c1",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-4/Pre-Processing_rep-4.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-4/Pre-Processing_rep-4.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-4/Pre-Processing_rep-4.png",
+      "bytes": 158815,
+      "sha256": "02c4811cfa3c6a2d08ef40c76feb31f3381247a0058d9f09a3a390fa7a13bdf6",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-4/Segmentation_rep-4.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-4/Segmentation_rep-4.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/rep-4/Segmentation_rep-4.png",
+      "bytes": 76882,
+      "sha256": "fb2023ba38bb3d6fdd4e206c309ac574b18d6417362e95b305b6de89bcb0b92e",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/.pipeline_state.json",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/.pipeline_state.json",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/.pipeline_state.json",
+      "bytes": 1283,
+      "sha256": "4786a8d25fbee725e1c7e3a70f14b06ceb6bbbf3f1baaeb1fa836370cf85b892",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/2026-12-04_07-08-09.jpg",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/2026-12-04_07-08-09.jpg",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/2026-12-04_07-08-09.jpg",
+      "bytes": 343681,
+      "sha256": "db15194324c1ca6c3bad4b4ca6eb92d38d6da96b05a9a54fc4546791d354f660",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/2026-12-04_07-30-52.jpg",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/2026-12-04_07-30-52.jpg",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/2026-12-04_07-30-52.jpg",
+      "bytes": 347935,
+      "sha256": "f74b60960e5d03ccfa3bec17d5cf50188908a383978e023b864363448f75245f",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/params.json",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/params.json",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/params.json",
+      "bytes": 457,
+      "sha256": "f4305a930c5f0413229a4557ea912448021ecb2c711275f77965b0745928e6a5",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_200_12042026_054216.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_200_12042026_054216.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_200_12042026_054216.csv",
+      "bytes": 2247248,
+      "sha256": "d37447ffcf222f6665ee7d8ba350966e610db09e12cd265710b2f5df5e80af31",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_201_12042026_054743.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_201_12042026_054743.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_201_12042026_054743.csv",
+      "bytes": 2197691,
+      "sha256": "1a50e6023755b96c259fad18ad5a461e82dfb4f9fe2149db95763ffee251bbec",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_202_12042026_055305.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_202_12042026_055305.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_202_12042026_055305.csv",
+      "bytes": 2244579,
+      "sha256": "78b06ef55e456f09f6adaabc4c314b97620289052f7bfbdf23e5a075ff54594b",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_203_12042026_055831.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_203_12042026_055831.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_203_12042026_055831.csv",
+      "bytes": 2208128,
+      "sha256": "235f9ff83cdd2d299fb12b12ec650bdf19d72194cf58e63b721ab9714a2a8fd7",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_204_12042026_070844.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_204_12042026_070844.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_204_12042026_070844.csv",
+      "bytes": 2194577,
+      "sha256": "096d33834e54078e2857edd979cb693c67ea8a3ce69974c280fa8a3c1e9e7a5b",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_205_12042026_071406.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_205_12042026_071406.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_205_12042026_071406.csv",
+      "bytes": 2184443,
+      "sha256": "ebcdcc88d71b7fac5ec9b2213dbb28042652ae734c7dba43cb8a67529f23b959",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_206_12042026_071927.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_206_12042026_071927.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_206_12042026_071927.csv",
+      "bytes": 2238278,
+      "sha256": "54e11d7261aaa125b4475e6dd810859ce28b22e60427f8242264273b2b07cda4",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_207_12042026_072453.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_207_12042026_072453.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Specimen_207_12042026_072453.csv",
+      "bytes": 2200695,
+      "sha256": "7ffbbc282ba427a2824da7d44f80594725e780c492872a1ae7b58229ec090332",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Comparison_CV_postDiscard.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Comparison_CV_postDiscard.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Comparison_CV_postDiscard.png",
+      "bytes": 209023,
+      "sha256": "2ca08ec7e489e3a6431bff2890e65bf4755a5f23eee9a0a1bb7ab5a48d7f2130",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Comparison_CV_preDiscard.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Comparison_CV_preDiscard.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/Comparison_CV_preDiscard.png",
+      "bytes": 210315,
+      "sha256": "26d3b5aab7855c9fd7e56cf912ecd5f371b23600736fea70a7bac7c9d48e895d",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/plot_source.json",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/plot_source.json",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/plot_source.json",
+      "bytes": 165,
+      "sha256": "caf55fd9495b930d45c855ddfefe13c4a9b9e808fc1d36f17c642c808b18ca27",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-1/Pre-Processing_rep-1.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-1/Pre-Processing_rep-1.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-1/Pre-Processing_rep-1.png",
+      "bytes": 160810,
+      "sha256": "2a3df042c0b7f941673b65c4daafeb66ecdea9f02aa70edc41c6487fc4b6b72a",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-1/Segmentation_rep-1.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-1/Segmentation_rep-1.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-1/Segmentation_rep-1.png",
+      "bytes": 68318,
+      "sha256": "19ba55ca277e7338ad3f2b57a8546c34e11b8f05ff666a3c7372137d9f455221",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-2/Pre-Processing_rep-2.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-2/Pre-Processing_rep-2.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-2/Pre-Processing_rep-2.png",
+      "bytes": 167959,
+      "sha256": "483d808e5e83b7f5631dcc6df6a1bd13be4a542930ebe12a80304b80c4a743b4",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-2/Segmentation_rep-2.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-2/Segmentation_rep-2.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-2/Segmentation_rep-2.png",
+      "bytes": 76934,
+      "sha256": "3b544b043d772c3336ff15ffcea2bb0a905d2887113b0d8ebc314060abeadeb0",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-3/Pre-Processing_rep-3.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-3/Pre-Processing_rep-3.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-3/Pre-Processing_rep-3.png",
+      "bytes": 161558,
+      "sha256": "ae407982898918c42dfd94ec24beb2ee28bb346e5585071f4e669dee4db6be0f",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-3/Segmentation_rep-3.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-3/Segmentation_rep-3.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-3/Segmentation_rep-3.png",
+      "bytes": 74691,
+      "sha256": "89c0b7c66077c29163872d0ec2c94be409698dea7d38bd8a2e62349496ab69e1",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-4/Pre-Processing_rep-4.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-4/Pre-Processing_rep-4.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-4/Pre-Processing_rep-4.png",
+      "bytes": 178492,
+      "sha256": "2a9535bdfe191a39cb76f1cb175a4b28c99e97e1255684d776b93ff23a4d4b97",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-4/Segmentation_rep-4.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-4/Segmentation_rep-4.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3/rep-4/Segmentation_rep-4.png",
+      "bytes": 76312,
+      "sha256": "adb07d8eb9e6078d8085b9ed9923f2edd8d7c7153086dd80a62cb426a8ce5b42",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/.pipeline_state.json",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/.pipeline_state.json",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/.pipeline_state.json",
+      "bytes": 1285,
+      "sha256": "f76ab3e803c07c91b6bf25b719ae781db46579b211340093580429d1fb47b2a5",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/2026-12-04_09-09-44.jpg",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/2026-12-04_09-09-44.jpg",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/2026-12-04_09-09-44.jpg",
+      "bytes": 340480,
+      "sha256": "b022254feb08f9657fc907937cb3d04811676c38c7415f7d5eb77636ebacc247",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/2026-12-04_09-35-39.jpg",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/2026-12-04_09-35-39.jpg",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/2026-12-04_09-35-39.jpg",
+      "bytes": 339873,
+      "sha256": "5def746cee551686f701b9b4a68eed152cc038ac50947491694bbff00936c4e9",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/params.json",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/params.json",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/params.json",
+      "bytes": 459,
+      "sha256": "bfaf7434b5f728786dab10c2ebca719d18d27518c73e852d10fea8ffbe75ee6d",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_208_12042026_074030.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_208_12042026_074030.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_208_12042026_074030.csv",
+      "bytes": 2931008,
+      "sha256": "c04bf58e2c010045ddd2043652717c92b35489ea02d9284217b4156a4ae744a1",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_209_12042026_074654.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_209_12042026_074654.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_209_12042026_074654.csv",
+      "bytes": 2813174,
+      "sha256": "d71e03ab544073f2342feff9cd2220883175ed3352cb41385ac62a0c11a68aff",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_210_12042026_075307.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_210_12042026_075307.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_210_12042026_075307.csv",
+      "bytes": 2755316,
+      "sha256": "2c6f715810200c2b086975edf2f66ee97275d96875e78146b3d4bd314544fb02",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_211_12042026_075916.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_211_12042026_075916.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_211_12042026_075916.csv",
+      "bytes": 2821229,
+      "sha256": "11d199cf8cfb2cfd3e16323824b5f6093f18b3098914bc1961125aca1dd5e791",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_212_12042026_091020.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_212_12042026_091020.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_212_12042026_091020.csv",
+      "bytes": 2813203,
+      "sha256": "fcbb1246b14da33c0629aade7a24a017c959bf52e5906bed6aff57034032f78e",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_213_12042026_091633.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_213_12042026_091633.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_213_12042026_091633.csv",
+      "bytes": 2796940,
+      "sha256": "e883d127d333752737e75762b44b2dbce0653941a30a2b8792576446d3c419fd",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_214_12042026_092245.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_214_12042026_092245.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_214_12042026_092245.csv",
+      "bytes": 2719112,
+      "sha256": "0e45a4c65e40d711745f656f25d0c10e0fe2b889368b96ae91e1950ce2062c06",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_215_12042026_092851.csv",
+      "source_relative": "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_215_12042026_092851.csv",
+      "archive_path": "original_evidence/data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Specimen_215_12042026_092851.csv",
+      "bytes": 2781300,
+      "sha256": "3a6c6407ecdac6969e563587143af16ad6c22e333ae78d9b0b99a433ac1729af",
+      "category": "raw",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Comparison_CV_postDiscard.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Comparison_CV_postDiscard.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Comparison_CV_postDiscard.png",
+      "bytes": 297338,
+      "sha256": "6617e34dbb3f4cc2dd832c73cd5f0ebfefbbc7a1eeb26be5d90b4b099a9fbb71",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Comparison_CV_preDiscard.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Comparison_CV_preDiscard.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/Comparison_CV_preDiscard.png",
+      "bytes": 298243,
+      "sha256": "6995fe5751f853f144e8f591b3942d8fe2bcc697d3613e066d56d58feed7cfaf",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/plot_source.json",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/plot_source.json",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/plot_source.json",
+      "bytes": 165,
+      "sha256": "4a0acd79b3ec45b55b058d0990ad6088f6748191a57b5fac1c9ea303c878f939",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-1/Pre-Processing_rep-1.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-1/Pre-Processing_rep-1.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-1/Pre-Processing_rep-1.png",
+      "bytes": 153126,
+      "sha256": "69bb6f16353721965dd83d00ddb7def289e256eab4f34874a659473049166ccc",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-1/Segmentation_rep-1.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-1/Segmentation_rep-1.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-1/Segmentation_rep-1.png",
+      "bytes": 78073,
+      "sha256": "043fdf3c2ff1b3615da6621c72388e6bdb0c560304f5fb81247133300934789d",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-2/Pre-Processing_rep-2.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-2/Pre-Processing_rep-2.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-2/Pre-Processing_rep-2.png",
+      "bytes": 158960,
+      "sha256": "105c251ac860a485d348ee91cc12482de4dfa58cc727902b816637e95029d78d",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-2/Segmentation_rep-2.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-2/Segmentation_rep-2.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-2/Segmentation_rep-2.png",
+      "bytes": 103770,
+      "sha256": "f36bf1c431e777872cca21c692b6d7fce66c2424960c6fb838a2107cab53412c",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-3/Pre-Processing_rep-3.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-3/Pre-Processing_rep-3.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-3/Pre-Processing_rep-3.png",
+      "bytes": 150262,
+      "sha256": "0d0cd13060cdbfa1e68b76e6ade09438f36a6b4db2d9bdb9ea3115a0d9bb18ef",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-3/Segmentation_rep-3.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-3/Segmentation_rep-3.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-3/Segmentation_rep-3.png",
+      "bytes": 95680,
+      "sha256": "d09e4bcf0b576b42792cb23517ca2c3c7df0c41bfe8f0d902ffc298ef0b4ae02",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-4/Pre-Processing_rep-4.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-4/Pre-Processing_rep-4.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-4/Pre-Processing_rep-4.png",
+      "bytes": 151297,
+      "sha256": "869c51a6d66be598b5cc98e7add7281f7694a1010bc14d5dfbf8e346991cad03",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-4/Segmentation_rep-4.png",
+      "source_relative": "data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-4/Segmentation_rep-4.png",
+      "archive_path": "original_evidence/data/plots/run-2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4/rep-4/Segmentation_rep-4.png",
+      "bytes": 94294,
+      "sha256": "f1aa59174f11c5fe8bfbcfb8660115fa28b6bfcd0a19b54a7f51c629d096612e",
+      "category": "plot",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2.json",
+      "source_relative": "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2.json",
+      "archive_path": "original_evidence/data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2.json",
+      "bytes": 570,
+      "sha256": "12358f7035f00192aceaf49b530b2d6769cb9699fbf7f4d3cd5ed1c98065524d",
+      "category": "recommendation",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3.json",
+      "source_relative": "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3.json",
+      "archive_path": "original_evidence/data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3.json",
+      "bytes": 572,
+      "sha256": "00a76e53a6f4124d4c72664bd7040f42ee66958644528d55aa5b0ee9152f441e",
+      "category": "recommendation",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4.json",
+      "source_relative": "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4.json",
+      "archive_path": "original_evidence/data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4.json",
+      "bytes": 572,
+      "sha256": "00a76e53a6f4124d4c72664bd7040f42ee66958644528d55aa5b0ee9152f441e",
+      "category": "recommendation",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/images/2026-12-04_05-17-03.jpg",
+      "source_relative": "images/2026-12-04_05-17-03.jpg",
+      "archive_path": "original_evidence/images/2026-12-04_05-17-03.jpg",
+      "bytes": 338240,
+      "sha256": "11462b5074d84f84c275b44ba95a47963391490e3f7c7a1fa1d63f24c19c7d49",
+      "category": "photo",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/images/2026-12-04_05-40-02.jpg",
+      "source_relative": "images/2026-12-04_05-40-02.jpg",
+      "archive_path": "original_evidence/images/2026-12-04_05-40-02.jpg",
+      "bytes": 322090,
+      "sha256": "bb647a7617723ac8fc9116b5e43cac2d5ea5e818b88f085b465623f258e976e6",
+      "category": "photo",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/images/2026-12-04_07-08-09.jpg",
+      "source_relative": "images/2026-12-04_07-08-09.jpg",
+      "archive_path": "original_evidence/images/2026-12-04_07-08-09.jpg",
+      "bytes": 343681,
+      "sha256": "db15194324c1ca6c3bad4b4ca6eb92d38d6da96b05a9a54fc4546791d354f660",
+      "category": "photo",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/images/2026-12-04_07-30-52.jpg",
+      "source_relative": "images/2026-12-04_07-30-52.jpg",
+      "archive_path": "original_evidence/images/2026-12-04_07-30-52.jpg",
+      "bytes": 347935,
+      "sha256": "f74b60960e5d03ccfa3bec17d5cf50188908a383978e023b864363448f75245f",
+      "category": "photo",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/images/2026-12-04_09-09-44.jpg",
+      "source_relative": "images/2026-12-04_09-09-44.jpg",
+      "archive_path": "original_evidence/images/2026-12-04_09-09-44.jpg",
+      "bytes": 340480,
+      "sha256": "b022254feb08f9657fc907937cb3d04811676c38c7415f7d5eb77636ebacc247",
+      "category": "photo",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/images/2026-12-04_09-35-39.jpg",
+      "source_relative": "images/2026-12-04_09-35-39.jpg",
+      "archive_path": "original_evidence/images/2026-12-04_09-35-39.jpg",
+      "bytes": 339873,
+      "sha256": "5def746cee551686f701b9b4a68eed152cc038ac50947491694bbff00936c4e9",
+      "category": "photo",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_192_12042026_035108.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_192_12042026_035108.csv",
+      "bytes": 2290660,
+      "sha256": "e9ee706658fdaaafb4a31489327fc45cc26ee2b683839c200b3436f403652eeb",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_193_12042026_035638.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_193_12042026_035638.csv",
+      "bytes": 2238708,
+      "sha256": "1451fc7f174dde7baa4ab17bd904c60680a0ed95c2d4a20428b40be131e79589",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_194_12042026_040203.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_194_12042026_040203.csv",
+      "bytes": 2215827,
+      "sha256": "e73b5065e429e1466c097468942ccdbb8254a8ce86f7f5070441c116bf8e12e2",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_195_12042026_040727.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_195_12042026_040727.csv",
+      "bytes": 2206699,
+      "sha256": "09a5ffef4d585bd1f94ee0cf9ec25646bf9ea94272622f039ea371b19be16693",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_196_12042026_051739.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_196_12042026_051739.csv",
+      "bytes": 2288389,
+      "sha256": "96870eec12944899968e2541ee4b5d0bd8adc13cc3a37f0148949a1e789b1f12",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_197_12042026_052308.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_197_12042026_052308.csv",
+      "bytes": 2264607,
+      "sha256": "273866f4c75671a66e7dec3641f93d6bc5dd2a36eee6483b4749bc89b6b62802",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_198_12042026_052836.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_198_12042026_052836.csv",
+      "bytes": 2233950,
+      "sha256": "624d071d38aa8c74236bef70cdd3c06eb04448413e912e4cd0880bc7b6901732",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_199_12042026_053401.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_199_12042026_053401.csv",
+      "bytes": 2228739,
+      "sha256": "d8afc0357ae27848a78aa5f870ab7957436e56e6386eeb8f0a79e53c47ef9435",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_200_12042026_054216.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_200_12042026_054216.csv",
+      "bytes": 2247248,
+      "sha256": "d37447ffcf222f6665ee7d8ba350966e610db09e12cd265710b2f5df5e80af31",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_201_12042026_054743.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_201_12042026_054743.csv",
+      "bytes": 2197691,
+      "sha256": "1a50e6023755b96c259fad18ad5a461e82dfb4f9fe2149db95763ffee251bbec",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_202_12042026_055305.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_202_12042026_055305.csv",
+      "bytes": 2244579,
+      "sha256": "78b06ef55e456f09f6adaabc4c314b97620289052f7bfbdf23e5a075ff54594b",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_203_12042026_055831.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_203_12042026_055831.csv",
+      "bytes": 2208128,
+      "sha256": "235f9ff83cdd2d299fb12b12ec650bdf19d72194cf58e63b721ab9714a2a8fd7",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_204_12042026_070844.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_204_12042026_070844.csv",
+      "bytes": 2194577,
+      "sha256": "096d33834e54078e2857edd979cb693c67ea8a3ce69974c280fa8a3c1e9e7a5b",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_205_12042026_071406.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_205_12042026_071406.csv",
+      "bytes": 2184443,
+      "sha256": "ebcdcc88d71b7fac5ec9b2213dbb28042652ae734c7dba43cb8a67529f23b959",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_206_12042026_071927.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_206_12042026_071927.csv",
+      "bytes": 2238278,
+      "sha256": "54e11d7261aaa125b4475e6dd810859ce28b22e60427f8242264273b2b07cda4",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_207_12042026_072453.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_207_12042026_072453.csv",
+      "bytes": 2200695,
+      "sha256": "7ffbbc282ba427a2824da7d44f80594725e780c492872a1ae7b58229ec090332",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_208_12042026_074030.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_208_12042026_074030.csv",
+      "bytes": 2931008,
+      "sha256": "c04bf58e2c010045ddd2043652717c92b35489ea02d9284217b4156a4ae744a1",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_209_12042026_074654.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_209_12042026_074654.csv",
+      "bytes": 2813174,
+      "sha256": "d71e03ab544073f2342feff9cd2220883175ed3352cb41385ac62a0c11a68aff",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_210_12042026_075307.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_210_12042026_075307.csv",
+      "bytes": 2755316,
+      "sha256": "2c6f715810200c2b086975edf2f66ee97275d96875e78146b3d4bd314544fb02",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_211_12042026_075916.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_211_12042026_075916.csv",
+      "bytes": 2821229,
+      "sha256": "11d199cf8cfb2cfd3e16323824b5f6093f18b3098914bc1961125aca1dd5e791",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_212_12042026_091020.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_212_12042026_091020.csv",
+      "bytes": 2813203,
+      "sha256": "fcbb1246b14da33c0629aade7a24a017c959bf52e5906bed6aff57034032f78e",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_213_12042026_091633.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_213_12042026_091633.csv",
+      "bytes": 2796940,
+      "sha256": "e883d127d333752737e75762b44b2dbce0653941a30a2b8792576446d3c419fd",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_214_12042026_092245.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_214_12042026_092245.csv",
+      "bytes": 2719112,
+      "sha256": "0e45a4c65e40d711745f656f25d0c10e0fe2b889368b96ae91e1950ce2062c06",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Newton Reports/With LVDT/Unnamed/Specimen_215_12042026_092851.csv",
+      "archive_path": "original_evidence/external/Documents/Newton Reports/With LVDT/Unnamed/Specimen_215_12042026_092851.csv",
+      "bytes": 2781300,
+      "sha256": "3a6c6407ecdac6969e563587143af16ad6c22e333ae78d9b0b99a433ac1729af",
+      "category": "instrument_export",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/recordings/2026-12-04/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2.mp4",
+      "source_relative": "recordings/2026-12-04/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2.mp4",
+      "archive_path": "original_evidence/recordings/2026-12-04/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2.mp4",
+      "bytes": 1922465789,
+      "category": "recording",
+      "sha256": "dd7bd3a2ca6f2b658c8110a282e5ddbd605e3c3f81bd1b024c8bdad30ecdd8d5",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/recordings/2026-12-04/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3.mp4",
+      "source_relative": "recordings/2026-12-04/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3.mp4",
+      "archive_path": "original_evidence/recordings/2026-12-04/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3.mp4",
+      "bytes": 1916458708,
+      "category": "recording",
+      "sha256": "b503413cf0249e39a1be26445e0f2996a6473e0bbaf4ab4a10738a139c1de87c",
+      "archived": true
+    },
+    {
+      "source_absolute": "C:/Users/opentrons/Documents/Auto-Membranes/recordings/2026-12-04/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4.mp4",
+      "source_relative": "recordings/2026-12-04/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4.mp4",
+      "archive_path": "original_evidence/recordings/2026-12-04/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4.mp4",
+      "bytes": 2032416590,
+      "category": "recording",
+      "sha256": "b97537563600f040e399e88ee03a93e0aa96ccd5ac5619d3b57f08cd27c8e12c",
+      "archived": true
+    }
+  ],
+  "raw_directory_reservations": [
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run3",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run4"
+  ],
+  "authoritative_archive_root": "C:\\Users\\opentrons\\Documents\\Auto-Membranes-recovery-backups\\begins_2026-12-01\\2026-12-04-no-membrane-run2-run4",
+  "protected_csv_sha256": {
+    "data/results/begins_2026-12-01/llm.csv": "795c2f5a548764cc7115054654ea6d3b2a3509f570f3c4fac1a2d4a0f2a5e619"
+  },
+  "unrelated_file_guards": {
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run5/params.json": "c3cab58c72bd15d709f0264532e10b94520d5cd809453630d106b098ddc7e80c",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run5/.pipeline_state.json": "e3126d6e28d64304502b0a97bc9e153d6e12a65598e6aeca094537001ac39e9d",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run5.json": "87e3e3e5de0d54ff35c8c4b0f70f9a68a677bbaae981e62abcddcc7856bbdc0c",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run6/params.json": "fee9783eea1056174513733d9f268617d17ab2f52d113592e5e54f5133b5ab1d",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run6/.pipeline_state.json": "dad149635cdc6db42c2a89537e40e5c17736bad1f9b8958d6f587c9e32bd2a37",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run6.json": "87e3e3e5de0d54ff35c8c4b0f70f9a68a677bbaae981e62abcddcc7856bbdc0c",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run7/params.json": "845a18e0dc0fd50bf1cd95956bca6a55e4acb34b5d9d65379ea791217a4046b1",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run7/.pipeline_state.json": "1994989678949615f8f41b425b28c8ff7a76abe03eb74cbc044419b7fd595fa5",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run7.json": "87e3e3e5de0d54ff35c8c4b0f70f9a68a677bbaae981e62abcddcc7856bbdc0c",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run8/params.json": "c7e82579353199c6b4df67597df7eb6dd305077b7fc13a591ee7a2151e4f870f",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run8/.pipeline_state.json": "6b3fd292f3b374b4b85037cfb1e8d870d3d006a292e8e61b59b2c55b424a004a",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run8.json": "87e3e3e5de0d54ff35c8c4b0f70f9a68a677bbaae981e62abcddcc7856bbdc0c",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run9/params.json": "c7e82579353199c6b4df67597df7eb6dd305077b7fc13a591ee7a2151e4f870f",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run9/.pipeline_state.json": "1f98ed3607fc6e7338acdf3e6c5200fb384614064195765266c1cdde752e8437",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run9.json": "87e3e3e5de0d54ff35c8c4b0f70f9a68a677bbaae981e62abcddcc7856bbdc0c",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10/params.json": "c7e82579353199c6b4df67597df7eb6dd305077b7fc13a591ee7a2151e4f870f",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10/.pipeline_state.json": "7fe7de9ca164ed9f7628dbc5b4cca74738bda2f6bbaed510a64b327062e1e658",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run10.json": "81b4aa954377227d0e9d595746d5be17c41f9d7cea16df4c8c76a91bb0d32cc8",
+    "data/raw/17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run2/params.json": "b5b08ea515e27a6221dc828e8aa76d987e296fc847276dec6b2a0c71654cbeb0",
+    "data/raw/17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run2/.pipeline_state.json": "c424417c8c481780126d506a9855ca52ee77b469e53f3ddc19a4543cb05e1181",
+    "data/llm_results/llm_result_17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run2.json": "680a3a6630c062fd67f44003680738bbae82a33b77fa01ca40564b680c7ca6c2",
+    "data/raw/17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run3/params.json": "69a23a53ef4d822904ae8baeb9498203b04b51d553af93ad4eb1377b54ecb23b",
+    "data/raw/17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run3/.pipeline_state.json": "3db70f29d3629a6e6c81858ef0fd1b75609a3c0bfd10c5c40aa42562ae354590",
+    "data/llm_results/llm_result_17-0add-10deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run3.json": "7ab2c9ad7d0970e403afbc7288c88713480482e6a44149e26560b9b51ba49a72",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run11/params.json": "3b58e44e1e1ad8d73b1630528204797c6a682f02f911925adf53157e96ca5f1c",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run11/.pipeline_state.json": "34e005258a85a34c2aa5ff8171d4b31e21ef6d9ffbdd2f361494a8e8f5ef095c",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run11.json": "919aba90b23bb5023130b511e276e8e130355b90bbec6eb967354b2bc3cd296a",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-300s-N2-1800s/params.json": "33275021a37e17d144fd12dd6e8400cf82c4b79d1e1f42a74d77a999d258a661",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-300s-N2-1800s/.pipeline_state.json": "fd2c577ba934d580850b4548abe3d0bb6b96ac99408b3349ed2daa50b450568f",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-300s-N2-1800s.json": "12358f7035f00192aceaf49b530b2d6769cb9699fbf7f4d3cd5ed1c98065524d",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s/params.json": "630fd612db7371eb13c3aef5776ed4902b6bd4b8069444727e1e7066851dbcc9",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s/.pipeline_state.json": "12be604a80b4aced3e369e47ede4f9f42213fded81b9420dbcfe0259c47a0347",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s.json": "27c3cf35d1f5e94e3969eda185ff7ad529b224b3fbb414f104efefbe7094c54b",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1200s/params.json": "f791f789c2b1f99d0641ddc78de501128d760bbab79775e579d1cfade94b35de",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1200s/.pipeline_state.json": "536df8ddc02ba7d037e9c57face2103fb5f2b4ebf2a0740982a6c4c64dc69519",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1200s.json": "b8a26f04a2eed3a897e9df71fc97608efa8eb633f2e697f50ef8d05c2fca9997",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s/params.json": "b2f1160b304f43531dafef97e38b701f4b5622f4dcfd96b1e107df7bba429f14",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s/.pipeline_state.json": "c715ee6b51b27d3beaed8692ddd9b654fc9d14c573119ca24507c05d85961c20",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s.json": "87e3e3e5de0d54ff35c8c4b0f70f9a68a677bbaae981e62abcddcc7856bbdc0c",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run12/params.json": "c56b9b743b3673ecc4a3d7658a34b7c7e9f6e4cc1a37fdb2b766854920472b3e",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run12/.pipeline_state.json": "c2cbc51677931ade87911c808f113ef33f6b224a64c6d60381e41d789eac4c3a",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run12.json": "fd23d926c26089a4e2fc9041ba6c9939e0b8a1a46ed930efe033c9c40252649b",
+    "data/raw/17-0add-5deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s/params.json": "1a3a9f8b477d91924d5856d766e66839b33b16ca1057280e13a70e61f34063f8",
+    "data/raw/17-0add-5deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s/.pipeline_state.json": "6fadbc6206525fa60c51152380ab5f225046150943d58d816e62fbf26dd77674",
+    "data/llm_results/llm_result_17-0add-5deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s.json": "87e3e3e5de0d54ff35c8c4b0f70f9a68a677bbaae981e62abcddcc7856bbdc0c",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run13/params.json": "ba46309390f3447ad44e3caa4570c63deff0e3d92bfa5752c6c356d038fa456c",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run13/.pipeline_state.json": "fd4d4b25b53061883d43ef4550da68e2f233d7b03faabcf70b081a805db6794a",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run13.json": "87e3e3e5de0d54ff35c8c4b0f70f9a68a677bbaae981e62abcddcc7856bbdc0c",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run14/params.json": "5dcb3c299416bce3d88053c40e965c55ed86a48fa36040e88beed9588a36a602",
+    "data/raw/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run14/.pipeline_state.json": "65bedd3094452a1fe6b4b7bf484ab2d66310343a939a942a9fed8acccd14ba32",
+    "data/llm_results/llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run14.json": "7cf1c19ba4ab88da2c2f6619a58d4bfb5e8e73c8403732f81bd9e097dd448660",
+    "data/raw/17-0add-20deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run2/params.json": "ac1474dabf35f978ab9e4518b776a47ee45e3a8f2f44e95cf477417709cc476d",
+    "data/raw/17-0add-20deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run2/.pipeline_state.json": "cdb9cd08bbcf5cfbfa4b08d22355fd67ee8f95a2cad9e389a048d170865c7233",
+    "data/llm_results/llm_result_17-0add-20deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run2.json": "9a842fa6c71ea5491c49d5e49390a05076e887e3025f5801fbc9cb030fce4a2d",
+    "data/raw/17-0add-25deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s/params.json": "8879a7ca057178ac046d2ce3dd5cdcd1db80547f32e0cab6d897eb8d64ffb654",
+    "data/raw/17-0add-25deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s/.pipeline_state.json": "b5b013b50e83de9c6cdd26feed3c2e3cd5382abda0db746f8de30176e1d1a2f7",
+    "data/llm_results/llm_result_17-0add-25deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s.json": "07363f7bf7d9d0784c2de20eade78e67d8b0c1c8174a6805853e441bf13510fa",
+    "data/raw/17-0add-20deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s/params.json": "6d864cd177b20a04c4a3c8209eab6418257f9cac9ede9dfef44c1467acd5de54",
+    "data/raw/17-0add-20deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s/.pipeline_state.json": "e4dc70120410cadc17b9c5b75102afec13d247a796830d453eade6d9788188bb",
+    "data/llm_results/llm_result_17-0add-20deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s.json": "b1f0cf709f3cdc4fb401bf48c4d9fa03677fd45f71b0bd235361216cd5ac23c3",
+    "data/raw/17-0add-20deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/params.json": "d97ef6620b880674eaa8617914047358e66a5e6579a87fd5e214d957bf6855a1",
+    "data/raw/17-0add-20deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2/.pipeline_state.json": "a40cb17918de740b626e8aaa8531e96260d78e61dc693b27875a1ca4f7b5c21e",
+    "data/llm_results/llm_result_17-0add-20deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s_run2.json": "12358f7035f00192aceaf49b530b2d6769cb9699fbf7f4d3cd5ed1c98065524d"
+  },
+  "operational_effect": "Archival only. No service started, no robot request, no cancellation or submission status reset.",
+  "global_logs_and_scientific_history": "Historical references preserved; these are not active measurements.",
+  "applied_at": "2026-12-04T17:17:06.295262-05:00",
+  "file_count": 105,
+  "preserved_file_bytes": 5996068207,
+  "csv_retained_bytes_and_order_unchanged": true,
+  "remaining_active_rows": {
+    "data/results/begins_2026-12-01/agg.csv": 23,
+    "data/results/begins_2026-12-01/reps.csv": 84
+  }
+}

@@ -1993,3 +1993,524 @@ The V2 recipe: bath_temp=16, wait=120s, speed=15, nitrogen=true, nips_bath_wait=
 
 [2026-12-03 14:29:33] [DONE] 17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run13  elapsed=177.2s
 
+[2026-12-03 15:55:24] [CAMERA] Snapshot requested; warming up camera.
+
+[2026-12-03 15:55:29] [CAMERA] Snapshot saved: C:\Users\opentrons\Documents\auto-membranes\images\2026-12-03_15-55-29.jpg
+
+[2026-12-03 16:20:31] [CAMERA] Snapshot requested; warming up camera.
+
+[2026-12-03 16:20:36] [CAMERA] Snapshot saved: C:\Users\opentrons\Documents\auto-membranes\images\2026-12-03_16-20-36.jpg
+
+[2026-12-03 16:21:48] [CAMERA] Recording stop: 2026-12-03/17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run14.mp4
+
+[2026-12-03 16:21:48] ── PROTOCOL LOG (Opentrons) ────────────────────────────────────────
+
+[2026-12-03 16:21:48] [2026-11-25 08:52:52] [robot] request_id=0d7c6acd-225d-4471-a469-82c27a756d9e stage=completed
+
+[2026-12-03 16:21:48] [2026-11-25 08:55:49] [robot] request_id=d29e175d-92c3-44c9-a27c-fc501041c094 stage=accepted
+
+[2026-12-03 16:21:48] [2026-11-25 08:55:49] Bath chilling process started.
+
+[2026-12-03 16:21:48] [2026-11-25 08:55:49] Beginning zero tests on coupons.
+
+[2026-12-03 16:21:48] [2026-11-25 08:55:49] Opentrons process started.
+
+[2026-12-03 16:21:48] [2026-11-25 08:55:49] Target: 17 wt% polymer, 0 wt% additive, 1000.00 uL
+
+[2026-12-03 16:21:48] [2026-11-25 08:55:49] Volumes (uL): polymer=1000.00, polymer-additive=0.00, solvent=0.00
+
+[2026-12-03 16:21:48] [2026-11-25 08:55:49] Bottle inventory before preparation: {'all_mix_stock': {'remaining_uL': 20000.0, 'dead_volume_uL': 2000.0, 'available_uL': 18000.0}, 'polymer_stock': {'remaining_uL': 10000.0, 'dead_volume_uL': 2000.0, 'available_uL': 8000.0}, 'solvent': {'remaining_uL': 42000.0, 'dead_volume_uL': 2000.0, 'available_uL': 40000.0}, 'solvent_additive_stock': {'remaining_uL': 20000.0, 'dead_volume_uL': 2000.0, 'available_uL': 18000.0}}
+
+[2026-12-03 16:21:48] [2026-11-25 08:55:49] Solution will be pulled directly from the polymer stock bottle.
+
+[2026-12-03 16:21:48] [2026-11-25 08:55:50] Current bath temperature: 15.4 C.
+
+[2026-12-03 16:21:48] [2026-11-25 08:56:00] Current bath temperature: 15.5 C.
+
+[2026-12-03 16:21:48] [2026-11-25 08:56:10] Current bath temperature: 15.71 C.
+
+[2026-12-03 16:21:48] [2026-11-25 08:56:19] Test has started!
+
+[2026-12-03 16:21:48] [2026-11-25 08:56:20] Current bath temperature: 15.92 C.
+
+[2026-12-03 16:21:48] [2026-11-25 08:56:20] Reached target temperature of 16 C.
+
+[2026-12-03 16:21:48] [2026-11-25 09:01:16] Test complete!
+
+[2026-12-03 16:21:48] [2026-11-25 09:01:22] Safe: True
+
+[2026-12-03 16:21:48] [2026-11-25 09:01:22] Recent: True
+
+[2026-12-03 16:21:48] [2026-11-25 09:01:22] Current Time: 1796326505.806817
+
+[2026-12-03 16:21:48] [2026-11-25 09:01:22] Data Time: 1796326494.62194
+
+[2026-12-03 16:21:48] [2026-11-25 09:01:22] Age: 11.184877157211304
+
+[2026-12-03 16:21:48] [2026-11-25 09:01:36] Test has started!
+
+[2026-12-03 16:21:48] [2026-11-25 09:02:49] entered if statement!!!
+
+[2026-12-03 16:21:48] [2026-11-25 09:05:11] Bottle inventory after preparation: {'all_mix_stock': {'remaining_uL': 20000.0, 'dead_volume_uL': 2000.0, 'available_uL': 18000.0}, 'polymer_stock': {'remaining_uL': 9000.0, 'dead_volume_uL': 2000.0, 'available_uL': 7000.0}, 'solvent': {'remaining_uL': 42000.0, 'dead_volume_uL': 2000.0, 'available_uL': 40000.0}, 'solvent_additive_stock': {'remaining_uL': 20000.0, 'dead_volume_uL': 2000.0, 'available_uL': 18000.0}}
+
+[2026-12-03 16:21:48] [2026-11-25 09:06:32] Test complete!
+
+[2026-12-03 16:21:48] [2026-11-25 09:06:37] Safe: True
+
+[2026-12-03 16:21:48] [2026-11-25 09:06:37] Recent: True
+
+[2026-12-03 16:21:48] [2026-11-25 09:06:37] Current Time: 1796326821.3671372
+
+[2026-12-03 16:21:48] [2026-11-25 09:06:37] Data Time: 1796326810.4512365
+
+[2026-12-03 16:21:48] [2026-11-25 09:06:37] Age: 10.915900707244873
+
+[2026-12-03 16:21:48] [2026-11-25 09:06:51] Test has started!
+
+[2026-12-03 16:21:48] [2026-11-25 09:11:47] Test complete!
+
+[2026-12-03 16:21:48] [2026-11-25 09:11:53] Safe: True
+
+[2026-12-03 16:21:48] [2026-11-25 09:11:53] Recent: True
+
+[2026-12-03 16:21:48] [2026-11-25 09:11:53] Current Time: 1796327136.5843146
+
+[2026-12-03 16:21:48] [2026-11-25 09:11:53] Data Time: 1796327125.4756093
+
+[2026-12-03 16:21:48] [2026-11-25 09:11:53] Age: 11.108705282211304
+
+[2026-12-03 16:21:48] [2026-11-25 09:12:07] Test has started!
+
+[2026-12-03 16:21:48] [2026-11-25 09:17:02] Test complete!
+
+[2026-12-03 16:21:48] [2026-11-25 09:17:08] Safe: True
+
+[2026-12-03 16:21:48] [2026-11-25 09:17:08] Recent: True
+
+[2026-12-03 16:21:48] [2026-11-25 09:17:08] Current Time: 1796327451.6840901
+
+[2026-12-03 16:21:48] [2026-11-25 09:17:08] Data Time: 1796327440.664405
+
+[2026-12-03 16:21:48] [2026-11-25 09:17:08] Age: 11.01968502998352
+
+[2026-12-03 16:21:48] [2026-11-25 09:17:35] Joined both subprocesses.
+
+[2026-12-03 16:21:48] [2026-11-25 09:18:22] Pullcast complete.
+
+[2026-12-03 16:21:48] [2026-11-25 09:18:22] Nitrogen on.
+
+[2026-12-03 16:21:48] [2026-11-25 09:20:34] Nitrogen off.
+
+[2026-12-03 16:21:48] [2026-11-25 09:20:34] Membrane air data: {'temperature': '24.92', 'humidity': '37.41'}
+
+[2026-12-03 16:21:48] [2026-11-25 09:20:34] Ambient air data: {'temperature': '25.05', 'humidity': '34.56'}
+
+[2026-12-03 16:21:48] [2026-11-25 09:20:46] Membrane sitting in bath for 1800 seconds.
+
+[2026-12-03 16:21:48] [2026-11-25 09:20:57] Nitrogen cap has been put away.
+
+[2026-12-03 16:21:48] [2026-11-25 09:21:13] Ring has been placed on the coupon.
+
+[2026-12-03 16:21:48] [2026-11-25 09:23:22] Cleaning knife
+
+[2026-12-03 16:21:48] [2026-11-25 09:24:22] Knife cleaning finished.
+
+[2026-12-03 16:21:48] [2026-11-25 10:21:46] Initial membrane picture taken.
+
+[2026-12-03 16:21:48] [2026-11-25 10:22:24] Test has started!
+
+[2026-12-03 16:21:48] [2026-11-25 10:28:05] Test complete!
+
+[2026-12-03 16:21:48] [2026-11-25 10:28:11] Safe: True
+
+[2026-12-03 16:21:48] [2026-11-25 10:28:11] Recent: True
+
+[2026-12-03 16:21:48] [2026-11-25 10:28:11] Current Time: 1796331714.8515763
+
+[2026-12-03 16:21:48] [2026-11-25 10:28:11] Data Time: 1796331703.5713103
+
+[2026-12-03 16:21:48] [2026-11-25 10:28:11] Age: 11.280266046524048
+
+[2026-12-03 16:21:48] [2026-11-25 10:28:25] Test has started!
+
+[2026-12-03 16:21:48] [2026-11-25 10:34:07] Test complete!
+
+[2026-12-03 16:21:48] [2026-11-25 10:34:12] Safe: True
+
+[2026-12-03 16:21:48] [2026-11-25 10:34:12] Recent: True
+
+[2026-12-03 16:21:48] [2026-11-25 10:34:12] Current Time: 1796332075.8296797
+
+[2026-12-03 16:21:48] [2026-11-25 10:34:12] Data Time: 1796332064.7349422
+
+[2026-12-03 16:21:48] [2026-11-25 10:34:12] Age: 11.094737529754639
+
+[2026-12-03 16:21:48] [2026-11-25 10:34:26] Test has started!
+
+[2026-12-03 16:21:48] [2026-11-25 10:40:00] Test complete!
+
+[2026-12-03 16:21:48] [2026-11-25 10:40:06] Safe: True
+
+[2026-12-03 16:21:48] [2026-11-25 10:40:06] Recent: True
+
+[2026-12-03 16:21:48] [2026-11-25 10:40:06] Current Time: 1796332429.5416608
+
+[2026-12-03 16:21:48] [2026-11-25 10:40:06] Data Time: 1796332418.5569916
+
+[2026-12-03 16:21:48] [2026-11-25 10:40:06] Age: 10.984669208526611
+
+[2026-12-03 16:21:48] [2026-11-25 10:40:20] Test has started!
+
+[2026-12-03 16:21:48] [2026-11-25 10:45:58] Test complete!
+
+[2026-12-03 16:21:48] [2026-11-25 10:46:04] Safe: True
+
+[2026-12-03 16:21:48] [2026-11-25 10:46:04] Recent: True
+
+[2026-12-03 16:21:48] [2026-11-25 10:46:04] Current Time: 1796332787.8379748
+
+[2026-12-03 16:21:48] [2026-11-25 10:46:04] Data Time: 1796332776.7177904
+
+[2026-12-03 16:21:48] [2026-11-25 10:46:04] Age: 11.120184421539307
+
+[2026-12-03 16:21:48] [2026-11-25 10:46:52] Final membrane picture taken.
+
+[2026-12-03 16:21:48] [2026-11-25 10:47:19] Coupon successfully discarded.
+
+[2026-12-03 16:21:48] [2026-11-25 10:48:05] Done
+
+[2026-12-03 16:21:48] ── END PROTOCOL LOG ───────────────────────────────────────────────
+
+[2026-12-03 16:21:48] 
+[1/5] organising files...
+
+[2026-12-03 16:21:48] Condition already tested. New folder: 17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run14
+
+[2026-12-03 16:21:49] [START] condition=17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run14
+
+[2026-12-03 16:21:49] [2/5] processing pipeline for: 17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run14
+
+[2026-12-03 16:21:49] ==============================================================================================================
+
+[2026-12-03 16:21:49] Condition: 17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run14 | pairs: 4
+
+[2026-12-03 16:21:49] 
+
+------------ NEW REP ---------------
+
+[2026-12-03 16:21:49] Average Standard Deviation: 54.01975808250715
+
+[2026-12-03 16:21:52] Toe end strain (zero point): 0.0000
+
+[2026-12-03 16:21:57] PW + Double: 0.11560197231365142
+
+[2026-12-03 16:21:57] Piecewise Chosen! 0.1279345714854437 | Drop Calculation: 0.11194756588239321
+
+[2026-12-03 16:22:11]   elastic_r2                          28/30  NRMSE-score=0.946 (RMSE=1.21, range=22.39)
+
+[2026-12-03 16:22:11]   plateau_r2_start                    13/15  R²(first 40%)=0.897
+
+[2026-12-03 16:22:11]   densification_r2                    14/15  R²=0.907
+
+[2026-12-03 16:22:11]   yield_accuracy                      25/25  elastic tail undershoots data by 1.9% of elastic range
+
+[2026-12-03 16:22:11]   junction_continuity                  5/15  gap=10.4%
+
+[2026-12-03 16:22:11]   plateau_r2_full_penalty              0/0  R²(full)=0.921
+
+[2026-12-03 16:22:11]   elastic_modulus_penalty              0/0  E=203.1 bar ok
+
+[2026-12-03 16:22:11]   bp1_accuracy_penalty                -5/0  plateau spans 32% of remaining stress — ok | GAM slope drops 56% in early plateau — bp1 suspect
+
+[2026-12-03 16:22:11]   changepoint_curvature_penalty       -2/0  d2_norm=0.20, linear_stretch=30%
+
+[2026-12-03 16:22:11]   slope_ratio_penalty                  0/0  plateau/elastic slope ratio=0.39 — good separation
+
+[2026-12-03 16:22:11]   DATA FLAGS (no score impact — route to goodData_eval):
+
+[2026-12-03 16:22:11]     elastic_half_consistency: first-half R²=0.694 vs second-half R²=0.927 (gap=0.233)
+
+[2026-12-03 16:22:11] Score: 78/100 → PASS
+
+[2026-12-03 16:22:11] Elastic Modulus: 203.06 bar
+
+[2026-12-03 16:22:11] Pore Fraction: 0.6165
+
+[2026-12-03 16:22:12] Good Fit: True
+
+[2026-12-03 16:22:13] 
+
+------------ NEW REP ---------------
+
+[2026-12-03 16:22:13] Average Standard Deviation: 54.397863848817494
+
+[2026-12-03 16:22:15] Toe end strain (zero point): 0.0000
+
+[2026-12-03 16:22:22] PW + Double: 0.2066446930731815
+
+[2026-12-03 16:22:22] Piecewise Chosen! 0.1840827026168774 | Drop Calculation: 0.2462874986736921
+
+[2026-12-03 16:22:33]   elastic_r2                          29/30  NRMSE-score=0.970 (RMSE=0.93, range=30.66)
+
+[2026-12-03 16:22:33]   plateau_r2_start                    13/15  R²(first 40%)=0.835
+
+[2026-12-03 16:22:33]   densification_r2                    13/15  R²=0.842
+
+[2026-12-03 16:22:33]   yield_accuracy                      25/25  elastic tail overshoots data by 1.2% of elastic range
+
+[2026-12-03 16:22:33]   junction_continuity                 13/15  gap=2.4%
+
+[2026-12-03 16:22:33]   plateau_r2_full_penalty              0/0  R²(full)=0.682
+
+[2026-12-03 16:22:33]   elastic_modulus_penalty              0/0  E=162.4 bar ok
+
+[2026-12-03 16:22:33]   bp1_accuracy_penalty                -5/0  plateau spans 19% of remaining stress — ok | GAM slope drops 58% in early plateau — bp1 suspect
+
+[2026-12-03 16:22:33]   changepoint_curvature_penalty        0/0  d2_norm=1.22, linear_stretch=27%
+
+[2026-12-03 16:22:33]   slope_ratio_penalty                  0/0  plateau/elastic slope ratio=0.31 — good separation
+
+[2026-12-03 16:22:33] Score: 88/100 → PASS
+
+[2026-12-03 16:22:33] Elastic Modulus: 162.40 bar
+
+[2026-12-03 16:22:33] Pore Fraction: 0.5993
+
+[2026-12-03 16:22:34] Good Fit: True
+
+[2026-12-03 16:22:35] 
+
+------------ NEW REP ---------------
+
+[2026-12-03 16:22:35] Average Standard Deviation: 51.29313398550224
+
+[2026-12-03 16:22:37] Toe end strain (zero point): 0.0000
+
+[2026-12-03 16:22:43] PW + Double: 0.023007816036102698
+
+[2026-12-03 16:22:43] Piecewise Chosen! 0.013916490196650385 | Drop Calculation: 0.08022876886709165
+
+[2026-12-03 16:22:57]   elastic_r2                          26/30  NRMSE-score=0.851 (RMSE=0.29, range=1.92)
+
+[2026-12-03 16:22:57]   plateau_r2_start                    14/15  R²(first 40%)=0.959
+
+[2026-12-03 16:22:57]   densification_r2                    13/15  R²=0.860
+
+[2026-12-03 16:22:57]   yield_accuracy                      24/25  elastic tail undershoots data by 14.1% of elastic range
+
+[2026-12-03 16:22:57]   junction_continuity                  9/15  gap=5.6%
+
+[2026-12-03 16:22:57]   plateau_r2_full_penalty              0/0  R²(full)=0.783
+
+[2026-12-03 16:22:57]   elastic_modulus_penalty              0/0  E=67.8 bar ok
+
+[2026-12-03 16:22:57]   bp1_accuracy_penalty                -20/0  plateau spans 77% of remaining stress — elastic peak likely wrong | GAM slope stable in early plateau (drop=33%) — ok
+
+[2026-12-03 16:22:57]   changepoint_curvature_penalty        0/0  d2_norm=3.08, linear_stretch=53%
+
+[2026-12-03 16:22:57]   catastrophic_slope_vs_modulus        0/0  slope ratio=3.15 — plateau slope ≥95% of elastic
+
+[2026-12-03 16:22:57]   CATASTROPHIC HALVING: 66 → 33
+
+[2026-12-03 16:22:57]   DATA FLAGS (no score impact — route to goodData_eval):
+
+[2026-12-03 16:22:57]     elastic_half_consistency: first-half R²=-1.227 vs second-half R²=-0.019 (gap=1.208)
+
+[2026-12-03 16:22:57] Score: 33/100 → FAIL
+
+[2026-12-03 16:23:02] PW + Double: 0.14661003991613902
+
+[2026-12-03 16:23:02] Piecewise Chosen! 0.14463428776330314 | Drop Calculation: 0.09092885105907096
+
+[2026-12-03 16:23:18]   elastic_r2                          29/30  NRMSE-score=0.969 (RMSE=0.94, range=30.25)
+
+[2026-12-03 16:23:18]   plateau_r2_start                    14/15  R²(first 40%)=0.922
+
+[2026-12-03 16:23:18]   densification_r2                    15/15  R²=0.972
+
+[2026-12-03 16:23:18]   yield_accuracy                      25/25  elastic tail overshoots data by 0.3% of elastic range
+
+[2026-12-03 16:23:18]   junction_continuity                 15/15  gap=0.5%
+
+[2026-12-03 16:23:18]   plateau_r2_full_penalty              0/0  R²(full)=0.947
+
+[2026-12-03 16:23:18]   elastic_modulus_penalty              0/0  E=223.3 bar ok
+
+[2026-12-03 16:23:18]   bp1_accuracy_penalty                -5/0  plateau spans 31% of remaining stress — ok | GAM slope drops 52% in early plateau — bp1 suspect
+
+[2026-12-03 16:23:18]   changepoint_curvature_penalty        0/0  d2_norm=1.74, linear_stretch=10%
+
+[2026-12-03 16:23:18]   slope_ratio_penalty                  0/0  plateau/elastic slope ratio=0.53 — good separation
+
+[2026-12-03 16:23:18] Score: 93/100 → PASS
+
+[2026-12-03 16:23:18]   toe-mask retry: masked strain < 0.0139, good=True
+
+[2026-12-03 16:23:18] Elastic Modulus: 223.26 bar
+
+[2026-12-03 16:23:18] Pore Fraction: 0.4105
+
+[2026-12-03 16:23:20] Good Fit: True
+
+[2026-12-03 16:23:20] 
+
+------------ NEW REP ---------------
+
+[2026-12-03 16:23:20] Average Standard Deviation: 51.49760806111973
+
+[2026-12-03 16:23:22] Toe end strain (zero point): 0.0000
+
+[2026-12-03 16:23:27] PW + Double: 0.03358881679546406
+
+[2026-12-03 16:23:27] Piecewise Chosen! 0.030012201668530015 | Drop Calculation: 0.21883549766884708
+
+[2026-12-03 16:23:42]   elastic_r2                          28/30  NRMSE-score=0.924 (RMSE=0.23, range=3.01)
+
+[2026-12-03 16:23:42]   plateau_r2_start                    14/15  R²(first 40%)=0.947
+
+[2026-12-03 16:23:42]   densification_r2                    13/15  R²=0.882
+
+[2026-12-03 16:23:42]   yield_accuracy                      25/25  elastic tail undershoots data by 5.1% of elastic range
+
+[2026-12-03 16:23:42]   junction_continuity                  5/15  gap=10.0%
+
+[2026-12-03 16:23:42]   plateau_r2_full_penalty              0/0  R²(full)=0.744
+
+[2026-12-03 16:23:42]   elastic_modulus_penalty              0/0  E=77.2 bar ok
+
+[2026-12-03 16:23:42]   bp1_accuracy_penalty                -25/0  plateau spans 79% of remaining stress — elastic peak likely wrong | GAM slope drops 57% in early plateau — bp1 suspect
+
+[2026-12-03 16:23:42]   changepoint_curvature_penalty        0/0  d2_norm=10.97, linear_stretch=100%
+
+[2026-12-03 16:23:42]   catastrophic_slope_vs_modulus        0/0  slope ratio=2.66 — plateau slope ≥95% of elastic
+
+[2026-12-03 16:23:42]   CATASTROPHIC HALVING: 60 → 30
+
+[2026-12-03 16:23:42] Score: 30/100 → FAIL
+
+[2026-12-03 16:23:48] PW + Double: 0.19068487789139374
+
+[2026-12-03 16:23:48] Piecewise Chosen! 0.17120948206738312 | Drop Calculation: 0.21959232756750596
+
+[2026-12-03 16:24:14]   elastic_r2                          29/30  NRMSE-score=0.966 (RMSE=1.02, range=30.11)
+
+[2026-12-03 16:24:14]   plateau_r2_start                    13/15  R²(first 40%)=0.890
+
+[2026-12-03 16:24:14]   densification_r2                    13/15  R²=0.852
+
+[2026-12-03 16:24:14]   yield_accuracy                      25/25  elastic tail overshoots data by 0.6% of elastic range
+
+[2026-12-03 16:24:14]   junction_continuity                 12/15  gap=2.7%
+
+[2026-12-03 16:24:14]   plateau_r2_full_penalty              0/0  R²(full)=0.898
+
+[2026-12-03 16:24:14]   elastic_modulus_penalty              0/0  E=210.8 bar ok
+
+[2026-12-03 16:24:14]   bp1_accuracy_penalty                -5/0  plateau spans 35% of remaining stress — ok | GAM slope drops 41% in early plateau — bp1 suspect
+
+[2026-12-03 16:24:14]   changepoint_curvature_penalty       -2/0  d2_norm=0.40, linear_stretch=33%
+
+[2026-12-03 16:24:14]   slope_ratio_penalty                  0/0  plateau/elastic slope ratio=0.54 — good separation
+
+[2026-12-03 16:24:14] Score: 85/100 → PASS
+
+[2026-12-03 16:24:14]   toe-mask retry: masked strain < 0.0300, good=True
+
+[2026-12-03 16:24:14] Elastic Modulus: 210.78 bar
+
+[2026-12-03 16:24:14] Pore Fraction: 0.4746
+
+[2026-12-03 16:24:15] Good Fit: True
+
+[2026-12-03 16:24:15] CV (17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run14): 0.15256399867558987
+
+[2026-12-03 16:24:16] 
+
+------------ NEW REP ---------------
+
+[2026-12-03 16:24:16] Average Standard Deviation: 43.97597576516788
+
+[2026-12-03 16:24:18] Toe end strain (zero point): 0.0000
+
+[2026-12-03 16:24:23] PW + Double: 0.16682260439842084
+
+[2026-12-03 16:24:23] Piecewise Chosen! 0.15799393158019298 | Drop Calculation: 0.09708750198452626
+
+[2026-12-03 16:24:37]   elastic_r2                          29/30  NRMSE-score=0.973 (RMSE=0.74, range=27.85)
+
+[2026-12-03 16:24:37]   plateau_r2_start                    15/15  R²(first 40%)=0.990
+
+[2026-12-03 16:24:37]   densification_r2                    13/15  R²=0.862
+
+[2026-12-03 16:24:37]   yield_accuracy                      25/25  elastic tail overshoots data by 1.1% of elastic range
+
+[2026-12-03 16:24:37]   junction_continuity                 13/15  gap=2.0%
+
+[2026-12-03 16:24:37]   plateau_r2_full_penalty              0/0  R²(full)=0.683
+
+[2026-12-03 16:24:37]   elastic_modulus_penalty              0/0  E=194.7 bar ok
+
+[2026-12-03 16:24:37]   bp1_accuracy_penalty                -5/0  plateau spans 27% of remaining stress — ok | GAM slope drops 48% in early plateau — bp1 suspect
+
+[2026-12-03 16:24:37]   changepoint_curvature_penalty        0/0  d2_norm=1.46, linear_stretch=33%
+
+[2026-12-03 16:24:37]   slope_ratio_penalty                  0/0  plateau/elastic slope ratio=0.43 — good separation
+
+[2026-12-03 16:24:37] Score: 90/100 → PASS
+
+[2026-12-03 16:24:37] Elastic Modulus: 194.68 bar
+
+[2026-12-03 16:24:37] Pore Fraction: 0.5631
+
+[2026-12-03 16:24:38] Good Fit: True
+
+[2026-12-03 16:24:44] [3/5] generating initial report...
+
+[2026-12-03 16:24:44] [4/5] running active learning...
+
+[2026-12-03 16:24:44] [llm] destination=https://openrouter.ai/api/v1/ stage=experimental-report attempt=1/5 timeout=60s
+
+[2026-12-03 16:24:56] [llm] destination=https://openrouter.ai/api/v1/ stage=next-experiment-recommendation attempt=1/5 timeout=60s
+
+[2026-12-03 16:25:13] LLM suggestion: Looking at the current state:
+
+**run14 is in-flight** (V2 drift-check repeat, bath_temp=16, submitted 2026-12-03 14:29:33). It has now returned results: modulus 199.87 bar, pore 0.5298, CV 0.15. This falls in the ~220-285 bar intermediate zone (actually below even run13's 284.20), confirming the baseline has shifted downward. Three consecutive V2 repeats (run11=250.46, run12=220.75, run13=284.20, run14=199.87) all lean well below the run5-run10 range of ~360-448 bar.
+
+**Stopping rule outcome for run14**: modulus ~200 bar is clearly in the "baseline has shifted" territory (below even the 220-285 bar intermediate zone). Operator review is warranted before further V2 exploration.
+
+**What to do next**: Rather than another V2 repeat (which would not resolve the drift question — that's now answered), I should explore a genuinely new condition. The drift is established; the question now is whether other conditions can achieve better Pareto performance. 
+
+Looking at the historical data with polymer_wt=17, bath_temp=16, the current campaign has explored many variations. The warm-start data shows that lower polymer concentrations (14-15 wt%) with cold baths (8-10°C) and moderate wait times achieved high pore fractions (0.65-0.76) with moderate modulus (160-270 bar). The V5 recipe (different from V2) showed attractive pore values ~0.78.
+
+Given the drift situation and the goal of Pareto exploration, I'll propose a condition that differs meaningfully from the current V2 cluster: lower polymer concentration (15 wt%), cold bath (8°C), moderate speed and wait time — a region with demonstrated high pore fraction potential that hasn't been tested under the current campaign's protocol.
+
+```json
+{
+  "mixing_temp": 25,
+  "bath_temp": 8,
+  "pullcast_speed": 6,
+  "nitrogen": true,
+  "coupon_to_bath_wait_time": 200,
+  "nips_bath_wait_time": 1800,
+  "polymer_wt": 17,
+  "additive_wt": 0
+}
+```
+
+[2026-12-03 16:25:13]   JSON result: C:\Users\opentrons\Documents\Auto-Membranes\data\llm_results\llm_result_17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run14.json
+
+[2026-12-03 16:25:13] [5/5] next params: {'mixing_temp': 25, 'bath_temp': 8, 'pullcast_speed': 6, 'nitrogen': True, 'coupon_to_bath_wait_time': 200, 'nips_bath_wait_time': 1800, 'polymer_wt': 17.0, 'additive_wt': 0.0, 'polymer_type': 'Polysulfone', 'solvent_type': 'PolarClean', 'cosolvent_type': 'none', 'nips_bath_solvent': 'none', 'nips_bath_solvent_wt_percent': 0.0, 'stock_metadata': {'polymer_stock_wt_percent': 17.0, 'additive_stock_polymer_wt_percent': 17.0, 'additive_stock_additive_wt_percent': 4.0, 'stock_mode': 'two_bottle'}}
+
+[2026-12-03 16:25:13] [CAMERA] Recording start: 2026-12-03/17-0add-8deg-cosolv-none-bathSolv-none-0wt-200s-N2-1800s.mp4
+
+[2026-12-03 16:25:13] [robot] destination=http://169.254.46.48:8000/run stage=submission request_id=0d366471-7218-44cb-b0be-1ea8a949bfb6 attempt=1/3
+
+[2026-12-03 16:25:13] [robot] request_id=0d366471-7218-44cb-b0be-1ea8a949bfb6 stage=acknowledged duplicate=False
+
+[2026-12-03 16:25:13] [DONE] 17-0add-16deg-cosolv-none-bathSolv-none-0wt-120s-N2-1800s_run14  elapsed=204.8s
+
+[2026-12-03 16:26:20] 
+stopping server...
+
+[2026-12-03 16:26:20] [CAMERA] Recording stop: 2026-12-03/17-0add-8deg-cosolv-none-bathSolv-none-0wt-200s-N2-1800s.mp4
+

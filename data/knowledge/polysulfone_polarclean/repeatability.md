@@ -1,4 +1,4 @@
-# V2 repeatability and prospective effect assessment
+﻿# V2 repeatability and prospective effect assessment
 
 Current judgment: the **2026-12-03 retrospective 17-film amendment below**
 and its [integrated inquiry](../../results/begins_2026-12-01/mas/rounds/hypothesis-reassessment/attempt-1/inquiry.md) supersede conflicting older claims.
@@ -75,92 +75,14 @@ The six V2 films estimate the current baseline, but six films are not a required
 startup count or a default allocation for future conditions.
 
 Before choosing a same-condition repeat, state the unresolved question, plausible
-outcomes, how each outcome could change the next experiment or conclusion,
-and the stopping rule. Compare that decision value with testing a different
+outcomes, how each outcome could change the next experiment or conclusion, and
+the stopping rule. Compare that decision value with testing a different
 condition using the limited experiment budget. Favor targeted repeats for a
 promising improvement, a consequential unexpected outcome, or reference drift
 after stock/protocol changes. Lower the priority of a repeat whose plausible
-outcomes would leave the next choice unchanged.
-
-Exploratory observations can remain provisional while other conditions are
-tested. Do not require a precise mean/SD or fixed number of clean films at every
-recipe, insist on shrinking an observed range, or require confirmation of every
-small difference. Independent repeats improve uncertainty estimates and evidence
-about variability; they do not themselves reduce intrinsic manufacturing spread.
-Reserve confirmation effort for claims or choices where that evidence matters.
-
-## Requirements for future hypotheses and comparisons
-
-1. Identify the changed factor, fixed controls, current reference cohort and
-   applicable stock/protocol/environment context. State the predicted direction
-   and plausible effect size for both objectives before looking at the outcome.
-   If the direction is genuinely unresolved, record that uncertainty and which
-   rival predictions the contrast can distinguish; do not invent a forecast.
-2. Compare the expected shift with the current between-film spread. A 10-bar
-   single-film difference is small beside the observed roughly 29-36-bar modulus
-   SD and by itself supplies weak evidence of improvement. These SDs are
-   descriptive scales, not universal +/-SD pass/fail thresholds or estimates of
-   each new recipe's variance. Pore variation is based on a small sample with a
-   high-pore observation; a normal single-population error model is unverified.
-3. Specify an independent-film assessment plan, fit acceptance, which cohort is
-   used, and criteria for support, contradiction or inconclusive evidence before
-   interpreting a contrast. More punches improve within-film characterization;
-   they do not replace independent fabrication repeats. When uncertainty in a
-   mean difference is needed, account for both groups' independent-film counts
-   and variability, not just one baseline SD or punch count. The plan may defer
-   confirmation during exploration when another condition has greater decision
-   value; record the provisional claim and what would trigger confirmation.
-4. Judge the two objectives separately and jointly, with units and uncertainty.
-   Modulus gain with pore loss is a tradeoff. Lower between-film variability can
-   be a useful outcome even without a higher mean. Creep and other available
-   mechanical endpoints may change differently; current mean creep strain
-   0.1212 exceeds September 0.0732 and November 0.0863.
-5. Preserve the prospective forecast and adverse outcomes in inquiry/decision.
-   Use unchanged reference replicates when justified by drift, a new stock or
-   changed protocol; do not pool all historical campaigns into one fixed error
-   band. New recipes may have different variance. Re-estimate the appropriate
-   current reference as independent results accumulate; retain previous dated
-   summaries, identities and quality sensitivities when updating it.
-
-## Limits and competing explanations
-
-The common recorded recipe does not establish identical physical conditions.
-September code (`8b244256`) has a 10-minute second bath; November/current code
-has 30 minutes. Execution revision is not bound to every historical film.
-Second-bath duration is distinct from the 1800-second first-bath setting.
-Coupon RH sampling moved from early N2 supply to the end of cap hover in
-October (`6ee5dfdf`), so September/current values have different timing.
-Current ambient RH exists for only one of six films, coupon RH for three.
-November reps1-3 use test2/4 and reps4-5 test1/3 on different dates. Current
-stock age/batch and calibration parity are not established. Physical process,
-stock, spatial response and analysis remain rival explanations of cohort shifts.
-
-The canonical warm-start includes only the first September V2 film. September
-run2/run3/run4 have signed KEEP positions and passing archived fits but are
-excluded by the notebook's unknown-discard-count gate for suffixed aggregates
-without discard reasons. Preserve these additional archived observations and
-their selection limitation. The canonical warm-start excludes November recasts.
-
-All cohorts report legacy toe fitting/masked-only shift policy. Toe subtraction
-applies to detected positions. Before that subtraction the cohort pore means are
-September 0.5888, November 0.4892 and current 0.3864; the current lower mean
-persists in both saved conventions. No common raw-curve refit, new manual curve
-acceptance, morphology measurement or independent porosimetry was performed.
-Pipeline post-discard thickness/strain-at-50 retain all measured positions;
-other fitted endpoints use passing positions. Curve CV describes aligned
-within-film curve consistency; it is not residual fit error or between-film CV.
-
-## Traceable evidence
-
-The current adopted [inquiry](../../results/begins_2026-12-01/mas/rounds/v2-repeatability/attempt-1/inquiry.md)
-and [decision](../../results/begins_2026-12-01/mas/rounds/v2-repeatability/attempt-1/decision.md)
-retain the previous reference-only judgment and explain its revision.
-[Film table](../../results/begins_2026-12-01/mas/rounds/v2-repeatability/attempt-1/artifacts/films.csv),
-[cohort summaries](../../results/begins_2026-12-01/mas/rounds/v2-repeatability/attempt-1/artifacts/cohort_summary.csv)
-and [provenance](../../results/begins_2026-12-01/mas/rounds/v2-repeatability/attempt-1/artifacts/provenance.json)
-contain the numerical evidence and input hashes. Raw-byte current `agg.csv` and
-`reps.csv` snapshots are retained in that artifact directory. This dated snapshot
-ends at run10; later saved films must be read before later decisions are made.
+outcomes would leave the next choice unchanged. Independent repeats improve
+estimation of means and variance; they do not themselves reduce intrinsic
+manufacturing variation.
 
 ## 2026-12-03 retrospective 17-film reassessment
 
@@ -172,12 +94,24 @@ artifacts and actual independent review. The prospective choice and criteria are
 for this reassessment.
 
 **Corrected units and dated regimes:**17 films contain nine exact V2 films:
-run5–10 early(n6) and run12–14 late(n3). run11 is speed20 and must never increase
+run5-10 early(n6) and run12-14 late(n3). run11 is speed20 and must never increase
 the identical-recipe count. Early equal-film E396.86+/-35.89/F0.37452+/-0.08268
 contrasts with late E234.94+/-43.92/F0.51808+/-0.00779. Late CV<=0.15 retains
 only run12; do not claim tight precision from the three-film F SD or replace
 the measured other films with missing/zero values. No-toe sensitivities still
 differ: early n5 E386.59/F0.38611; late n2 E252.48/F0.51451.
+
+**Effective-nitrogen confounder.** The nitrogen cylinder was found empty by the
+operator. Effective dry-N2 delivery is not established by the nitrogen=True
+recipe flag. Of the early six V2 films, only run5-7 had low coupon RH
+(3.78-3.83%, inferred effective dry exposure). Run8-10 had missing RH
+(unknown effective treatment). Late V2 run12-14 had high coupon RH
+(33.71-37.41%) and are inferred to have ineffective dry-N2 treatment.
+The early six V2 films are therefore NOT six certified gas-supplied controls:
+three are low-RH-observed and three are unknown. The early/late E shift
+(396.86 versus 234.94 bar) cannot be interpreted purely as ordinary same-effective-condition
+reproducibility. Effective nitrogen delivery is a visible confounder of the
+temperature, speed, exposure-time and bath-residence comparisons.
 
 The older table's 'current six' is a dated early snapshot, not the entire current
 campaign. November's five recasts E246.70+/-73.09 overlap the later current E
@@ -195,9 +129,21 @@ dependent descriptors do not verify a morphology, sensor or solvent mechanism;
 combined processing and physical accounts remain possible.
 
 Logged couponRH changes with period, whereas pooled historical RH/E association
-is weak(r≈−0.019 across water records). Treat current RH as an applicability clue,
-not a universal humidity direction. No new SEM, independent porosimetry, calibration
-or common raw-curve refit was performed. State unresolved state changes and
-review actual context before using initial-film comparisons as causal effects.
+is weak(r~=-0.019 across water records). Treat current RH as an applicability
+clue, not a universal humidity direction. No new SEM, independent porosimetry,
+calibration or common raw-curve refit was performed. State unresolved state changes
+and review actual context before using initial-film comparisons as causal effects.
 The next question is a bounded new-temperature screen, not another default V2
-repeat or an attempt to force E back into360–430bar.
+repeat or an attempt to force E back into360-430bar.
+
+## Traceable evidence
+
+The current adopted [inquiry](../../results/begins_2026-12-01/mas/rounds/v2-repeatability/attempt-1/inquiry.md)
+and [decision](../../results/begins_2026-12-01/mas/rounds/v2-repeatability/attempt-1/decision.md)
+retain the previous reference-only judgment and explain its revision.
+[Film table](../../results/begins_2026-12-01/mas/rounds/v2-repeatability/attempt-1/artifacts/films.csv),
+[cohort summaries](../../results/begins_2026-12-01/mas/rounds/v2-repeatability/attempt-1/artifacts/cohort_summary.csv)
+and [provenance](../../results/begins_2026-12-01/mas/rounds/v2-repeatability/attempt-1/artifacts/provenance.json)
+contain the numerical evidence and input hashes. Raw-byte current `agg.csv` and
+`reps.csv` snapshots are retained in that artifact directory. This dated snapshot
+ends at run10; later saved films must be read before later decisions are made.
