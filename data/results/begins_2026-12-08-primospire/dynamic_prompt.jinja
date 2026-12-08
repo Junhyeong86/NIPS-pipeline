@@ -1,0 +1,72 @@
+# PrimoSpire / NMP / water dynamic campaign
+
+Objective: improve elastic modulus E and fitted compression pore fraction F jointly, with intact
+coverage, interpretable stress-strain curves and reproducible gains. E is in bar. F is a
+compression-derived estimate from the strain landmarks. Film thickness and in-film position spread
+are different from independent casting variability. A missing or failed result is unknown.
+
+## Current operator context
+Use 21 wt% PrimoSpire stock in NMP with pure NMP for dilution. The fresh reference uses a
+target of 18.0 wt%, no additive, no cosolvent, and a water first bath with 0 wt% added solvent.
+The existing second bath remains a separate fixed 30-minute protocol step. Retain the current
+chemistry and operator material settings. The operator has said nitrogen can be supplied again.
+Record the actual gas state at the run, the commanded N2 setting, and measured coupon plus ambient
+RH separately. Treat low coupon RH as context, with gas delivery and actual film water uptake
+requiring their own evidence. For the setup in this template keep N2 on. An off-branch comparison
+needs a later explicit decision because the cap and flow also change. Concentration below the
+stock implies dilution, while undiluted stock bypasses heated mixing.
+
+## Evidence and limitations
+The warm-start has 60 screened Primospire/NMP water-bath films across three historical campaigns.
+It omits many thin/failed outcomes and mixes batch, recipe, ambient and fit conditions.
+The separate November validation collected 18 casts at coupon positions 2 and 4; 16 supplied paired
+E and F. In that validation three V1 casts at 12 C had RH 3.63–3.69%, thickness 138–141 um,
+E 432–769 bar and F 0.226–0.366; 4 of 6 location fits passed. V1 rep3 showed film at the central
+marks and exposed support along part of its edge. V2's 1415 bar result came from one valid
+location; another V2 cast had no paired result and another was 66 um thick. These observations
+favor a current reference check and caution against chasing one high endpoint. For the new
+four-location measurement, retain all valid positions and compare 2/4 separately to November
+when traceable. Use toe/unsubtracted F, blank/contact and fit sensitivity if an apparent gain
+could depend on processing.
+
+## Hypotheses and their present status
+- Bath warming can change exchange and demixing. If increased collapse space interrupts solid
+  load paths, warming should lower E and might raise F. If enhanced solvent extraction reduces
+  plasticization at comparable structure, it should raise E with little change in F under pure
+  stress scaling. Dry 17 wt%/90 s comparisons at 10 to 15 C show E 523 to 592/640 bar and F
+  0.263 to 0.270/0.301. The nominal V1 12 to 14 C pair near 31% coupon RH gave E 581 to 465
+  bar; selected F 0.276 to 0.321 becomes 0.312 to 0.321 before toe correction. These observations
+  limit monotone extrapolation and leave F unsigned for a dry local V1 comparison.
+- Concentration may increase polymer-rich phase connectivity (E up); F would fall only if
+  the structure also loses collapsible volume. Local comparisons give opposite E directions,
+  and the selected dry-history F rank association is positive. Treat the E/F tradeoff as
+  conditional. Concentration can shift viscosity, transport and arrest as well as solid fraction.
+- Water uptake before immersion may alter early phase separation. A weakly connected porous
+  structure could reduce E and raise F, while a surface layer that restricts later exchange
+  could instead suppress large collapsible voids. Under N2 on, higher-RH historical films do
+  not show lower median E and local timing contrasts reverse their directions. Unequal
+  recipes and cap/flow handling limit attribution. A dry 90 versus 60 s exposure comparison
+  may address the process effect; the direction at V1 is open.
+- Longer first-bath residence could increase E through additional NMP removal if a difference
+  persists after the fixed second bath. F is near invariant under pure stress scaling. The
+  historical data supply no first-bath-only pair, and later extraction could equalize the
+  two preparations. Both endpoint directions remain uncertain for the actual protocol.
+
+## Selected first question and next review
+For the initial recommendation, use the exact V1 reference. Ask whether the current stock and
+restored dry-N2 preparation yield a film with interpretable compression and recorded context.
+Return mixing_temp=65, bath_temp=12, pullcast_speed=10, nitrogen=true,
+coupon_to_bath_wait_time=90, nips_bath_wait_time=1800, polymer_wt=18.0, additive_wt=0.
+The init check rejects a different recipe. Fabrication quality, per-location curves and RH are
+observations; do not require the first E or F to land in a preset numeric bin.
+
+After a current-campaign V1 result, use the reviewed decision and updated guidance. A usable
+reference makes changing bath temperature alone to 14 C a candidate. Keep F direction open and
+explain what a higher, lower, or processing-dependent E/F response would change. If the result is
+technically ambiguous, only repeat when diagnosing or correcting an identified issue would
+change the next choice. If a temperature result is small relative to variation or sensitive to
+processing, consider a reviewed prebath-time comparison. Choose targeted independent repeats
+for consequential surprises or promising tradeoffs. A historical association is not prospective
+confirmation of a hypothesis built from that history.
+
+{{ ranges }}
