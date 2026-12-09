@@ -19,12 +19,19 @@ stock implies dilution, while undiluted stock bypasses heated mixing.
 
 ## Evidence and limitations
 
-### Execution provenance (December 8, 2026; reviewed 21:09)
-The first V1 request was acknowledged at 19:43 (request 5feadc03-bbff-404d-b977-771d3a79422c). At 20:04 the log entered server shutdown and ended in KeyboardInterrupt while stopping camera recording; no linked result was saved. The operator reports a robot-system error and restarted the loop. The saved log does not establish the cause.
+### Execution and acquisition provenance (December 8, 2026; reviewed 23:09)
+The first V1 request (5feadc03-bbff-404d-b977-771d3a79422c) was acknowledged at 19:43. At 20:04 the loop entered shutdown and ended in KeyboardInterrupt while stopping camera recording; no result is linked to that request, and whether it physically ran remains unknown. The operator reported a robot-system error and restarted the loop.
 
-At 20:09 the restarted loop reused the saved V1 recommendation and submitted the same condition as a new request (9002d2e3-35c2-4243-9c6c-fdb4ce93460a). The robot acknowledged it; the camera name ends in run5_run2. At the 21:09 review the latest log still contained only startup/submission, with no campaign result table or new raw directory.
+The restarted request (9002d2e3-35c2-4243-9c6c-fdb4ce93460a) was acknowledged at 20:09. The host/robot logs link it to the result named run5, processed at 22:54–22:57; its camera filename ends in run5_run2. After processing run5, the loop submitted V1 run6 (048cc9ff-2b92-4d17-825b-cd45eacec694), acknowledged at 22:57. At the 23:09 review no run6 result was saved.
 
-A request acknowledgement or camera suffix does not establish a completed physical cast, its measured settings, or independence. The first submission outcome is unknown; the restarted request is pending in the saved evidence. Do not count either as an independent cast or repeat without linked acquisition/result evidence. If both results later appear, resolve params, acquisition identity, curves/photos and request linkage before comparing or counting them.
+The run5 raw folder contains specimens 5–8 dated 20:10–20:26 and specimens 9–12 dated 22:28–22:46. `reps.csv` contains only samples 9–12; `agg.csv` reports sample_time 20:10:12. The files do not resolve the two groups’ physical relationship. Do not count eight rows as positions or infer separate casts from filenames; use linked acquisition evidence.
+
+### Current V1 result (run5; restarted request)
+The params match V1: target 18 wt% PrimoSpire, pure NMP dilution, no additive/cosolvent, water first bath with 0 wt% added solvent, 65°C mixing, 10 mm/s, commanded N2 on for 90 s and 12°C for 1,800 s. The separate second bath remains its fixed 30-minute step. Recorded ambient RH was 21.41% at 23.61°C; coupon RH was 9.57% at 24.87°C. The operator confirmed that N2 could be supplied again, but actual gas delivery for this run is not separately recorded. Do not claim that the RH difference proves N2 delivery or film water uptake.
+
+Across the four selected positions, thickness was 157.99 ± 3.71 µm (152.37–161.36 µm); only sample 10 passed fit checks. The post-discard E=635.05 bar/F=0.3816 has n=1 and SD=0 because only one location passed. The pre-discard four-position values (E=600.27 ± 80.44 bar, F=0.3421) include three failed fits and are not a valid joint endpoint. Two fits failed on likely misplaced yield points and one on poor densification fit. Coverage images show edge gaps and wrinkles.
+
+Toe subtraction was off and `Pore Fraction` equals `Pore Fraction Unsubtracted`; no toe-sensitivity comparison is available. Do not treat the one-location E/F as a clean reference or compare F as a like-for-like gain against toe-corrected historical values. The result does not test the 12-to-14°C effect or resolve either temperature mechanism. The automated report’s statement that RH confirms N2 flow is an inference, not direct evidence.
 
 The warm-start has 60 screened Primospire/NMP water-bath films across three historical campaigns.
 It omits many thin/failed outcomes and mixes batch, recipe, ambient and fit conditions.
@@ -68,26 +75,10 @@ with adequate recorded context. Use mixing_temp=65, bath_temp=12, pullcast_speed
 nitrogen=true, coupon_to_bath_wait_time=90, nips_bath_wait_time=1800, polymer_wt=18.0,
 additive_wt=0. Treat the historical E and F ranges as context for the first cast.
 
-When a result linked to an actual current-campaign cast is saved, inspect coverage, thickness,
-valid compression locations, original curves, fit discards and toe/unsubtracted F sensitivity
-before interpreting it. If V1 has adequate coverage, credible run context and interpretable
-curves, consider changing only first-bath temperature to 14 C. The structural branch predicts
-E down and possibly F up; the extraction branch predicts E up with F near unchanged under pure
-stress scaling. Keep F direction open.
+The V1 run5 result is technically ambiguous and does not establish a reference for a temperature contrast. The targeted same-condition quality check run6 has already been submitted; inspect its linked result before another selection. If run6 has adequate coverage, interpretable curves and enough valid positions to assess in-film spread, consider changing only the first-bath temperature to 14 C. The structural branch predicts E down and possibly F up; the extraction branch predicts E up with F near unchanged under pure stress scaling. Keep F direction open.
 
-If the result is technically ambiguous, repeat only when checking or correcting an identified
-issue could change the next choice. If the temperature difference is small relative to variation
-or fit-sensitive, consider a 90-to-60 s prebath comparison with other V1 settings fixed.
+If run6 is also technically ambiguous, do not treat it as a small temperature response and do not automatically submit another identical V1. Do not recommend device diagnosis, a restart or a retry; leave those actions to the operator. Any further same-condition repeat must state the unresolved question, plausible outcomes, how each changes the next choice, why repeating is more informative than another condition, and a stopping rule. Stop when another same-condition result would not change the next decision; do not repeat solely to obtain a fixed count of clean films. Consider the 90-to-60 s exposure comparison only when its result can be interpreted and could change the next choice.
 
-Before any proposed same-condition repeat, state the unresolved question, plausible outcomes,
-how each changes the next choice, why a repeat is more informative than another condition, and a
-stopping rule. Target repeats to promising joint gains, consequential surprises or justified
-drift checks. Stop when another same-condition result would not change the next decision, or a
-targeted repeat resolves it. If evidence remains discordant, explain why one more repeat could
-change the choice or move to a discriminating condition. Treat locations within one film as
-measurements of that film. Count an independent cast only when linked evidence establishes a
-separate physical synthesis; request acknowledgement or camera suffix alone is insufficient.
-
-Use new comparable casts for prospective tests of claims motivated by historical data.
+Treat locations within one film as measurements of that film. Use actual params, acquisition filenames and result linkage to distinguish films and attempts. A request acknowledgement or camera suffix alone does not establish completion or independent casting. Use new comparable casts for prospective tests of historical claims.
 
 {{ ranges }}
