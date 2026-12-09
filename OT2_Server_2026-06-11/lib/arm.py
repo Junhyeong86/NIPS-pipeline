@@ -113,7 +113,7 @@ positions = {
         "knife stand": [35+2, -365+4, 220, 180, 20, -90],
         
         "knife bath waypoint": [35, -430, 240, 180, 0, -90],
-        "knife bath": [35, -460, 218, 180, 20, -90],
+        "knife bath": [35, -458, 214, 180, 20, -90],
         "knife brush waypoint": [35, -420, 240, 180, 0, -90],
         "knife brush": [35, -438, 227, 180, 20, -90],
         "knife dry waypoint": [35, -380, 240, 180, 0, -90],
