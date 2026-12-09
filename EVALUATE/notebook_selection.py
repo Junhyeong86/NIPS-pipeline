@@ -34,18 +34,20 @@ def selection_settings(namespace):
 
 
 def load_notebook_selection(notebook_name, root=ROOT, *, quiet=False, stage="reviewed"):
-    """Run the notebook gates; the aggregate stage is available for screening audits."""
+    """Load aggregate-gate survivors, signed reviews, or the full plotted trend cohort."""
     if notebook_name not in NOTEBOOK_OUTPUTS:
         raise ValueError(f'Unsupported analysis notebook: {notebook_name}')
-    if stage not in {'aggregate', 'reviewed'}:
+    if stage not in {'aggregate', 'reviewed', 'trends'}:
         raise ValueError(f'Unknown notebook screening stage: {stage}')
     root = Path(root).resolve()
     path = root / 'EVALUATE' / notebook_name
     notebook = json.loads(path.read_text(encoding='utf-8'))
     cells = [''.join(c['source']) for c in notebook['cells'] if c['cell_type'] == 'code']
     markers = (r'^PROPERTIES\s*=\s*\[', r'^def infer_chemistry\(', r'^campaign = select_campaign\(all_data')
-    if stage == 'reviewed':
-        markers += (r'^campaign, screening_log = apply_position_screen\(',)
+    if stage != 'aggregate':
+        markers += (r'^reviewed_campaign, screening_log = apply_position_screen\(',)
+    if stage == 'trends':
+        markers += (r'^campaign, screening_log = include_dynamic_fits\(',)
     selected = []
     for marker in markers:
         matches = [source for source in cells if re.search(marker, source, re.MULTILINE)]
@@ -53,13 +55,14 @@ def load_notebook_selection(notebook_name, root=ROOT, *, quiet=False, stage="rev
             raise ValueError(f'{notebook_name}: expected exactly one selection cell containing {marker!r}')
         selected.append(matches[0])
     namespace = {'repo_root': root, 'Path': Path, 'plt': plt, 'display': lambda *a, **k: None}
-    for name in ('load_campaign_data', 'select_campaign', 'available_properties', 'POLARCLEAN_LAST_CAMPAIGN'):
+    for name in ('load_campaign_data', 'select_campaign', 'available_properties'):
         namespace[name] = getattr(analysis, name)
     output = io.StringIO()
     with contextlib.redirect_stdout(output) if quiet else contextlib.nullcontext():
         for index, source in enumerate(selected):
             exec(compile(source, f'{path}:selection-{index}', 'exec'), namespace)
     # This is the same enrichment performed by plot_detailed_campaign; it drops no rows.
-    data = namespace['campaign'].sort_values(['sample_time', 'campaign', 'condition']).reset_index(drop=True)
+    frame = namespace['reviewed_campaign' if stage == 'reviewed' else 'campaign']
+    data = frame.sort_values(['sample_time', 'campaign', 'condition']).reset_index(drop=True)
     data['iteration'] = data.index + 1
     return data, selection_settings(namespace)

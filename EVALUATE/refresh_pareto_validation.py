@@ -74,7 +74,7 @@ def refresh(preview=False):
         # trend-plot cell, which also exports warm-start files.
         for index in [1, 3]:
             exec(compile(''.join(notebook['cells'][index]['source']), f'{name}:{index}', 'exec'), namespace)
-        detailed, _ = load_notebook_selection(name, quiet=True)
+        detailed, _ = load_notebook_selection(name, quiet=True, stage='trends')
         namespace['campaign_detailed'] = detailed
         candidates = assess_candidates(detailed, history=detailed)
         chosen, candidates = choose_candidates(candidates, id_prefix='C')

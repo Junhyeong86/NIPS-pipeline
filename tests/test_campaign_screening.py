@@ -1,4 +1,5 @@
 """Check the contract between a campaign aggregate, its signed positions and a search step."""
+import json
 import sys
 import tempfile
 import unittest
@@ -8,7 +9,8 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "EVALUATE"))
-from campaign_screening import FILM, REGISTER, SITE, apply_position_screen, search_trajectory
+from campaign_screening import FILM, REGISTER, SITE, apply_position_screen, include_dynamic_fits, search_trajectory
+from campaign_trends import dynamic_campaigns
 
 
 class CampaignScreeningTests(unittest.TestCase):
@@ -98,3 +100,54 @@ class CampaignScreeningTests(unittest.TestCase):
         self.assertEqual(t.condition.tolist(), ["explore", "dual"])
         self.assertEqual(t.iteration.tolist(), [1, 2])
         self.assertEqual(films.iteration.tolist(), [1, 2, 3, 4])
+
+    def test_provisional_dynamic_films_use_distinct_passing_punches_from_the_selected_processing(self):
+        aggregate = self.aggregate.assign(date="today")
+        reviewed, log = apply_position_screen(aggregate, self.root)
+        results = self.root / "data/results/begins_A"
+        results.mkdir(parents=True)
+        fits = self.fits.assign(name=["new | rep 1", "new | rep 2", "new | rep 3"],
+                                date="today", **{"Good Fit": [True, False, True]})
+        older = fits.assign(date="yesterday", **{"Elastic Modulus": 900.})
+        path = results / "reps.csv"
+        pd.concat([fits, older]).to_csv(path, index=False)
+        films, outcomes = include_dynamic_fits(aggregate, reviewed, log, ["A"], self.root)
+        self.assertEqual(set(films.condition), {"recast", "new"})
+        film = films.set_index("condition").loc["new"]
+        self.assertEqual(film.screening_phase, "Agentic workflow")
+        self.assertEqual(film.screening_basis, "Archived fits only")
+        self.assertTrue(pd.isna(film.screened_position_count))
+        self.assertEqual(film.good_fit_position_count, 2)
+        self.assertEqual(film["Elastic Modulus Mean"], 20.)
+        self.assertAlmostEqual(film["Pore Fraction Mean"], .4)
+        self.assertAlmostEqual(film["Elastic Modulus SD"], np.sqrt(200))
+        self.assertEqual(outcomes.set_index("condition").loc["failed", "screening_outcome"], "Failed position review")
+        self.assertEqual(search_trajectory(films.assign(sample_time=1)).condition.tolist(), ["new"])
+
+        fits.loc[2, "Pore Fraction"] = 1.2
+        fits.to_csv(path, index=False)
+        films, outcomes = include_dynamic_fits(aggregate, reviewed, log, ["A"], self.root)
+        self.assertNotIn("new", films.condition.tolist())
+        self.assertEqual(outcomes.set_index("condition").loc["new", "screening_outcome"],
+                         "Fewer than two passing fits")
+
+        pd.concat([fits, fits.iloc[[0]]]).to_csv(path, index=False)
+        with self.assertRaisesRegex(ValueError, "Ambiguous punch"):
+            include_dynamic_fits(aggregate, reviewed, log, ["A"], self.root)
+
+    def test_dynamic_discovery_uses_material_mode_and_live_measured_campaigns(self):
+        for key, polymer, solvent, mode, measured in [
+            ("2026-12-01", "Polysulfone", "PolarClean", "dynamic", True),
+            ("2026-12-10", "Primospire", "NMP", "dynamic", True),
+            ("2026-12-11", "Primospire", "NMP", "double", True),
+            ("2026-12-12", "Primospire", "NMP", "dynamic", False),
+            ("primospire-reproducibility-2026-12-13", "Primospire", "NMP", "dynamic", True),
+        ]:
+            source = self.root / ("begins_" + key)
+            source.mkdir()
+            config = {"search_mode": mode, "next_params": {"polymer_type": polymer, "solvent_type": solvent}}
+            (source / "initial_suggestion.json").write_text(json.dumps(config))
+            if measured:
+                (source / "agg.csv").touch()
+        self.assertEqual(dynamic_campaigns(self.root, "Primospire", "NMP"), ["2026-12-10"])
+        self.assertEqual(dynamic_campaigns(self.root, "Polysulfone", "PolarClean"), ["2026-12-01"])
