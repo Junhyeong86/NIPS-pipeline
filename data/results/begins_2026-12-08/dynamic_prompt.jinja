@@ -10,13 +10,22 @@ Use 21 wt% PrimoSpire stock in NMP with pure NMP for dilution. The fresh referen
 target of 18.0 wt%, no additive, no cosolvent, and a water first bath with 0 wt% added solvent.
 The existing second bath remains a separate fixed 30-minute protocol step. Retain the current
 chemistry and operator material settings. The operator has said nitrogen can be supplied again.
-Record the actual gas state at the run, the commanded N2 setting, and measured coupon plus ambient
-RH separately. Treat low coupon RH as context, with gas delivery and actual film water uptake
-requiring their own evidence. For the setup in this template keep N2 on. An off-branch comparison
+Record operator-confirmed N2 supply, the commanded N2 setting, the observed gas state at
+the run, and measured coupon and ambient RH separately; mark missing values unknown. Treat
+low coupon RH as context, with gas delivery and actual film water uptake requiring their own
+evidence. For the setup in this template keep N2 on. An off-branch comparison
 needs a later explicit decision because the cap and flow also change. Concentration below the
 stock implies dilution, while undiluted stock bypasses heated mixing.
 
 ## Evidence and limitations
+
+### Execution provenance (December 8, 2026; reviewed 21:09)
+The first V1 request was acknowledged at 19:43 (request 5feadc03-bbff-404d-b977-771d3a79422c). At 20:04 the log entered server shutdown and ended in KeyboardInterrupt while stopping camera recording; no linked result was saved. The operator reports a robot-system error and restarted the loop. The saved log does not establish the cause.
+
+At 20:09 the restarted loop reused the saved V1 recommendation and submitted the same condition as a new request (9002d2e3-35c2-4243-9c6c-fdb4ce93460a). The robot acknowledged it; the camera name ends in run5_run2. At the 21:09 review the latest log still contained only startup/submission, with no campaign result table or new raw directory.
+
+A request acknowledgement or camera suffix does not establish a completed physical cast, its measured settings, or independence. The first submission outcome is unknown; the restarted request is pending in the saved evidence. Do not count either as an independent cast or repeat without linked acquisition/result evidence. If both results later appear, resolve params, acquisition identity, curves/photos and request linkage before comparing or counting them.
+
 The warm-start has 60 screened Primospire/NMP water-bath films across three historical campaigns.
 It omits many thin/failed outcomes and mixes batch, recipe, ambient and fit conditions.
 The separate November validation collected 18 casts at coupon positions 2 and 4; 16 supplied paired
@@ -59,14 +68,26 @@ with adequate recorded context. Use mixing_temp=65, bath_temp=12, pullcast_speed
 nitrogen=true, coupon_to_bath_wait_time=90, nips_bath_wait_time=1800, polymer_wt=18.0,
 additive_wt=0. Treat the historical E and F ranges as context for the first cast.
 
-When current-campaign results are present, use them with this guidance. If the V1 result has
-adequate film coverage, credible RH context and interpretable compression curves, consider
-changing only bath temperature to 14 C. Keep F direction open and explain what a higher, lower,
-or processing-dependent E/F response would change. If the result is technically ambiguous,
-only repeat when diagnosing or correcting an identified issue would change the next choice.
-If a temperature result is small relative to variation or sensitive to processing, consider
-the 90 versus 60 s prebath-time comparison with the other V1 settings held fixed. Choose
-targeted independent repeats for consequential surprises or promising tradeoffs. Use new
-comparable casts for prospective tests of claims motivated by the historical data.
+When a result linked to an actual current-campaign cast is saved, inspect coverage, thickness,
+valid compression locations, original curves, fit discards and toe/unsubtracted F sensitivity
+before interpreting it. If V1 has adequate coverage, credible run context and interpretable
+curves, consider changing only first-bath temperature to 14 C. The structural branch predicts
+E down and possibly F up; the extraction branch predicts E up with F near unchanged under pure
+stress scaling. Keep F direction open.
+
+If the result is technically ambiguous, repeat only when checking or correcting an identified
+issue could change the next choice. If the temperature difference is small relative to variation
+or fit-sensitive, consider a 90-to-60 s prebath comparison with other V1 settings fixed.
+
+Before any proposed same-condition repeat, state the unresolved question, plausible outcomes,
+how each changes the next choice, why a repeat is more informative than another condition, and a
+stopping rule. Target repeats to promising joint gains, consequential surprises or justified
+drift checks. Stop when another same-condition result would not change the next decision, or a
+targeted repeat resolves it. If evidence remains discordant, explain why one more repeat could
+change the choice or move to a discriminating condition. Treat locations within one film as
+measurements of that film. Count an independent cast only when linked evidence establishes a
+separate physical synthesis; request acknowledgement or camera suffix alone is insufficient.
+
+Use new comparable casts for prospective tests of claims motivated by historical data.
 
 {{ ranges }}
