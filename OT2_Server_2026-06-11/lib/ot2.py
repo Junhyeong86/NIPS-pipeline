@@ -222,10 +222,6 @@ class OT2:
         else:
             z = self.var["positional"]["bot_margin_general"] + bot_adj
 
-        # change the z coordinate while aspirating the solution and solvent
-        if slot_no in (6, 9):
-            z -= 2
-
         self.pipette.aspirate(vol, rate=asp_rate, location=well.bottom(z=z))
         
         if (not for_mixing and lift_after_aspirate):
@@ -402,8 +398,7 @@ class OT2:
             print("unsafe volume for pullcasting!")
     
     def prep_pullcast_asperate(self, slot_no, well_no, vol, viscous: bool = True):
-        self._aspirate(slot_no, well_no, vol/2, viscous, position="elevated", lift_after_aspirate = False)
-        self._aspirate(slot_no, well_no, vol/2, viscous, position="bottom")
+        self._aspirate(slot_no, well_no, vol, viscous, position="bottom")
     
     def prep_pullcast_dispense(self, vol):
         volumes = [vol/6 - 60, vol/6 - 20, vol/6 - 10, vol/6 + 10, vol/6 + 20, vol/6 + 60]
