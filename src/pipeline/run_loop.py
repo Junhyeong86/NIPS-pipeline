@@ -54,8 +54,8 @@ _shutdown_requested = threading.Event()
 
 # Semi-batch material choices. Recorded with every condition and provided to LLM_AL as context,
 # but never selected or changed by the model.
-POLYMER_TYPE = "Polysulfone"  # Operator-confirmed campaign, 2026-11-30.
-SOLVENT_TYPE = "PolarClean"  # Base casting solvent identity.
+POLYMER_TYPE = "Primospire"  # Campaign starting 2026-12-08.
+SOLVENT_TYPE = "NMP"  # Base casting solvent identity.
 COSOLVENT_TYPE = "none"
 NIPS_BATH_SOLVENT = "none"
 NIPS_BATH_SOLVENT_WT_PERCENT = 0.0
@@ -117,14 +117,14 @@ LLM_AL_SEARCH_MODE = LLM_AL_SEARCH_MODE.strip().lower()
 llm_context.resolve_al_mode(LLM_AL_SEARCH_MODE)  # Fail early on a misspelled mode.
 # Historical context; also generates the first suggestion for a new campaign.
 # Set to None to start without historical context.
-LLM_AL_WARM_START_CSV = _REPO_ROOT / "data/warm_start/polysulfone_polarclean.csv"
+LLM_AL_WARM_START_CSV = _REPO_ROOT / "data/warm_start/primospire_nmp.csv"
 # Number of recent unique points provided as diversity context in explore,
 # double_explore, and dynamic modes. None keeps all unique points.
 LLM_AL_EXPLORATION_HISTORY_POINTS = None
 #basically if None, it'll make a new thing but it'll be put automatically in old_csv... or. possibly
 #in another csv thing so there'd be campaign csvs (like REAL campaigns) so yea
 #otherwise put the date of the campaign in YYYY-MM-DD format in a string
-CONTINUE_CAMPAIGN = "2026-12-01"  # Resume the December 1 campaign and its saved checkpoint.
+CONTINUE_CAMPAIGN = "2026-12-08"  # Resume the December 8 campaign and its saved checkpoint.
 
 
 def _campaign_date_folder_tag(continue_campaign):

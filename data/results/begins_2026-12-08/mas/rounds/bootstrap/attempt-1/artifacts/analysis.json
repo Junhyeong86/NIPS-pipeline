@@ -1,0 +1,2791 @@
+{
+  "sources": {
+    "data/warm_start/primospire_nmp.csv": "99fd183a89c22bc9a2c6762c7bed7b46183447145a09ae119e3ee8202950c8eb",
+    "data/warm_start/primospire_nmp.json": "ce88ff1e47ac8cded8744cc14d5826a60701ff4764bc9bf3bc2ad63c657a1915",
+    "data/results/begins_primospire-reproducibility-2026-11-24/primospire-water/reproduce.csv": "f07174d88e369e65ae2244b49032a3fdf677388e0c4cf7099d50210ba4c48aed",
+    "data/results/begins_primospire-reproducibility-2026-11-24/primospire-water/reps.csv": "e4ff439dbf1c1d2a4e9eb1ee7f9e6c329d179ff4ce36c10b901c282eee64b3ab"
+  },
+  "warm_start_counts": 60,
+  "validation_synthesis_count": 18,
+  "validation_position_count": 36,
+  "warm_start_campaign_profiles": [
+    {
+      "group": [
+        "2026-09-10-exploration-mode"
+      ],
+      "count": 19,
+      "Elastic Modulus Mean": {
+        "n": 19,
+        "min": 432.3363240313986,
+        "median": 586.1058480249981,
+        "max": 837.8897012769813
+      },
+      "Pore Fraction Mean": {
+        "n": 19,
+        "min": 0.2757817614107909,
+        "median": 0.3099839414381529,
+        "max": 0.3932037186245121
+      },
+      "Pore Fraction Unsubtracted Mean": {
+        "n": 19,
+        "min": 0.2757817614107909,
+        "median": 0.3099839414381529,
+        "max": 0.3932037186245121
+      },
+      "Coupon Humidity Mean": {
+        "n": 18,
+        "min": 30.5,
+        "median": 39.2,
+        "max": 54.58
+      },
+      "Thickness Mean": {
+        "n": 19,
+        "min": 125.21775844883715,
+        "median": 138.64726248284077,
+        "max": 152.36666769250508
+      }
+    },
+    {
+      "group": [
+        "2026-09-30"
+      ],
+      "count": 33,
+      "Elastic Modulus Mean": {
+        "n": 33,
+        "min": 312.5223294954842,
+        "median": 468.6203918231449,
+        "max": 776.0330935016968
+      },
+      "Pore Fraction Mean": {
+        "n": 33,
+        "min": 0.2258740926323215,
+        "median": 0.3029405279456787,
+        "max": 0.4092152223587304
+      },
+      "Pore Fraction Unsubtracted Mean": {
+        "n": 33,
+        "min": 0.2258740926323215,
+        "median": 0.30471000621694444,
+        "max": 0.44211469106630785
+      },
+      "Coupon Humidity Mean": {
+        "n": 33,
+        "min": 4.48,
+        "median": 5.68,
+        "max": 54.35
+      },
+      "Thickness Mean": {
+        "n": 33,
+        "min": 125.59344269546429,
+        "median": 138.98042008756838,
+        "max": 153.9211691234086
+      }
+    },
+    {
+      "group": [
+        "2026-10-30"
+      ],
+      "count": 8,
+      "Elastic Modulus Mean": {
+        "n": 8,
+        "min": 424.08679353376994,
+        "median": 531.0209326656109,
+        "max": 699.8015523935651
+      },
+      "Pore Fraction Mean": {
+        "n": 8,
+        "min": 0.26273102328659237,
+        "median": 0.3194091255981368,
+        "max": 0.353797968313885
+      },
+      "Pore Fraction Unsubtracted Mean": {
+        "n": 8,
+        "min": 0.2973441913287145,
+        "median": 0.3312899150126865,
+        "max": 0.353797968313885
+      },
+      "Coupon Humidity Mean": {
+        "n": 8,
+        "min": 14.36,
+        "median": 31.09,
+        "max": 45.09
+      },
+      "Thickness Mean": {
+        "n": 8,
+        "min": 132.66997598631372,
+        "median": 142.02993609088333,
+        "max": 148.71917868508936
+      }
+    }
+  ],
+  "warm_start_nitrogen_profiles": [
+    {
+      "group": [
+        "False",
+        "20 or more"
+      ],
+      "count": 17,
+      "Elastic Modulus Mean": {
+        "n": 17,
+        "min": 312.5223294954842,
+        "median": 468.6203918231449,
+        "max": 776.0330935016968
+      },
+      "Pore Fraction Mean": {
+        "n": 17,
+        "min": 0.2258740926323215,
+        "median": 0.353797968313885,
+        "max": 0.4092152223587304
+      },
+      "Pore Fraction Unsubtracted Mean": {
+        "n": 17,
+        "min": 0.2258740926323215,
+        "median": 0.353797968313885,
+        "max": 0.44211469106630785
+      },
+      "Coupon Humidity Mean": {
+        "n": 17,
+        "min": 25.76,
+        "median": 43.41,
+        "max": 54.28
+      },
+      "Thickness Mean": {
+        "n": 17,
+        "min": 126.2902188839816,
+        "median": 138.64219809164047,
+        "max": 149.28175117230862
+      }
+    },
+    {
+      "group": [
+        "True",
+        "10 to below 20"
+      ],
+      "count": 2,
+      "Elastic Modulus Mean": {
+        "n": 2,
+        "min": 614.0856692099383,
+        "median": 656.9436108017517,
+        "max": 699.8015523935651
+      },
+      "Pore Fraction Mean": {
+        "n": 2,
+        "min": 0.26273102328659237,
+        "median": 0.29002736429700265,
+        "max": 0.31732370530741294
+      },
+      "Pore Fraction Unsubtracted Mean": {
+        "n": 2,
+        "min": 0.2973441913287145,
+        "median": 0.3159713426414372,
+        "max": 0.3345984939541599
+      },
+      "Coupon Humidity Mean": {
+        "n": 2,
+        "min": 14.36,
+        "median": 16.21,
+        "max": 18.06
+      },
+      "Thickness Mean": {
+        "n": 2,
+        "min": 143.85301961772035,
+        "median": 145.22032031796488,
+        "max": 146.5876210182094
+      }
+    },
+    {
+      "group": [
+        "True",
+        "20 or more"
+      ],
+      "count": 18,
+      "Elastic Modulus Mean": {
+        "n": 18,
+        "min": 385.3688347563899,
+        "median": 597.0281883904654,
+        "max": 837.8897012769813
+      },
+      "Pore Fraction Mean": {
+        "n": 18,
+        "min": 0.2757817614107909,
+        "median": 0.30026279680493606,
+        "max": 0.3344076797264528
+      },
+      "Pore Fraction Unsubtracted Mean": {
+        "n": 18,
+        "min": 0.2757817614107909,
+        "median": 0.3110040796979342,
+        "max": 0.33696377748036194
+      },
+      "Coupon Humidity Mean": {
+        "n": 18,
+        "min": 30.5,
+        "median": 38.525,
+        "max": 54.58
+      },
+      "Thickness Mean": {
+        "n": 18,
+        "min": 125.21775844883715,
+        "median": 135.6978552424035,
+        "max": 152.36666769250508
+      }
+    },
+    {
+      "group": [
+        "True",
+        "below 10"
+      ],
+      "count": 22,
+      "Elastic Modulus Mean": {
+        "n": 22,
+        "min": 362.22252573708414,
+        "median": 522.5014381012652,
+        "max": 647.7360020654622
+      },
+      "Pore Fraction Mean": {
+        "n": 22,
+        "min": 0.26254455824648815,
+        "median": 0.29756868163255185,
+        "max": 0.3649861330805466
+      },
+      "Pore Fraction Unsubtracted Mean": {
+        "n": 22,
+        "min": 0.26254455824648815,
+        "median": 0.299834005710929,
+        "max": 0.3649861330805466
+      },
+      "Coupon Humidity Mean": {
+        "n": 22,
+        "min": 4.48,
+        "median": 5.199999999999999,
+        "max": 7.75
+      },
+      "Thickness Mean": {
+        "n": 22,
+        "min": 129.0293487435383,
+        "median": 140.45427874356426,
+        "max": 153.9211691234086
+      }
+    },
+    {
+      "group": [
+        "True",
+        "unknown"
+      ],
+      "count": 1,
+      "Elastic Modulus Mean": {
+        "n": 1,
+        "min": 554.2182068962354,
+        "median": 554.2182068962354,
+        "max": 554.2182068962354
+      },
+      "Pore Fraction Mean": {
+        "n": 1,
+        "min": 0.3057349698692833,
+        "median": 0.3057349698692833,
+        "max": 0.3057349698692833
+      },
+      "Pore Fraction Unsubtracted Mean": {
+        "n": 1,
+        "min": 0.3057349698692833,
+        "median": 0.3057349698692833,
+        "max": 0.3057349698692833
+      },
+      "Coupon Humidity Mean": {
+        "n": 0
+      },
+      "Thickness Mean": {
+        "n": 1,
+        "min": 138.64726248284077,
+        "median": 138.64726248284077,
+        "max": 138.64726248284077
+      }
+    }
+  ],
+  "warm_start_level_coverage": {
+    "polymer_wt": {
+      "17.0": 13,
+      "19.0": 5,
+      "18.0": 9,
+      "20.5": 1,
+      "17.5": 26,
+      "18.5": 3,
+      "19.5": 2,
+      "20.0": 1
+    },
+    "mixing_temp": {
+      "25": 5,
+      "60": 2,
+      "80": 6,
+      "35": 2,
+      "50": 6,
+      "55": 2,
+      "65": 35,
+      "70": 2
+    },
+    "bath_temp": {
+      "5": 11,
+      "15": 14,
+      "10": 13,
+      "25": 4,
+      "20": 4,
+      "8": 1,
+      "17": 4,
+      "18": 2,
+      "19": 3,
+      "16": 2,
+      "14": 1,
+      "12": 1
+    },
+    "pullcast_speed": {
+      "10": 31,
+      "3": 3,
+      "15": 5,
+      "20": 1,
+      "5": 1,
+      "11": 3,
+      "9": 2,
+      "6": 4,
+      "2": 1,
+      "8": 2,
+      "19": 1,
+      "18": 1,
+      "7": 4,
+      "12": 1
+    },
+    "coupon_to_bath_wait_time": {
+      "30": 3,
+      "0": 4,
+      "600": 5,
+      "90": 14,
+      "225": 1,
+      "375": 1,
+      "120": 2,
+      "15": 3,
+      "330": 1,
+      "240": 2,
+      "105": 2,
+      "550": 1,
+      "350": 1,
+      "130": 1,
+      "60": 6,
+      "75": 9,
+      "65": 1,
+      "400": 1,
+      "200": 1,
+      "300": 1
+    },
+    "nips_bath_wait_time": {
+      "1200": 3,
+      "1500": 3,
+      "1350": 5,
+      "1400": 1,
+      "1750": 1,
+      "1300": 1,
+      "1800": 37,
+      "1600": 3,
+      "1250": 4,
+      "1450": 1,
+      "1550": 1
+    },
+    "nitrogen": {
+      "True": 43,
+      "False": 17
+    },
+    "Toe Subtracted": {
+      "False": 44,
+      "True": 16
+    },
+    "additive_wt": {
+      "0.0": 60
+    },
+    "polymer_type": {
+      "Primospire": 60
+    },
+    "solvent_type": {
+      "NMP": 60
+    },
+    "cosolvent_type": {
+      "none": 60
+    },
+    "nips_bath_solvent": {
+      "none": 60
+    },
+    "nips_bath_solvent_wt_percent": {
+      "0.0": 60
+    }
+  },
+  "descriptive_spearman_by_cohort": {
+    "all": {
+      "polymer_wt": {
+        "Elastic Modulus Mean": {
+          "n": 60,
+          "rho": 0.12661421413031107
+        },
+        "Pore Fraction Mean": {
+          "n": 60,
+          "rho": 0.24171804515786657
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 60,
+          "rho": 0.30157788012625775
+        }
+      },
+      "mixing_temp": {
+        "Elastic Modulus Mean": {
+          "n": 60,
+          "rho": -0.3468416122167311
+        },
+        "Pore Fraction Mean": {
+          "n": 60,
+          "rho": 0.26648800336386763
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 60,
+          "rho": 0.28874455421054085
+        }
+      },
+      "bath_temp": {
+        "Elastic Modulus Mean": {
+          "n": 60,
+          "rho": 0.009986339248765252
+        },
+        "Pore Fraction Mean": {
+          "n": 60,
+          "rho": 0.02442985816223364
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 60,
+          "rho": 0.05658925574300309
+        }
+      },
+      "pullcast_speed": {
+        "Elastic Modulus Mean": {
+          "n": 60,
+          "rho": -0.3192460809964077
+        },
+        "Pore Fraction Mean": {
+          "n": 60,
+          "rho": 0.2556065010604447
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 60,
+          "rho": 0.24491505163120283
+        }
+      },
+      "coupon_to_bath_wait_time": {
+        "Elastic Modulus Mean": {
+          "n": 60,
+          "rho": -0.26355035060130655
+        },
+        "Pore Fraction Mean": {
+          "n": 60,
+          "rho": 0.30325535075573257
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 60,
+          "rho": 0.3067884228033722
+        }
+      },
+      "nips_bath_wait_time": {
+        "Elastic Modulus Mean": {
+          "n": 60,
+          "rho": -0.16566689027194423
+        },
+        "Pore Fraction Mean": {
+          "n": 60,
+          "rho": -0.1679232396311056
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 60,
+          "rho": -0.1378279883194748
+        }
+      },
+      "Coupon Humidity Mean": {
+        "Elastic Modulus Mean": {
+          "n": 59,
+          "rho": 0.17630298515887186
+        },
+        "Pore Fraction Mean": {
+          "n": 59,
+          "rho": 0.15160946245718998
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 59,
+          "rho": 0.1562851590634256
+        }
+      }
+    },
+    "N2 command true": {
+      "polymer_wt": {
+        "Elastic Modulus Mean": {
+          "n": 43,
+          "rho": 0.25284107842402
+        },
+        "Pore Fraction Mean": {
+          "n": 43,
+          "rho": 0.24112643386383373
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 43,
+          "rho": 0.3591677481473771
+        }
+      },
+      "mixing_temp": {
+        "Elastic Modulus Mean": {
+          "n": 43,
+          "rho": -0.26359053789317055
+        },
+        "Pore Fraction Mean": {
+          "n": 43,
+          "rho": -0.1891094072686358
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 43,
+          "rho": -0.11644488958616286
+        }
+      },
+      "bath_temp": {
+        "Elastic Modulus Mean": {
+          "n": 43,
+          "rho": 0.017670149204983207
+        },
+        "Pore Fraction Mean": {
+          "n": 43,
+          "rho": -0.0514040704144966
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 43,
+          "rho": 0.0035952251629186613
+        }
+      },
+      "pullcast_speed": {
+        "Elastic Modulus Mean": {
+          "n": 43,
+          "rho": -0.12055494372163182
+        },
+        "Pore Fraction Mean": {
+          "n": 43,
+          "rho": -0.12663196404547433
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 43,
+          "rho": -0.16506501149896458
+        }
+      },
+      "coupon_to_bath_wait_time": {
+        "Elastic Modulus Mean": {
+          "n": 43,
+          "rho": -0.10926700600474364
+        },
+        "Pore Fraction Mean": {
+          "n": 43,
+          "rho": -0.05351853355334382
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 43,
+          "rho": -0.07266525029872115
+        }
+      },
+      "nips_bath_wait_time": {
+        "Elastic Modulus Mean": {
+          "n": 43,
+          "rho": -0.3639814419558246
+        },
+        "Pore Fraction Mean": {
+          "n": 43,
+          "rho": -0.11410455525799611
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 43,
+          "rho": -0.07727863522363061
+        }
+      },
+      "Coupon Humidity Mean": {
+        "Elastic Modulus Mean": {
+          "n": 42,
+          "rho": 0.44625420400471777
+        },
+        "Pore Fraction Mean": {
+          "n": 42,
+          "rho": 0.008589603345651006
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 42,
+          "rho": 0.027713625888798527
+        }
+      }
+    },
+    "N2 true RH <10": {
+      "polymer_wt": {
+        "Elastic Modulus Mean": {
+          "n": 22,
+          "rho": -0.03442876295139404
+        },
+        "Pore Fraction Mean": {
+          "n": 22,
+          "rho": 0.21345833029864306
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 22,
+          "rho": 0.3104848440707535
+        }
+      },
+      "mixing_temp": {
+        "Elastic Modulus Mean": {
+          "n": 22,
+          "rho": -0.05159393703675823
+        },
+        "Pore Fraction Mean": {
+          "n": 22,
+          "rho": -0.25796968518379115
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 22,
+          "rho": -0.25796968518379115
+        }
+      },
+      "bath_temp": {
+        "Elastic Modulus Mean": {
+          "n": 22,
+          "rho": 0.18901449911840773
+        },
+        "Pore Fraction Mean": {
+          "n": 22,
+          "rho": 0.318492321144473
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 22,
+          "rho": 0.32774073700347767
+        }
+      },
+      "pullcast_speed": {
+        "Elastic Modulus Mean": {
+          "n": 22,
+          "rho": 0.10121848145794501
+        },
+        "Pore Fraction Mean": {
+          "n": 22,
+          "rho": -0.34527799749672833
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 22,
+          "rho": -0.3641973398253162
+        }
+      },
+      "coupon_to_bath_wait_time": {
+        "Elastic Modulus Mean": {
+          "n": 22,
+          "rho": 0.2263260184922469
+        },
+        "Pore Fraction Mean": {
+          "n": 22,
+          "rho": -0.03013740716215298
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 22,
+          "rho": -0.1099128967090285
+        }
+      },
+      "nips_bath_wait_time": {
+        "Elastic Modulus Mean": {
+          "n": 22,
+          "rho": -0.05159393703675823
+        },
+        "Pore Fraction Mean": {
+          "n": 22,
+          "rho": -0.25796968518379115
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 22,
+          "rho": -0.25796968518379115
+        }
+      },
+      "Coupon Humidity Mean": {
+        "Elastic Modulus Mean": {
+          "n": 22,
+          "rho": 0.05365716113429963
+        },
+        "Pore Fraction Mean": {
+          "n": 22,
+          "rho": -0.1344253089469822
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 22,
+          "rho": -0.052527536689367
+        }
+      }
+    },
+    "N2 true RH >=20": {
+      "polymer_wt": {
+        "Elastic Modulus Mean": {
+          "n": 18,
+          "rho": -0.017015400916455262
+        },
+        "Pore Fraction Mean": {
+          "n": 18,
+          "rho": 0.32329261741265003
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 18,
+          "rho": 0.4979840668215907
+        }
+      },
+      "mixing_temp": {
+        "Elastic Modulus Mean": {
+          "n": 18,
+          "rho": -0.07289686573531638
+        },
+        "Pore Fraction Mean": {
+          "n": 18,
+          "rho": -0.05467264930148729
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 18,
+          "rho": 0.10505724767736774
+        }
+      },
+      "bath_temp": {
+        "Elastic Modulus Mean": {
+          "n": 18,
+          "rho": 0.041260763306539064
+        },
+        "Pore Fraction Mean": {
+          "n": 18,
+          "rho": -0.34701359909089263
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 18,
+          "rho": -0.258144262738347
+        }
+      },
+      "pullcast_speed": {
+        "Elastic Modulus Mean": {
+          "n": 18,
+          "rho": -0.03842234494459168
+        },
+        "Pore Fraction Mean": {
+          "n": 18,
+          "rho": 0.06542183058133179
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 18,
+          "rho": 0.049845204252443265
+        }
+      },
+      "coupon_to_bath_wait_time": {
+        "Elastic Modulus Mean": {
+          "n": 18,
+          "rho": -0.03562485470131401
+        },
+        "Pore Fraction Mean": {
+          "n": 18,
+          "rho": -0.20431901961047738
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 18,
+          "rho": -0.14459499849356863
+        }
+      },
+      "nips_bath_wait_time": {
+        "Elastic Modulus Mean": {
+          "n": 18,
+          "rho": -0.28280311010852965
+        },
+        "Pore Fraction Mean": {
+          "n": 18,
+          "rho": 0.037923788711871784
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 18,
+          "rho": 0.13327502890172085
+        }
+      },
+      "Coupon Humidity Mean": {
+        "Elastic Modulus Mean": {
+          "n": 18,
+          "rho": 0.2652218782249742
+        },
+        "Pore Fraction Mean": {
+          "n": 18,
+          "rho": 0.1331269349845201
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 18,
+          "rho": -0.0196078431372549
+        }
+      }
+    },
+    "N2 command false": {
+      "polymer_wt": {
+        "Elastic Modulus Mean": {
+          "n": 17,
+          "rho": 0.33650691910382347
+        },
+        "Pore Fraction Mean": {
+          "n": 17,
+          "rho": -0.21460252576809874
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 17,
+          "rho": -0.2819039095888634
+        }
+      },
+      "mixing_temp": {
+        "Elastic Modulus Mean": {
+          "n": 17,
+          "rho": -0.26548936558225467
+        },
+        "Pore Fraction Mean": {
+          "n": 17,
+          "rho": 0.5232833872345889
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 17,
+          "rho": 0.5027624700881345
+        }
+      },
+      "bath_temp": {
+        "Elastic Modulus Mean": {
+          "n": 17,
+          "rho": 0.04947312783505003
+        },
+        "Pore Fraction Mean": {
+          "n": 17,
+          "rho": 0.04296350575149081
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 17,
+          "rho": 0.10024818008681191
+        }
+      },
+      "pullcast_speed": {
+        "Elastic Modulus Mean": {
+          "n": 17,
+          "rho": -0.32011406041687823
+        },
+        "Pore Fraction Mean": {
+          "n": 17,
+          "rho": 0.2833796600411709
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 17,
+          "rho": 0.2833796600411709
+        }
+      },
+      "coupon_to_bath_wait_time": {
+        "Elastic Modulus Mean": {
+          "n": 17,
+          "rho": -0.29195272399120265
+        },
+        "Pore Fraction Mean": {
+          "n": 17,
+          "rho": 0.6137218963900175
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 17,
+          "rho": 0.5876325040333568
+        }
+      },
+      "nips_bath_wait_time": {
+        "Elastic Modulus Mean": {
+          "n": 17,
+          "rho": 0.229220103206217
+        },
+        "Pore Fraction Mean": {
+          "n": 17,
+          "rho": -0.34640566158692343
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 17,
+          "rho": -0.318075087033346
+        }
+      },
+      "Coupon Humidity Mean": {
+        "Elastic Modulus Mean": {
+          "n": 17,
+          "rho": 0.04901960784313726
+        },
+        "Pore Fraction Mean": {
+          "n": 17,
+          "rho": -0.25490196078431376
+        },
+        "Pore Fraction Unsubtracted Mean": {
+          "n": 17,
+          "rho": -0.27696078431372556
+        }
+      }
+    }
+  },
+  "within_campaign_one_nominal_factor_pair_counts": {
+    "polymer_wt": 5,
+    "mixing_temp": 0,
+    "bath_temp": 14,
+    "pullcast_speed": 0,
+    "coupon_to_bath_wait_time": 17,
+    "nips_bath_wait_time": 0,
+    "nitrogen": 0
+  },
+  "within_campaign_one_nominal_factor_pairs": {
+    "bath_temp": [
+      {
+        "campaign": "2026-09-30",
+        "low": "17p5-0add-10deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "high": "17p5-0add-15deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "levels": [
+          "10",
+          "15"
+        ],
+        "age_days": [
+          2.0,
+          2.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "True"
+        ],
+        "Elastic Modulus Mean": [
+          412.06517000823885,
+          476.60619862848284
+        ],
+        "Pore Fraction Mean": [
+          0.29314409251231544,
+          0.32389045430948654
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.29314409251231544,
+          0.342953697087862
+        ],
+        "Coupon Humidity Mean": [
+          7.75,
+          7.75
+        ],
+        "Thickness Mean": [
+          138.98042008756838,
+          146.3811828023713
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "high": "17-0add-15deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "levels": [
+          "10",
+          "15"
+        ],
+        "age_days": [
+          3.0,
+          3.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          381.8238962040427,
+          551.8542575361876
+        ],
+        "Pore Fraction Mean": [
+          0.3547176098808641,
+          0.29653000445115246
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.3547176098808641,
+          0.29653000445115246
+        ],
+        "Coupon Humidity Mean": [
+          5.68,
+          5.86
+        ],
+        "Thickness Mean": [
+          129.0293487435383,
+          146.22081305387098
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s_run2",
+        "high": "17-0add-15deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "levels": [
+          "10",
+          "15"
+        ],
+        "age_days": [
+          3.0,
+          3.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          403.4035569612777,
+          551.8542575361876
+        ],
+        "Pore Fraction Mean": [
+          0.3081093748887107,
+          0.29653000445115246
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.3081093748887107,
+          0.29653000445115246
+        ],
+        "Coupon Humidity Mean": [
+          5.49,
+          5.86
+        ],
+        "Thickness Mean": [
+          129.62538801408564,
+          146.22081305387098
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run2",
+        "high": "17-0add-15deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s",
+        "levels": [
+          "10",
+          "15"
+        ],
+        "age_days": [
+          3.0,
+          3.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          522.6029777075602,
+          591.6028471932315
+        ],
+        "Pore Fraction Mean": [
+          0.26254455824648815,
+          0.2700243303470162
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.26254455824648815,
+          0.2700243303470162
+        ],
+        "Coupon Humidity Mean": [
+          5.06,
+          5.22
+        ],
+        "Thickness Mean": [
+          144.74178737451808,
+          133.8717450311039
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run2",
+        "high": "17-0add-15deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run2",
+        "levels": [
+          "10",
+          "15"
+        ],
+        "age_days": [
+          3.0,
+          4.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          522.6029777075602,
+          640.2055923992899
+        ],
+        "Pore Fraction Mean": [
+          0.26254455824648815,
+          0.30106065260790676
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.26254455824648815,
+          0.30106065260790676
+        ],
+        "Coupon Humidity Mean": [
+          5.06,
+          5.03
+        ],
+        "Thickness Mean": [
+          144.74178737451808,
+          153.55231765502435
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-8deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s",
+        "high": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s",
+        "levels": [
+          "8",
+          "10"
+        ],
+        "age_days": [
+          6.0,
+          3.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          431.0732850262306,
+          559.0400612341932
+        ],
+        "Pore Fraction Mean": [
+          0.2957856694054735,
+          0.26314149311069635
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.2957856694054735,
+          0.26314149311069635
+        ],
+        "Coupon Humidity Mean": [
+          4.63,
+          5.27
+        ],
+        "Thickness Mean": [
+          130.26184507651354,
+          145.20519839169697
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s",
+        "high": "17-0add-17deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s",
+        "levels": [
+          "10",
+          "17"
+        ],
+        "age_days": [
+          3.0,
+          6.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          559.0400612341932,
+          389.20637790474075
+        ],
+        "Pore Fraction Mean": [
+          0.26314149311069635,
+          0.29860735881395123
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.26314149311069635,
+          0.29860735881395123
+        ],
+        "Coupon Humidity Mean": [
+          5.27,
+          4.54
+        ],
+        "Thickness Mean": [
+          145.20519839169697,
+          139.6491225383323
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-8deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s",
+        "high": "17-0add-17deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s",
+        "levels": [
+          "8",
+          "17"
+        ],
+        "age_days": [
+          6.0,
+          6.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          431.0732850262306,
+          389.20637790474075
+        ],
+        "Pore Fraction Mean": [
+          0.2957856694054735,
+          0.29860735881395123
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.2957856694054735,
+          0.29860735881395123
+        ],
+        "Coupon Humidity Mean": [
+          4.63,
+          4.54
+        ],
+        "Thickness Mean": [
+          130.26184507651354,
+          139.6491225383323
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17p5-0add-18deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s_run2",
+        "high": "17p5-0add-19deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s",
+        "levels": [
+          "18",
+          "19"
+        ],
+        "age_days": [
+          8.0,
+          8.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          647.7360020654622,
+          602.8395696075579
+        ],
+        "Pore Fraction Mean": [
+          0.3029405279456787,
+          0.2749760520404154
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.3029405279456787,
+          0.2749760520404154
+        ],
+        "Coupon Humidity Mean": [
+          5.57,
+          5.09
+        ],
+        "Thickness Mean": [
+          151.1921848314147,
+          140.46665026599143
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17p5-0add-16deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s_run2",
+        "high": "17p5-0add-18deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s_run2",
+        "levels": [
+          "16",
+          "18"
+        ],
+        "age_days": [
+          10.0,
+          8.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          522.3998984949703,
+          647.7360020654622
+        ],
+        "Pore Fraction Mean": [
+          0.31398120781044975,
+          0.3029405279456787
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.31398120781044975,
+          0.3029405279456787
+        ],
+        "Coupon Humidity Mean": [
+          4.77,
+          5.57
+        ],
+        "Thickness Mean": [
+          140.04909366780817,
+          151.1921848314147
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17p5-0add-16deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s_run2",
+        "high": "17p5-0add-19deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s",
+        "levels": [
+          "16",
+          "19"
+        ],
+        "age_days": [
+          10.0,
+          8.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          522.3998984949703,
+          602.8395696075579
+        ],
+        "Pore Fraction Mean": [
+          0.31398120781044975,
+          0.2749760520404154
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.31398120781044975,
+          0.2749760520404154
+        ],
+        "Coupon Humidity Mean": [
+          4.77,
+          5.09
+        ],
+        "Thickness Mean": [
+          140.04909366780817,
+          140.46665026599143
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17p5-0add-16deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s",
+        "high": "17p5-0add-19deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run2",
+        "levels": [
+          "16",
+          "19"
+        ],
+        "age_days": [
+          10.0,
+          9.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          362.22252573708414,
+          553.5344246527683
+        ],
+        "Pore Fraction Mean": [
+          0.3512066365103945,
+          0.28796650961376263
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.3512066365103945,
+          0.28796650961376263
+        ],
+        "Coupon Humidity Mean": [
+          4.61,
+          4.8
+        ],
+        "Thickness Mean": [
+          138.87986928327848,
+          132.7879570651104
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17p5-0add-16deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s",
+        "high": "17p5-0add-19deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run3",
+        "levels": [
+          "16",
+          "19"
+        ],
+        "age_days": [
+          10.0,
+          10.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          362.22252573708414,
+          410.8000847958445
+        ],
+        "Pore Fraction Mean": [
+          0.3512066365103945,
+          0.3649861330805466
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.3512066365103945,
+          0.3649861330805466
+        ],
+        "Coupon Humidity Mean": [
+          4.61,
+          4.7
+        ],
+        "Thickness Mean": [
+          138.87986928327848,
+          153.9211691234086
+        ]
+      },
+      {
+        "campaign": "2026-10-30",
+        "low": "18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s",
+        "high": "18-0add-14deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run2",
+        "levels": [
+          "12",
+          "14"
+        ],
+        "age_days": [
+          4.0,
+          4.0
+        ],
+        "stock": [
+          "2026-10-29 bottle",
+          "2026-10-29 bottle"
+        ],
+        "toe": [
+          "True",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          580.7147441439362,
+          464.92081462125174
+        ],
+        "Pore Fraction Mean": [
+          0.27634849837258196,
+          0.32062605208675643
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.3120242179577155,
+          0.32062605208675643
+        ],
+        "Coupon Humidity Mean": [
+          31.31,
+          30.87
+        ],
+        "Thickness Mean": [
+          134.14843587199462,
+          138.66586684921472
+        ]
+      }
+    ],
+    "polymer_wt": [
+      {
+        "campaign": "2026-09-30",
+        "low": "17p5-0add-15deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "high": "18-0add-15deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "levels": [
+          "17.5",
+          "18.0"
+        ],
+        "age_days": [
+          2.0,
+          3.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "True",
+          "True"
+        ],
+        "Elastic Modulus Mean": [
+          476.60619862848284,
+          449.3636152741785
+        ],
+        "Pore Fraction Mean": [
+          0.32389045430948654,
+          0.2836285845500288
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.342953697087862,
+          0.30471000621694444
+        ],
+        "Coupon Humidity Mean": [
+          7.75,
+          7.12
+        ],
+        "Thickness Mean": [
+          146.3811828023713,
+          142.74929879789718
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-15deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "high": "17p5-0add-15deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "levels": [
+          "17.0",
+          "17.5"
+        ],
+        "age_days": [
+          3.0,
+          2.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "True"
+        ],
+        "Elastic Modulus Mean": [
+          551.8542575361876,
+          476.60619862848284
+        ],
+        "Pore Fraction Mean": [
+          0.29653000445115246,
+          0.32389045430948654
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.29653000445115246,
+          0.342953697087862
+        ],
+        "Coupon Humidity Mean": [
+          5.86,
+          7.75
+        ],
+        "Thickness Mean": [
+          146.22081305387098,
+          146.3811828023713
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "high": "17p5-0add-10deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "levels": [
+          "17.0",
+          "17.5"
+        ],
+        "age_days": [
+          3.0,
+          2.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          381.8238962040427,
+          412.06517000823885
+        ],
+        "Pore Fraction Mean": [
+          0.3547176098808641,
+          0.29314409251231544
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.3547176098808641,
+          0.29314409251231544
+        ],
+        "Coupon Humidity Mean": [
+          5.68,
+          7.75
+        ],
+        "Thickness Mean": [
+          129.0293487435383,
+          138.98042008756838
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s_run2",
+        "high": "17p5-0add-10deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "levels": [
+          "17.0",
+          "17.5"
+        ],
+        "age_days": [
+          3.0,
+          2.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          403.4035569612777,
+          412.06517000823885
+        ],
+        "Pore Fraction Mean": [
+          0.3081093748887107,
+          0.29314409251231544
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.3081093748887107,
+          0.29314409251231544
+        ],
+        "Coupon Humidity Mean": [
+          5.49,
+          7.75
+        ],
+        "Thickness Mean": [
+          129.62538801408564,
+          138.98042008756838
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-15deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "high": "18-0add-15deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "levels": [
+          "17.0",
+          "18.0"
+        ],
+        "age_days": [
+          3.0,
+          3.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "True"
+        ],
+        "Elastic Modulus Mean": [
+          551.8542575361876,
+          449.3636152741785
+        ],
+        "Pore Fraction Mean": [
+          0.29653000445115246,
+          0.2836285845500288
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.29653000445115246,
+          0.30471000621694444
+        ],
+        "Coupon Humidity Mean": [
+          5.86,
+          7.12
+        ],
+        "Thickness Mean": [
+          146.22081305387098,
+          142.74929879789718
+        ]
+      }
+    ],
+    "coupon_to_bath_wait_time": [
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-15deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "high": "17-0add-15deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s",
+        "levels": [
+          "60",
+          "90"
+        ],
+        "age_days": [
+          3.0,
+          3.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          551.8542575361876,
+          591.6028471932315
+        ],
+        "Pore Fraction Mean": [
+          0.29653000445115246,
+          0.2700243303470162
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.29653000445115246,
+          0.2700243303470162
+        ],
+        "Coupon Humidity Mean": [
+          5.86,
+          5.22
+        ],
+        "Thickness Mean": [
+          146.22081305387098,
+          133.8717450311039
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-15deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "high": "17-0add-15deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run2",
+        "levels": [
+          "60",
+          "90"
+        ],
+        "age_days": [
+          3.0,
+          4.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          551.8542575361876,
+          640.2055923992899
+        ],
+        "Pore Fraction Mean": [
+          0.29653000445115246,
+          0.30106065260790676
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.29653000445115246,
+          0.30106065260790676
+        ],
+        "Coupon Humidity Mean": [
+          5.86,
+          5.03
+        ],
+        "Thickness Mean": [
+          146.22081305387098,
+          153.55231765502435
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "high": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run2",
+        "levels": [
+          "60",
+          "90"
+        ],
+        "age_days": [
+          3.0,
+          3.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          381.8238962040427,
+          522.6029777075602
+        ],
+        "Pore Fraction Mean": [
+          0.3547176098808641,
+          0.26254455824648815
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.3547176098808641,
+          0.26254455824648815
+        ],
+        "Coupon Humidity Mean": [
+          5.68,
+          5.06
+        ],
+        "Thickness Mean": [
+          129.0293487435383,
+          144.74178737451808
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "high": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s",
+        "levels": [
+          "60",
+          "75"
+        ],
+        "age_days": [
+          3.0,
+          3.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          381.8238962040427,
+          559.0400612341932
+        ],
+        "Pore Fraction Mean": [
+          0.3547176098808641,
+          0.26314149311069635
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.3547176098808641,
+          0.26314149311069635
+        ],
+        "Coupon Humidity Mean": [
+          5.68,
+          5.27
+        ],
+        "Thickness Mean": [
+          129.0293487435383,
+          145.20519839169697
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s",
+        "high": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-65s-N2-1800s",
+        "levels": [
+          "60",
+          "65"
+        ],
+        "age_days": [
+          3.0,
+          8.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          381.8238962040427,
+          550.0975070833903
+        ],
+        "Pore Fraction Mean": [
+          0.3547176098808641,
+          0.2734475597396768
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.3547176098808641,
+          0.2734475597396768
+        ],
+        "Coupon Humidity Mean": [
+          5.68,
+          5.419999999999999
+        ],
+        "Thickness Mean": [
+          129.0293487435383,
+          140.44190722113706
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s_run2",
+        "high": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run2",
+        "levels": [
+          "60",
+          "90"
+        ],
+        "age_days": [
+          3.0,
+          3.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          403.4035569612777,
+          522.6029777075602
+        ],
+        "Pore Fraction Mean": [
+          0.3081093748887107,
+          0.26254455824648815
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.3081093748887107,
+          0.26254455824648815
+        ],
+        "Coupon Humidity Mean": [
+          5.49,
+          5.06
+        ],
+        "Thickness Mean": [
+          129.62538801408564,
+          144.74178737451808
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s",
+        "high": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run2",
+        "levels": [
+          "75",
+          "90"
+        ],
+        "age_days": [
+          3.0,
+          3.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          559.0400612341932,
+          522.6029777075602
+        ],
+        "Pore Fraction Mean": [
+          0.26314149311069635,
+          0.26254455824648815
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.26314149311069635,
+          0.26254455824648815
+        ],
+        "Coupon Humidity Mean": [
+          5.27,
+          5.06
+        ],
+        "Thickness Mean": [
+          145.20519839169697,
+          144.74178737451808
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-65s-N2-1800s",
+        "high": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run2",
+        "levels": [
+          "65",
+          "90"
+        ],
+        "age_days": [
+          8.0,
+          3.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          550.0975070833903,
+          522.6029777075602
+        ],
+        "Pore Fraction Mean": [
+          0.2734475597396768,
+          0.26254455824648815
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.2734475597396768,
+          0.26254455824648815
+        ],
+        "Coupon Humidity Mean": [
+          5.419999999999999,
+          5.06
+        ],
+        "Thickness Mean": [
+          140.44190722113706,
+          144.74178737451808
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s_run2",
+        "high": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s",
+        "levels": [
+          "60",
+          "75"
+        ],
+        "age_days": [
+          3.0,
+          3.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          403.4035569612777,
+          559.0400612341932
+        ],
+        "Pore Fraction Mean": [
+          0.3081093748887107,
+          0.26314149311069635
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.3081093748887107,
+          0.26314149311069635
+        ],
+        "Coupon Humidity Mean": [
+          5.49,
+          5.27
+        ],
+        "Thickness Mean": [
+          129.62538801408564,
+          145.20519839169697
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s_run2",
+        "high": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-65s-N2-1800s",
+        "levels": [
+          "60",
+          "65"
+        ],
+        "age_days": [
+          3.0,
+          8.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          403.4035569612777,
+          550.0975070833903
+        ],
+        "Pore Fraction Mean": [
+          0.3081093748887107,
+          0.2734475597396768
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.3081093748887107,
+          0.2734475597396768
+        ],
+        "Coupon Humidity Mean": [
+          5.49,
+          5.419999999999999
+        ],
+        "Thickness Mean": [
+          129.62538801408564,
+          140.44190722113706
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-65s-N2-1800s",
+        "high": "17-0add-10deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s",
+        "levels": [
+          "65",
+          "75"
+        ],
+        "age_days": [
+          8.0,
+          3.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          550.0975070833903,
+          559.0400612341932
+        ],
+        "Pore Fraction Mean": [
+          0.2734475597396768,
+          0.26314149311069635
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.2734475597396768,
+          0.26314149311069635
+        ],
+        "Coupon Humidity Mean": [
+          5.419999999999999,
+          5.27
+        ],
+        "Thickness Mean": [
+          140.44190722113706,
+          145.20519839169697
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17p5-0add-19deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s",
+        "high": "17p5-0add-19deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run2",
+        "levels": [
+          "75",
+          "90"
+        ],
+        "age_days": [
+          8.0,
+          9.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          602.8395696075579,
+          553.5344246527683
+        ],
+        "Pore Fraction Mean": [
+          0.2749760520404154,
+          0.28796650961376263
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.2749760520404154,
+          0.28796650961376263
+        ],
+        "Coupon Humidity Mean": [
+          5.09,
+          4.8
+        ],
+        "Thickness Mean": [
+          140.46665026599143,
+          132.7879570651104
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17p5-0add-19deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s",
+        "high": "17p5-0add-19deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run3",
+        "levels": [
+          "75",
+          "90"
+        ],
+        "age_days": [
+          8.0,
+          10.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          602.8395696075579,
+          410.8000847958445
+        ],
+        "Pore Fraction Mean": [
+          0.2749760520404154,
+          0.3649861330805466
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.2749760520404154,
+          0.3649861330805466
+        ],
+        "Coupon Humidity Mean": [
+          5.09,
+          4.7
+        ],
+        "Thickness Mean": [
+          140.46665026599143,
+          153.9211691234086
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17p5-0add-16deg-cosolv-none-bathSolv-none-0wt-75s-N2-1800s_run2",
+        "high": "17p5-0add-16deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s",
+        "levels": [
+          "75",
+          "90"
+        ],
+        "age_days": [
+          10.0,
+          10.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          522.3998984949703,
+          362.22252573708414
+        ],
+        "Pore Fraction Mean": [
+          0.31398120781044975,
+          0.3512066365103945
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.31398120781044975,
+          0.3512066365103945
+        ],
+        "Coupon Humidity Mean": [
+          4.77,
+          4.61
+        ],
+        "Thickness Mean": [
+          140.04909366780817,
+          138.87986928327848
+        ]
+      },
+      {
+        "campaign": "2026-09-30",
+        "low": "17p5-0add-15deg-cosolv-none-bathSolv-none-0wt-200s-NoN2-1800s",
+        "high": "17p5-0add-15deg-cosolv-none-bathSolv-none-0wt-400s-NoN2-1800s",
+        "levels": [
+          "200",
+          "400"
+        ],
+        "age_days": [
+          10.0,
+          10.0
+        ],
+        "stock": [
+          "2026-09-29 bottle",
+          "2026-09-29 bottle"
+        ],
+        "toe": [
+          "True",
+          "False"
+        ],
+        "Elastic Modulus Mean": [
+          340.70013142916883,
+          429.6566825298599
+        ],
+        "Pore Fraction Mean": [
+          0.3778957434117438,
+          0.40570497784520604
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.38864854220305256,
+          0.40570497784520604
+        ],
+        "Coupon Humidity Mean": [
+          31.29,
+          33.13
+        ],
+        "Thickness Mean": [
+          132.00183776596518,
+          138.64219809164047
+        ]
+      },
+      {
+        "campaign": "2026-10-30",
+        "low": "17p5-0add-17deg-cosolv-none-bathSolv-none-0wt-75s-NoN2-1800s",
+        "high": "17p5-0add-17deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s",
+        "levels": [
+          "75",
+          "120"
+        ],
+        "age_days": [
+          5.0,
+          4.0
+        ],
+        "stock": [
+          "2026-10-29 bottle",
+          "2026-10-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "True"
+        ],
+        "Elastic Modulus Mean": [
+          499.7695631287643,
+          562.2723022024576
+        ],
+        "Pore Fraction Mean": [
+          0.32874536804887267,
+          0.3181921991095171
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.32874536804887267,
+          0.35095409294629515
+        ],
+        "Coupon Humidity Mean": [
+          45.09,
+          38.5
+        ],
+        "Thickness Mean": [
+          148.0529694454121,
+          132.66997598631372
+        ]
+      },
+      {
+        "campaign": "2026-10-30",
+        "low": "17p5-0add-17deg-cosolv-none-bathSolv-none-0wt-75s-NoN2-1800s_run3",
+        "high": "17p5-0add-17deg-cosolv-none-bathSolv-none-0wt-120s-NoN2-1800s",
+        "levels": [
+          "75",
+          "120"
+        ],
+        "age_days": [
+          5.0,
+          4.0
+        ],
+        "stock": [
+          "2026-10-29 bottle",
+          "2026-10-29 bottle"
+        ],
+        "toe": [
+          "False",
+          "True"
+        ],
+        "Elastic Modulus Mean": [
+          424.08679353376994,
+          562.2723022024576
+        ],
+        "Pore Fraction Mean": [
+          0.353797968313885,
+          0.3181921991095171
+        ],
+        "Pore Fraction Unsubtracted Mean": [
+          0.353797968313885,
+          0.35095409294629515
+        ],
+        "Coupon Humidity Mean": [
+          43.41,
+          38.5
+        ],
+        "Thickness Mean": [
+          148.71917868508936,
+          132.66997598631372
+        ]
+      }
+    ],
+    "mixing_temp": [],
+    "pullcast_speed": [],
+    "nips_bath_wait_time": [],
+    "nitrogen": []
+  },
+  "november_validation_independent_casts": [
+    {
+      "group": [
+        "V1"
+      ],
+      "count": 3,
+      "Elastic Modulus Mean": {
+        "n": 3,
+        "min": 432.4115124749394,
+        "median": 526.7928432428837,
+        "max": 769.1270531605613
+      },
+      "Pore Fraction Mean": {
+        "n": 3,
+        "min": 0.2257684757023655,
+        "median": 0.2849987519031346,
+        "max": 0.3661720966782222
+      },
+      "Pore Fraction Unsubtracted Mean": {
+        "n": 3,
+        "min": 0.2257684757023655,
+        "median": 0.3185905836272957,
+        "max": 0.3661720966782222
+      },
+      "Coupon Humidity Mean": {
+        "n": 3,
+        "min": 3.63,
+        "median": 3.64,
+        "max": 3.69
+      },
+      "Thickness Mean": {
+        "n": 3,
+        "min": 138.16742658787683,
+        "median": 139.60955204902717,
+        "max": 140.6904803914189
+      },
+      "positions_passing": {
+        "False": 2,
+        "True": 4
+      },
+      "experiments": [
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V1_rep1",
+          "Elastic Modulus Mean": 769.1270531605613,
+          "Pore Fraction Mean": 0.2257684757023655,
+          "Pore Fraction Unsubtracted Mean": 0.2257684757023655,
+          "Coupon Humidity Mean": 3.69,
+          "Thickness Mean": 140.6904803914189,
+          "exclusions": "1 failed due to yield point (bp1) likely misplaced"
+        },
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V1_rep2",
+          "Elastic Modulus Mean": 432.4115124749394,
+          "Pore Fraction Mean": 0.3661720966782222,
+          "Pore Fraction Unsubtracted Mean": 0.3661720966782222,
+          "Coupon Humidity Mean": 3.63,
+          "Thickness Mean": 139.60955204902717,
+          "exclusions": "1 failed due to insufficient data to fit"
+        },
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V1_rep3",
+          "Elastic Modulus Mean": 526.7928432428837,
+          "Pore Fraction Mean": 0.2849987519031346,
+          "Pore Fraction Unsubtracted Mean": 0.3185905836272957,
+          "Coupon Humidity Mean": 3.64,
+          "Thickness Mean": 138.16742658787683,
+          "exclusions": ""
+        }
+      ]
+    },
+    {
+      "group": [
+        "V2"
+      ],
+      "count": 5,
+      "Elastic Modulus Mean": {
+        "n": 4,
+        "min": 620.2532162652849,
+        "median": 679.4171811518592,
+        "max": 1415.2203317493097
+      },
+      "Pore Fraction Mean": {
+        "n": 4,
+        "min": 0.2865015436087159,
+        "median": 0.33733048474981564,
+        "max": 0.3663793544058747
+      },
+      "Pore Fraction Unsubtracted Mean": {
+        "n": 4,
+        "min": 0.2865015436087159,
+        "median": 0.33753476427948437,
+        "max": 0.3737313575510782
+      },
+      "Coupon Humidity Mean": {
+        "n": 4,
+        "min": 5.18,
+        "median": 6.220000000000001,
+        "max": 6.78
+      },
+      "Thickness Mean": {
+        "n": 5,
+        "min": 65.77998829963549,
+        "median": 93.07073280393604,
+        "max": 143.5825104251427
+      },
+      "positions_passing": {
+        "False": 5,
+        "True": 5
+      },
+      "experiments": [
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V2_rep1",
+          "Elastic Modulus Mean": 1415.2203317493097,
+          "Pore Fraction Mean": 0.2865015436087159,
+          "Pore Fraction Unsubtracted Mean": 0.2865015436087159,
+          "Coupon Humidity Mean": 5.18,
+          "Thickness Mean": 131.78072848166966,
+          "exclusions": "1 failed due to insufficient data to fit"
+        },
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V2_rep2",
+          "Elastic Modulus Mean": null,
+          "Pore Fraction Mean": null,
+          "Pore Fraction Unsubtracted Mean": null,
+          "Coupon Humidity Mean": null,
+          "Thickness Mean": 93.07073280393604,
+          "exclusions": "1 failed due to insufficient data to fit; 1 failed due to plateau slope >= elastic modulus, no real transition"
+        },
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V2_rep3",
+          "Elastic Modulus Mean": 702.2682121686545,
+          "Pore Fraction Mean": 0.3659707953465373,
+          "Pore Fraction Unsubtracted Mean": 0.3737313575510782,
+          "Coupon Humidity Mean": 5.82,
+          "Thickness Mean": 143.5825104251427,
+          "exclusions": ""
+        },
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V2_rep4",
+          "Elastic Modulus Mean": 656.5661501350638,
+          "Pore Fraction Mean": 0.3663793544058747,
+          "Pore Fraction Unsubtracted Mean": 0.3663793544058747,
+          "Coupon Humidity Mean": 6.62,
+          "Thickness Mean": 65.77998829963549,
+          "exclusions": "1 failed due to insufficient data to fit"
+        },
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V2_rep5",
+          "Elastic Modulus Mean": 620.2532162652849,
+          "Pore Fraction Mean": 0.30869017415309397,
+          "Pore Fraction Unsubtracted Mean": 0.30869017415309397,
+          "Coupon Humidity Mean": 6.78,
+          "Thickness Mean": 70.872160377972,
+          "exclusions": "1 failed due to insufficient data to fit"
+        }
+      ]
+    },
+    {
+      "group": [
+        "V3"
+      ],
+      "count": 4,
+      "Elastic Modulus Mean": {
+        "n": 4,
+        "min": 443.6003049228849,
+        "median": 782.6952214947719,
+        "max": 937.4776490620586
+      },
+      "Pore Fraction Mean": {
+        "n": 4,
+        "min": 0.2194557545184463,
+        "median": 0.23909678591009098,
+        "max": 0.2718235944978257
+      },
+      "Pore Fraction Unsubtracted Mean": {
+        "n": 4,
+        "min": 0.2194557545184463,
+        "median": 0.23909678591009098,
+        "max": 0.2718235944978257
+      },
+      "Coupon Humidity Mean": {
+        "n": 3,
+        "min": 11.06,
+        "median": 11.61,
+        "max": 11.61
+      },
+      "Thickness Mean": {
+        "n": 4,
+        "min": 131.85835254711128,
+        "median": 147.78003898799324,
+        "max": 156.19688573290392
+      },
+      "positions_passing": {
+        "True": 5,
+        "False": 3
+      },
+      "experiments": [
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V3_rep1",
+          "Elastic Modulus Mean": 712.471502177097,
+          "Pore Fraction Mean": 0.245660049313057,
+          "Pore Fraction Unsubtracted Mean": 0.245660049313057,
+          "Coupon Humidity Mean": 11.61,
+          "Thickness Mean": 144.63020166528628,
+          "exclusions": ""
+        },
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V3_rep2",
+          "Elastic Modulus Mean": 443.6003049228849,
+          "Pore Fraction Mean": 0.2194557545184463,
+          "Pore Fraction Unsubtracted Mean": 0.2194557545184463,
+          "Coupon Humidity Mean": 11.61,
+          "Thickness Mean": 156.19688573290392,
+          "exclusions": "1 failed due to poor plateau fit (early)"
+        },
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V3_rep3",
+          "Elastic Modulus Mean": 852.9189408124469,
+          "Pore Fraction Mean": 0.232533522507125,
+          "Pore Fraction Unsubtracted Mean": 0.232533522507125,
+          "Coupon Humidity Mean": 11.06,
+          "Thickness Mean": 131.85835254711128,
+          "exclusions": "1 failed due to yield point (bp1) likely misplaced"
+        },
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V3_rep4",
+          "Elastic Modulus Mean": 937.4776490620586,
+          "Pore Fraction Mean": 0.2718235944978257,
+          "Pore Fraction Unsubtracted Mean": 0.2718235944978257,
+          "Coupon Humidity Mean": null,
+          "Thickness Mean": 150.9298763107002,
+          "exclusions": "1 failed due to yield point (bp1) likely misplaced"
+        }
+      ]
+    },
+    {
+      "group": [
+        "V4"
+      ],
+      "count": 3,
+      "Elastic Modulus Mean": {
+        "n": 2,
+        "min": 590.5107896019288,
+        "median": 844.1990672234493,
+        "max": 1097.88734484497
+      },
+      "Pore Fraction Mean": {
+        "n": 2,
+        "min": 0.2455951659926468,
+        "median": 0.3069635316914364,
+        "max": 0.3683318973902261
+      },
+      "Pore Fraction Unsubtracted Mean": {
+        "n": 2,
+        "min": 0.2455951659926468,
+        "median": 0.3069635316914364,
+        "max": 0.3683318973902261
+      },
+      "Coupon Humidity Mean": {
+        "n": 2,
+        "min": 3.65,
+        "median": 3.76,
+        "max": 3.87
+      },
+      "Thickness Mean": {
+        "n": 3,
+        "min": 137.23790820315634,
+        "median": 138.79242392983127,
+        "max": 139.57493189119083
+      },
+      "positions_passing": {
+        "True": 3,
+        "False": 3
+      },
+      "experiments": [
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V4_rep1",
+          "Elastic Modulus Mean": 590.5107896019288,
+          "Pore Fraction Mean": 0.3683318973902261,
+          "Pore Fraction Unsubtracted Mean": 0.3683318973902261,
+          "Coupon Humidity Mean": 3.87,
+          "Thickness Mean": 138.79242392983127,
+          "exclusions": ""
+        },
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V4_rep2",
+          "Elastic Modulus Mean": null,
+          "Pore Fraction Mean": null,
+          "Pore Fraction Unsubtracted Mean": null,
+          "Coupon Humidity Mean": null,
+          "Thickness Mean": 137.23790820315634,
+          "exclusions": "2 failed due to insufficient data to fit"
+        },
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V4_rep3",
+          "Elastic Modulus Mean": 1097.88734484497,
+          "Pore Fraction Mean": 0.2455951659926468,
+          "Pore Fraction Unsubtracted Mean": 0.2455951659926468,
+          "Coupon Humidity Mean": 3.65,
+          "Thickness Mean": 139.57493189119083,
+          "exclusions": "1 failed due to yield point (bp1) likely misplaced"
+        }
+      ]
+    },
+    {
+      "group": [
+        "V5"
+      ],
+      "count": 3,
+      "Elastic Modulus Mean": {
+        "n": 3,
+        "min": 536.0117166706466,
+        "median": 715.2781200041295,
+        "max": 755.6358557279278
+      },
+      "Pore Fraction Mean": {
+        "n": 3,
+        "min": 0.2543622000151145,
+        "median": 0.2673918413079844,
+        "max": 0.2719677267987877
+      },
+      "Pore Fraction Unsubtracted Mean": {
+        "n": 3,
+        "min": 0.2673918413079844,
+        "median": 0.2886176668606939,
+        "max": 0.3430129621624798
+      },
+      "Coupon Humidity Mean": {
+        "n": 3,
+        "min": 25.95,
+        "median": 28.09,
+        "max": 30.13
+      },
+      "Thickness Mean": {
+        "n": 3,
+        "min": 129.1889891508869,
+        "median": 140.2066814502896,
+        "max": 140.34537006004535
+      },
+      "positions_passing": {
+        "False": 2,
+        "True": 4
+      },
+      "experiments": [
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V5_rep1",
+          "Elastic Modulus Mean": 715.2781200041295,
+          "Pore Fraction Mean": 0.2673918413079844,
+          "Pore Fraction Unsubtracted Mean": 0.2673918413079844,
+          "Coupon Humidity Mean": 25.95,
+          "Thickness Mean": 140.34537006004535,
+          "exclusions": "1 failed due to yield point (bp1) likely misplaced"
+        },
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V5_rep2",
+          "Elastic Modulus Mean": 755.6358557279278,
+          "Pore Fraction Mean": 0.2719677267987877,
+          "Pore Fraction Unsubtracted Mean": 0.2886176668606939,
+          "Coupon Humidity Mean": 28.09,
+          "Thickness Mean": 140.2066814502896,
+          "exclusions": ""
+        },
+        {
+          "name": "primospire-reproducibility-2026-11-24_primospire-water_V5_rep3",
+          "Elastic Modulus Mean": 536.0117166706466,
+          "Pore Fraction Mean": 0.2543622000151145,
+          "Pore Fraction Unsubtracted Mean": 0.3430129621624798,
+          "Coupon Humidity Mean": 30.13,
+          "Thickness Mean": 129.1889891508869,
+          "exclusions": "1 failed due to insufficient data to fit"
+        }
+      ]
+    }
+  ]
+}

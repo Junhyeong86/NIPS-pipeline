@@ -1,0 +1,80 @@
+[2026-12-09 00:17:04] [master_processing] active branches: ['curve_segmentation', 'image_processing']
+
+[2026-12-09 00:17:09] server listening on 169.254.230.148:8000. Ctrl+C to stop.
+
+[2026-12-09 00:17:10] Traceback (most recent call last):
+[2026-12-09 00:17:10]   File "C:\Users\opentrons\Documents\Auto-Membranes\src\pipeline\run_loop.py", line 1122, in <module>
+    [2026-12-09 00:17:10] _start_campaign()
+
+[2026-12-09 00:17:10]   File "C:\Users\opentrons\Documents\Auto-Membranes\src\pipeline\run_loop.py", line 1083, in _start_campaign
+    [2026-12-09 00:17:10] first_params = _load_resume_params_for_campaign(d)
+
+                   [2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+[2026-12-09 00:17:10] ^
+
+[2026-12-09 00:17:10]   File "C:\Users\opentrons\Documents\Auto-Membranes\src\pipeline\run_loop.py", line 664, in _load_resume_params_for_campaign
+    [2026-12-09 00:17:10] raise FileNotFoundError(
+
+[2026-12-09 00:17:10] FileNotFoundError
+[2026-12-09 00:17:10] : 
+[2026-12-09 00:17:10] Cannot continue campaign 2026-12-09: missing/empty C:\Users\opentrons\Documents\Auto-Membranes\data\results\begins_2026-12-09\llm.csv
+
+[2026-12-09 00:17:39] [master_processing] active branches: ['curve_segmentation', 'image_processing']
+
+[2026-12-09 00:17:44] server listening on 169.254.230.148:8000. Ctrl+C to stop.
+
+[2026-12-09 00:17:44] Recovering incomplete pipeline condition: 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run5
+
+[2026-12-09 00:17:44] 
+[1/5] organising files...
+
+[2026-12-09 00:17:44] [RESUME] continuing existing condition: 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run5
+
+[2026-12-09 00:17:44] [START] condition=18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run5
+
+[2026-12-09 00:17:44] [2/5] processing pipeline for: 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run5
+
+[2026-12-09 00:17:44] [3/5] generating initial report...
+
+[2026-12-09 00:17:44] [5/5] next params: {'mixing_temp': 65, 'bath_temp': 12, 'pullcast_speed': 10, 'nitrogen': True, 'coupon_to_bath_wait_time': 90, 'nips_bath_wait_time': 1800, 'polymer_wt': 18.0, 'additive_wt': 0.0, 'polymer_type': 'Primospire', 'solvent_type': 'NMP', 'cosolvent_type': 'none', 'nips_bath_solvent': 'none', 'nips_bath_solvent_wt_percent': 0.0, 'stock_metadata': {'polymer_stock_wt_percent': 21.0, 'additive_stock_polymer_wt_percent': 17.0, 'additive_stock_additive_wt_percent': 4.0, 'stock_mode': 'two_bottle'}}
+
+[2026-12-09 00:17:46] [robot] destination=http://169.254.46.48:8000/health stage=preflight attempt=1 error=<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>
+
+[2026-12-09 00:17:46] [robot] stage=preflight retry_in=375s timeout=60s
+
+[2026-12-09 00:18:48] 
+stopping server...
+
