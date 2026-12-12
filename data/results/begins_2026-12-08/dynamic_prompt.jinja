@@ -329,18 +329,12 @@ The unresolved question remains whether the current V1 operating procedure can p
 
 If the new cast has adequate coverage, credible thickness, at least two stable paired location fits, and a conclusion robust to toe/BP1 sensitivity, use it as a provisional V1 anchor under the operating procedure actually used. Then consider one 14 C first-bath comparison with all other V1 settings held fixed: structural demixing predicts E down and possibly F up; enhanced extraction predicts E up with F near unchanged; F direction remains open. E down/F up is not a joint gain; robust E up with F preserved is a possible joint gain. A small, mixed or fit-sensitive result stops the temperature branch. If coverage is poor, thickness is implausible, fewer than two fits are stable, or fit sensitivity changes the conclusion, make no recipe inference and stop V1 repeats until a specific correctable aspiration issue is addressed. Do not automatically try 19 wt% or another timing comparison.
 
-The loop has no prompt-level no-op: a parseable parameter object proceeds through health preflight and physical submission. To correct the immediate parser exception while enabling this one operator-authorized restart, the next LLM response must be exactly one JSON object with the eight selectable keys and values below, with no surrounding prose. This is a real V1 submission if the operator reruns the loop. After this one submission, apply the outcome rules above; do not repeat V1 automatically. If no scientifically eligible condition remains, withhold JSON and treat the resulting parser stop as a loop-control limitation, not a reason to invent another physical condition.
+The one-time V1 JSON was returned on the operator's rerun and generated acknowledged run16 request f42b9843-2344-4cd7-9179-b805d33002e9 at 15:16:03 (duplicate=False); the camera recording started. This one-time instruction is consumed. Do not return the V1 object again.
 
-Required immediate JSON response:
-{
-  "mixing_temp": 65,
-  "bath_temp": 12,
-  "pullcast_speed": 10,
-  "nitrogen": true,
-  "coupon_to_bath_wait_time": 90,
-  "nips_bath_wait_time": 1800,
-  "polymer_wt": 18.0,
-  "additive_wt": 0.0
-}
+### Current status — run16 V1 check pending
+
+Run16 is the single targeted V1 coverage/fit check, holding the full V1 settings fixed: 18 wt% PrimoSpire from the confirmed 21 wt% stock with pure NMP dilution, additive 0, no cosolvent, water first bath with 0 wt% added solvent, 65 C mixing, 10 mm/s casting, N2 commanded on for 90 s before immersion, 12 C first bath for 1,800 s, and the separate existing 30-minute second bath. The request is acknowledged and camera recording started, but no run16 specimen data or result is saved yet. Keep actual N2 supply/delivery and coupon/ambient RH as separate observed fields; missing values are unknown. The aspiration-code revision at runtime and aspirated volume remain unverified.
+
+After run16 is saved, review image coverage, thickness, paired valid fit count and toe/BP1 sensitivity. If coverage is adequate, thickness credible, at least two paired fits stable and the conclusion robust to toe/BP1 handling, treat this as a provisional V1 anchor under the same recorded operating procedure and return one 14 C first-bath comparison JSON, changing only bath_temp to 14. The competing explanations predict E down/possibly F up versus E up/F near unchanged; keep F direction open. E down/F up is not a joint gain; robust E up with F preserved is a possible joint gain. Small, mixed or fit-sensitive outcomes stop the branch. If run16 has poor coverage/no membrane, implausible thickness, fewer than two stable fits, or decision-changing fit sensitivity, make no process inference and return no parameter JSON; stop same-condition repeats until a specific correctable aspiration issue is established. This avoids an uninformative cast; the current parser will raise its no-params error on that deliberate stop, which is a loop-control limitation and not evidence about the robot.
 
 {{ ranges }}
