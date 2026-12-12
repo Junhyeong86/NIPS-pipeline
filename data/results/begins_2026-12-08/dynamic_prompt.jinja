@@ -321,4 +321,26 @@ The quality report uses the 22:45:42 image and describes membrane only over left
 
 **Next scientific choice.** No new recipe condition is eligible until aspiration is controlled and a covered, fit-stable V1 reference exists. If run15 is reprocessed after operator-controlled recovery, preserve the same no-inference judgment and do not issue a placeholder JSON. Once a documented aspiration method produces adequate coverage, credible thickness, at least two stable paired fits and a conclusion robust to toe/BP1 handling, that cast may be a provisional reference under the same method; one cast is not manufacturing reproducibility. Only then consider one 14 C first-bath comparison under that same method. Structural demixing predicts E down/possibly F up; enhanced extraction predicts E up/F near unchanged; F direction stays open. E down/F up is not a joint gain; robust E up with F preserved is a possible gain; small, mixed or fit-sensitive outcomes stop. Do not automatically repeat 12 C/60 s or compare with earlier 14 C across unknown aspiration revisions. If no condition is eligible, withhold parameter JSON even if the recommendation parser raises an error; do not present a physically submitted condition as a holding choice.
 
+### December 12, 2026 — run15 resume retried; one targeted V1 check selected
+
+The newest log (run_2026-12-12_14-55.log) shows the operator restarted the loop. At 14:55:49 it resumed the incomplete run15 pipeline and reused saved run15 measurements and images; it did not record new specimen acquisitions. The recommendation again returned no JSON, and at 14:56:18 _extract_next_params raised ValueError. The checkpoint still has only files_saved, branches_processed, and results_attached; there is no saved recommendation or new run16 request. This confirms a prompt/parser mismatch, not new scientific evidence or a robot communication diagnosis.
+
+The unresolved question remains whether the current V1 operating procedure can produce adequate coupon coverage and stable paired fits. The operator has described intermittent insufficient aspiration, but no specific aspiration correction, aspirated volume, or runtime code revision is confirmed. A single targeted V1 check has enough decision value to test for an interpretable covered film that could anchor the next factor comparison; it will not establish an aspiration mechanism or manufacturing reproducibility. On the next recommendation only, hold the full V1 recipe fixed: 18 wt% PrimoSpire from the confirmed 21 wt% stock, pure NMP dilution, zero additive, no cosolvent, water first bath with 0 wt% added solvent, 65 C mixing, 10 mm/s casting, N2 commanded on for 90 s before immersion, 12 C for 1,800 s in the first bath, and the separate existing 30-minute second bath. Keep measured coupon/ambient RH, operator-confirmed N2 supply, commanded N2 and actual delivery distinct; missing values remain unknown.
+
+If the new cast has adequate coverage, credible thickness, at least two stable paired location fits, and a conclusion robust to toe/BP1 sensitivity, use it as a provisional V1 anchor under the operating procedure actually used. Then consider one 14 C first-bath comparison with all other V1 settings held fixed: structural demixing predicts E down and possibly F up; enhanced extraction predicts E up with F near unchanged; F direction remains open. E down/F up is not a joint gain; robust E up with F preserved is a possible joint gain. A small, mixed or fit-sensitive result stops the temperature branch. If coverage is poor, thickness is implausible, fewer than two fits are stable, or fit sensitivity changes the conclusion, make no recipe inference and stop V1 repeats until a specific correctable aspiration issue is addressed. Do not automatically try 19 wt% or another timing comparison.
+
+The loop has no prompt-level no-op: a parseable parameter object proceeds through health preflight and physical submission. To correct the immediate parser exception while enabling this one operator-authorized restart, the next LLM response must be exactly one JSON object with the eight selectable keys and values below, with no surrounding prose. This is a real V1 submission if the operator reruns the loop. After this one submission, apply the outcome rules above; do not repeat V1 automatically. If no scientifically eligible condition remains, withhold JSON and treat the resulting parser stop as a loop-control limitation, not a reason to invent another physical condition.
+
+Required immediate JSON response:
+{
+  "mixing_temp": 65,
+  "bath_temp": 12,
+  "pullcast_speed": 10,
+  "nitrogen": true,
+  "coupon_to_bath_wait_time": 90,
+  "nips_bath_wait_time": 1800,
+  "polymer_wt": 18.0,
+  "additive_wt": 0.0
+}
+
 {{ ranges }}
