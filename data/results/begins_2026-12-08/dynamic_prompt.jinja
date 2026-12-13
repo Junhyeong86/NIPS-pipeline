@@ -17,13 +17,59 @@ evidence. For the setup in this template keep N2 on. An off-branch comparison
 needs a later explicit decision because the cap and flow also change. Concentration below the
 stock implies dilution, while undiluted stock bypasses heated mixing.
 
-## Current recommendation — December 13, 2026, after the run17 result
+## Current recommendation — December 13, 2026, lower bottle aspiration heights
 
-**Hold the campaign. Run17 used the one V1 verification and no further condition is eligible
-on the saved evidence.** On a replay of run17, respond in plain text with the failed coverage
-check, the procedure uncertainty and the hold. Emit no JSON object, example or placeholder.
-The existing parser raises ValueError on a hold. The 03:34:45 Toronto log records that error
-after results were attached, with no recommendation saved and no run18 request.
+The operator chose one new V1 coverage verification after restoring the bottle aspiration
+height to 1 mm above the defined well bottom in slots 6 (pure NMP) and 9 (polymer stock).
+Both bottle draws were at 3 mm in the immediately preceding checkout revision. The operator
+will load and restart the OT-2. The local edit retains the 100 uL/s pure-NMP draw (151 uL),
+the 3 uL/s stock draw (849 uL), and the stock's 30 s submerged pause before tip lift.
+The final mixed-solution draw from slot 11 remains a single draw at 3 mm. These are
+commanded settings. Controller deployment, actual clearance and delivered volume require
+separate evidence.
+
+**For the single resume from
+18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run17, choose one V1 verification.**
+The last run17 checkpoint has results attached and no next recipe or run18 request.
+This operator-authorized check supersedes the previous hold for that exact resume.
+If a follow-up request already exists, wait for its result and issue no duplicate.
+When recommending this cast from run17, return this exact single parameter object:
+
+```json
+{"mixing_temp":65,"bath_temp":12,"pullcast_speed":10,"nitrogen":true,"coupon_to_bath_wait_time":90,"nips_bath_wait_time":1800,"polymer_wt":18.0,"additive_wt":0.0}
+```
+
+This check asks whether the lower bottle positions yield adequate pickup and deposition
+for a usable V1 film, with chemistry, cast and bath settings held fixed. Lowering the bottle
+positions may help the tip opening remain submerged. The checkout changes both bottle draws
+together, the loaded run17 height is unverified, and a short final pickup, weak delivery,
+wetting or later handling can still affect coverage. A single cast cannot identify which
+bottle draw mattered, quantify volumes, or establish manufacturing reproducibility.
+
+**After acceptance, this V1 choice is consumed.** Assess the first linked result for visible
+pickup and dispensed bead when the footage is informative, final coverage at the measured sites,
+credible thickness, at least two stable paired E/F fits, and decision-changing toe/BP1 sensitivity.
+Use the protocol revision or operator confirmation to establish the aspiration procedure
+and keep measured RH, commanded N2, operator-confirmed supply and actual delivery distinct.
+A usable film can be a provisional V1 reference. If the lower-height procedure is documented
+and can be matched, choose one 14 C first-bath contrast while holding all other V1 settings
+fixed. Warming could lower E and possibly raise F through increased collapse space, or
+increase E with little F change through enhanced solvent extraction. F direction remains
+open. A robust gain in one objective with the other preserved is a candidate for independent
+confirmation when it can change selection. Small, mixed, unusable or fit-sensitive results
+end that branch.
+
+If the coverage or fits fail, stop same-condition repeats and make no recipe inference.
+If acquisition or provenance is incomplete, hold until it can be assessed and matched.
+Do not reopen concentration or prebath exploration based on the result of a failed check.
+On a hold, explain the reason in plain text and emit no parameter object, example or
+placeholder. The existing parser can report a no-parameter ValueError and submits no
+next recipe on such a response. Apply the parameter output format only to eligible casts.
+
+### Run17 evidence before the lower-height verification
+
+The December 13 log records the no-parameter error at 03:34:45 Toronto after results
+were attached. No subsequent request or recommendation was saved at that checkpoint.
 
 The acknowledged V1 request 9ab35a89-fb66-4534-ad35-ff7c8334a848 completed as one cast with
 baseline specimens 193-196 and test sites 197-200. The 03:11:12 quality image and the final
@@ -56,17 +102,6 @@ Run11 yielded four valid site fits. The visible bead difference predates immersi
 final placement. Prioritize checking the final mixed-solution pickup and delivery at the
 coupon. The camera does not resolve the full liquid column or establish delivered volume.
 Wetting, spreading and later film handling can still affect final coverage.
-
-**Next decision:** Ask what procedure was executed and what observation can discriminate
-short stock or solvent pickup from loss during final transfer, deposition or placement.
-If the revised procedure was absent, documented deployment may justify a targeted check.
-If it was used, require new operator evidence about a specific correctable cause before
-considering any repeat. A verification must have decision value and a stopping rule.
-Defer the 14 C bath contrast until a V1 cast gives covered test sites, credible thickness
-and stable paired E/F fits under a procedure that can be matched. Warming could lower E
-and possibly raise F through increased collapse space, or increase E with little F change
-through enhanced extraction. The F direction remains open. Run17 cannot test either
-mechanism. Do not reopen concentration or prebath exploration based on this result.
 
 ## Historical evidence and earlier decisions
 
