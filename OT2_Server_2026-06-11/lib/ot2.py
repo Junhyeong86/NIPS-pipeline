@@ -225,6 +225,10 @@ class OT2:
         else:
             z = self.var["positional"]["bot_margin_general"] + bot_adj
 
+        # change the z coordinate while aspirating the solution and solvent
+        if slot_no in (6, 9):
+            z -= 2
+
         self.pipette.aspirate(vol, rate=asp_rate, location=well.bottom(z=z))
 
         aspiration_delay = self.var[viscosity]["asp_delay"]
