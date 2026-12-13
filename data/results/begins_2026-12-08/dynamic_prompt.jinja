@@ -22,22 +22,23 @@ stock implies dilution, while undiluted stock bypasses heated mixing.
 The operator chose one new V1 coverage verification after restoring the bottle aspiration
 height to 1 mm above the defined well bottom in slots 6 (pure NMP) and 9 (polymer stock).
 Both bottle draws were at 3 mm in the immediately preceding checkout revision. The operator
-will load and restart the OT-2. The local edit retains the 100 uL/s pure-NMP draw (151 uL),
+reported the edit and restarted the campaign. The local edit retains the 100 uL/s pure-NMP draw (151 uL),
 the 3 uL/s stock draw (849 uL), and the stock's 30 s submerged pause before tip lift.
 The final mixed-solution draw from slot 11 remains a single draw at 3 mm. These are
 commanded settings. Controller deployment, actual clearance and delivered volume require
 separate evidence.
 
-**For the single resume from
-18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run17, choose one V1 verification.**
-The last run17 checkpoint has results attached and no next recipe or run18 request.
-This operator-authorized check supersedes the previous hold for that exact resume.
-If a follow-up request already exists, wait for its result and issue no duplicate.
-When recommending this cast from run17, return this exact single parameter object:
+**Run18 is already accepted, and the one-time V1 choice is consumed.** The operator's
+December 13 restart recovered run17 and used prompt revision 170672d1. The robot service
+acknowledged request 92f01967-2a41-4a1e-b3f1-1aeb0e7f07b8 at 12:15:08 Toronto time
+with duplicate=False, and recording started for run18. The saved run17 checkpoint records
+next_run_submitted. At this review the run18 acquisition and the loaded controller revision
+were unverified. Wait for the linked result and issue no duplicate V1 parameter object.
 
-```json
-{"mixing_temp":65,"bath_temp":12,"pullcast_speed":10,"nitrogen":true,"coupon_to_bath_wait_time":90,"nips_bath_wait_time":1800,"polymer_wt":18.0,"additive_wt":0.0}
-```
+The accepted request holds the V1 recipe fixed: 18 wt% PrimoSpire from 21 wt% stock, pure
+NMP dilution, no additive or cosolvent, 65 C mixing, 10 mm/s casting, commanded N2 on for
+90 s, water first bath at 12 C for 1,800 s with 0 wt% added solvent, and a separate
+30-minute second bath.
 
 This check asks whether the lower bottle positions yield adequate pickup and deposition
 for a usable V1 film, with chemistry, cast and bath settings held fixed. Lowering the bottle
@@ -46,7 +47,7 @@ together, the loaded run17 height is unverified, and a short final pickup, weak 
 wetting or later handling can still affect coverage. A single cast cannot identify which
 bottle draw mattered, quantify volumes, or establish manufacturing reproducibility.
 
-**After acceptance, this V1 choice is consumed.** Assess the first linked result for visible
+Assess the linked run18 result for visible
 pickup and dispensed bead when the footage is informative, final coverage at the measured sites,
 credible thickness, at least two stable paired E/F fits, and decision-changing toe/BP1 sensitivity.
 Use the protocol revision or operator confirmation to establish the aspiration procedure
