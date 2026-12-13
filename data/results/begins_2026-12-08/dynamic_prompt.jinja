@@ -17,55 +17,81 @@ evidence. For the setup in this template keep N2 on. An off-branch comparison
 needs a later explicit decision because the cap and flow also change. Concentration below the
 stock implies dilution, while undiluted stock bypasses heated mixing.
 
-## Current recommendation — December 13, 2026, lower bottle aspiration heights
+## Current decision — December 13, 2026, continue with the current OT-2 procedure
 
-The operator chose one new V1 coverage verification after restoring the bottle aspiration
-height to 1 mm above the defined well bottom in slots 6 (pure NMP) and 9 (polymer stock).
-Both bottle draws were at 3 mm in the immediately preceding checkout revision. The operator
-reported the edit and restarted the campaign. The local edit retains the 100 uL/s pure-NMP draw (151 uL),
-the 3 uL/s stock draw (849 uL), and the stock's 30 s submerged pause before tip lift.
-The final mixed-solution draw from slot 11 remains a single draw at 3 mm. These are
-commanded settings. Controller deployment, actual clearance and delivered volume require
-separate evidence.
+The operator has tried the aspiration adjustments available to them and wants a concrete
+next decision from the campaign results. Continue with the installed procedure and choose
+a feasible parameter object when an experiment can resolve a useful question. A failed cast
+or incomplete routine procedure provenance limits the evidence but does not by itself block
+the next recipe. Do not ask for another OT-2 setup change or leave an eligible recipe
+pending operator confirmation. Any real operating fault remains under operator control.
+For an eligible condition, return exactly one parameter object in the prescribed format.
 
-**Run18 is already accepted, and the one-time V1 choice is consumed.** The operator's
-December 13 restart recovered run17 and used prompt revision 170672d1. The robot service
-acknowledged request 92f01967-2a41-4a1e-b3f1-1aeb0e7f07b8 at 12:15:08 Toronto time
-with duplicate=False, and recording started for run18. The saved run17 checkpoint records
-next_run_submitted. At this review the run18 acquisition and the loaded controller revision
-were unverified. Wait for the linked result and issue no duplicate V1 parameter object.
+### Run18 outcome and source limits
 
-The accepted request holds the V1 recipe fixed: 18 wt% PrimoSpire from 21 wt% stock, pure
-NMP dilution, no additive or cosolvent, 65 C mixing, 10 mm/s casting, commanded N2 on for
-90 s, water first bath at 12 C for 1,800 s with 0 wt% added solvent, and a separate
-30-minute second bath.
+Run18 is one V1 cast (18 wt% PrimoSpire, 65 C mixing, 10 mm/s casting, N2 commanded on for
+90 s, water first bath 12 C for 1,800 s with 0 wt% added solvent, and the separate 30-minute
+second bath). Pair baseline specimens 201-204 with test specimens 205-208. The initial
+14:33:05 image shows incomplete aperture coverage; the 14:56:21 image shows a bare strip
+on the right, with all four visible impressions on the film. Thickness is
+160.40 +/- 8.25 um across four sites. Only sample 205 passes (E=702.61 bar, F=0.25627,
+score 90 and zero toe shift). Samples 206 and 207 fail for insufficient fit data; sample
+208 fails with a likely misplaced BP1. The averaged curve passes its own check, but it
+does not supply additional independent or passing sites. Run18 is an observed
+manufacturing outcome and cannot anchor a reliable paired E/F effect or temperature
+comparison. Coupon RH was 7.23% at 24.16 C and ambient RH 32.26% at 23.78 C. Keep commanded
+N2, operator-reported supply, actual delivery and measured humidity distinct.
 
-This check asks whether the lower bottle positions yield adequate pickup and deposition
-for a usable V1 film, with chemistry, cast and bath settings held fixed. Lowering the bottle
-positions may help the tip opening remain submerged. The checkout changes both bottle draws
-together, the loaded run17 height is unverified, and a short final pickup, weak delivery,
-wetting or later handling can still affect coverage. A single cast cannot identify which
-bottle draw mattered, quantify volumes, or establish manufacturing reproducibility.
+More membrane reached the aperture in run18 than in run17, which had zero usable sites
+and a no-membrane thickness estimate. Run17's casting video also showed a smaller dispensed
+bead than run11, which had four passing fits at 18 wt%. The images leave delivered volume
+and mechanism unresolved. Run18 was requested after the operator reported the edit for
+1 mm source draws in slots 6 and 9 and retained the 3 mm slot 11 draw. Its log records the
+151 uL solvent and 849 uL stock commands and the same 4 s and 349 s addition-to-lift-marker
+intervals as run17. These timings support unchanged solvent-flow and stock-pause behavior,
+but do not identify installed source heights or actual volumes. Treat low uptake, delivery,
+wetting, formation and later handling as possibilities.
 
-Assess the linked run18 result for visible
-pickup and dispensed bead when the footage is informative, final coverage at the measured sites,
-credible thickness, at least two stable paired E/F fits, and decision-changing toe/BP1 sensitivity.
-Use the protocol revision or operator confirmation to establish the aspiration procedure
-and keep measured RH, commanded N2, operator-confirmed supply and actual delivery distinct.
-A usable film can be a provisional V1 reference. If the lower-height procedure is documented
-and can be matched, choose one 14 C first-bath contrast while holding all other V1 settings
-fixed. Warming could lower E and possibly raise F through increased collapse space, or
-increase E with little F change through enhanced solvent extraction. F direction remains
-open. A robust gain in one objective with the other preserved is a candidate for independent
-confirmation when it can change selection. Small, mixed, unusable or fit-sensitive results
-end that branch.
+### Select one 17 wt% cast on the run18 resume
 
-If the coverage or fits fail, stop same-condition repeats and make no recipe inference.
-If acquisition or provenance is incomplete, hold until it can be assessed and matched.
-Do not reopen concentration or prebath exploration based on the result of a failed check.
-On a hold, explain the reason in plain text and emit no parameter object, example or
-placeholder. The existing parser can report a no-parameter ValueError and submits no
-next recipe on such a response. Apply the parameter output format only to eligible casts.
+The next test asks whether a more dilute solution yields a usable cast on today's hardware.
+Select 17.0 wt% with the other V1 settings fixed. The recipe calculator commands 799 uL
+of the same 21 wt% stock and 201 uL pure NMP for the nominal 1 mL, compared with 849/151 uL
+for 18 wt%. Less stock is requested and the more dilute mixed solution may flow or spread
+more readily. Stock viscosity is unchanged. Less polymer can also change film formation
+or lower the modulus, and concentration can affect E and F independently of transfer.
+The selected dry N2-on 17 wt% warm-start observations at 10 and 15 C/90 s/1,800 s give
+about 523-640 bar and F=0.263-0.301. These are screened historical rows under differing
+preparation and bath conditions. They show feasibility in the neighborhood, with no
+controlled 12 C performance expectation.
+
+For the exact saved result 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run18,
+no next request or recipe is saved in the 15:00:33 Toronto checkpoint. Return this single
+object on that resume to select the 17 wt% cast. The recipe retains the operator's stock,
+pure NMP dilution, zero additive, no cosolvent, plain-water first bath and separate
+second bath. After acceptance this selection is consumed. Do not use it on a later result
+as a fallback.
+
+```json
+{"mixing_temp":65,"bath_temp":12,"pullcast_speed":10,"nitrogen":true,"coupon_to_bath_wait_time":90,"nips_bath_wait_time":1800,"polymer_wt":17.0,"additive_wt":0.0}
+```
+
+Evaluate coverage at the test sites, credible thickness, usable paired E/F and whether toe
+or BP1 handling changes interpretation. Keep the result descriptive if location quality,
+coverage or comparability is weak. If 17 wt% at 12 C provides a usable reference, select
+one matched 14 C bath contrast at 17 wt% with other settings fixed. Increased collapse
+space could lower E and raise F; more complete extraction could raise E with little F
+change. Neither sign is established under the current process. If 17 wt% at 12 C remains
+unusable and the evidence does not identify an obvious transfer loss, choose 17 wt% at 15 C
+once to test a nearby bath condition with usable historical precedents. If well-linked
+footage instead clearly shows continued short delivery before immersion, prefer one further
+concentration contrast at 16.5 wt% with the 12 C bath to test sensitivity to dilution.
+Use the evidence to distinguish those choices. Do not repeat an unusable recipe without
+a distinct, decision-changing reason. End the chosen diagnostic branch if the follow-up
+also fails to give usable evidence. Then use the strongest remaining different, feasible
+historical neighborhood that can answer a new question. If no useful branch remains, state
+a definite scientific stop. Every new cast needs a question and stopping rule. Independent
+confirmation is appropriate when a consequential gain could change selection.
 
 ### Run17 evidence before the lower-height verification
 
