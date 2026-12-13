@@ -52,7 +52,7 @@ intervals as run17. These timings support unchanged solvent-flow and stock-pause
 but do not identify installed source heights or actual volumes. Treat low uptake, delivery,
 wetting, formation and later handling as possibilities.
 
-### Select one 17 wt% cast on the run18 resume
+### Accepted 17 wt% cast on the run18 resume
 
 The next test asks whether a more dilute solution yields a usable cast on today's hardware.
 Select 17.0 wt% with the other V1 settings fixed. The recipe calculator commands 799 uL
@@ -65,16 +65,15 @@ about 523-640 bar and F=0.263-0.301. These are screened historical rows under di
 preparation and bath conditions. They show feasibility in the neighborhood, with no
 controlled 12 C performance expectation.
 
-For the exact saved result 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run18,
-no next request or recipe is saved in the 15:00:33 Toronto checkpoint. Return this single
-object on that resume to select the 17 wt% cast. The recipe retains the operator's stock,
-pure NMP dilution, zero additive, no cosolvent, plain-water first bath and separate
-second bath. After acceptance this selection is consumed. Do not use it on a later result
-as a fallback.
-
-```json
-{"mixing_temp":65,"bath_temp":12,"pullcast_speed":10,"nitrogen":true,"coupon_to_bath_wait_time":90,"nips_bath_wait_time":1800,"polymer_wt":17.0,"additive_wt":0.0}
-```
+The operator's restart recovered run18 using prompt revision 8b1095bc. At 15:49:41 Toronto
+on December 13 the robot service acknowledged the 17 wt% request
+7e1d8d71-d5ce-41da-920f-a3b9dca15aa2 with duplicate=False and recording began for
+17-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s. The run18 checkpoint records
+next_run_submitted. The accepted recipe uses 65 C mixing, 10 mm/s, 90 s commanded N2 and
+the 12 C, 1,800 s water first bath, with the existing stock and material settings and
+separate second bath. The launch record leaves physical completion and delivered volumes
+unverified. The 17 wt% selection has been consumed. Use the linked result when saved and
+issue no duplicate or fallback to that recipe.
 
 Evaluate coverage at the test sites, credible thickness, usable paired E/F and whether toe
 or BP1 handling changes interpretation. Keep the result descriptive if location quality,
