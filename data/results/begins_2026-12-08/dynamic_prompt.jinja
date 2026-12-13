@@ -17,59 +17,48 @@ evidence. For the setup in this template keep N2 on. An off-branch comparison
 needs a later explicit decision because the cap and flow also change. Concentration below the
 stock implies dilution, while undiluted stock bypasses heated mixing.
 
-## Current recommendation — December 13, 2026
+## Current recommendation — December 13, 2026, after the run17 result
 
-Use this section to choose the next condition. The dated records below describe earlier decisions.
-The operator started the loop after reporting a revised aspiration strategy.
-Checked-in revision 1d86874f commands the V1 pure-NMP dilution draw at 100 uL/s (previously
-200 uL/s) and retains the viscous stock draw at 3 uL/s with the 30 s pause now before lifting
-the submerged tip. The nominal transfers are 151 uL of pure NMP and 849 uL of 21 wt% stock.
-The final mixed-solution draw is a separate step. These are commanded settings and volumes.
-The loaded OT-2 revision and actual delivered volumes are unverified. A slower solvent draw
-and extra settling time before lifting could improve pickup and coverage. A single trial of
-both changes can assess whether the procedure yields a usable film. It cannot identify which
-change mattered, measure the transferred volumes, or show manufacturing reproducibility.
+**Hold the campaign. Run17 used the one V1 verification and no further condition is eligible
+on the saved evidence.** On a replay of run17, respond in plain text with the failed coverage
+check, the procedure uncertainty and the hold. Emit no JSON object, example or placeholder.
+The existing parser raises ValueError on a hold. The 03:34:45 Toronto log records that error
+after results were attached, with no recommendation saved and no run18 request.
 
-**Run17 is the one V1 verification already requested.** The December 13 log shows that the
-operator's restart recovered run16, used template commit c5efb7da, and submitted V1. At
-00:53:14 Toronto time the robot service acknowledged request 9ab35a89-fb66-4534-ad35-ff7c8334a848
-with duplicate=False, and the host had started recording for run17. No saved run17 result
-was available at this review. Acknowledgment establishes acceptance; physical completion
-and the loaded OT-2 revision remain unverified. The one-time V1 instruction is consumed.
-Do not submit or recommend a duplicate while waiting for its result.
+The acknowledged V1 request 9ab35a89-fb66-4534-ad35-ff7c8334a848 completed as one cast with
+baseline specimens 193-196 and test sites 197-200. The 03:11:12 quality image and the final
+03:32:46 image both show exposed support across most of the measurement aperture, with
+material restricted to the lower edge. All four sites have no-membrane thickness readings
+(mean -3.73 +/- 3.33 um) and all four fits fail for insufficient data. The negative readings
+are failed thickness estimates. E, F and toe/BP1 sensitivity are unavailable. This is a
+coverage failure under the operator's image rule. A short pickup, loss in transfer or
+deposition, and coupon placement remain unresolved possibilities.
 
-The request fixes all V1 settings: 18.0 wt% PrimoSpire from 21 wt% stock using pure NMP
-dilution, zero additive and no cosolvent, 65 C mixing, 10 mm/s casting, N2 commanded on for
-90 s, water first bath at 12 C for 1,800 s with zero added solvent, and a separate 30-minute
-second bath. Run16 had broad exposed support, 115.31 +/- 27.73 um thickness and two passing
-sites out of four (within-film E=821.89 +/- 402.05 bar and F=0.21751 +/- 0.06341), with one
-BP1-suspect fit. Run15 had poor coverage despite three passing fits, and run14 gave no usable
-membrane. Treat poor coverage as the operator's image-based indicator of insufficient
-deposition. Actual aspiration volumes and the cause remain unknown. These older casts
-supply no controlled estimate of a recipe effect under the revised procedure.
+The saved recipe matches V1: 18 wt% PrimoSpire from the 21 wt% stock, pure NMP dilution,
+zero additive, no cosolvent, 65 C mixing, 10 mm/s, N2 commanded on for 90 s, and a
+water first bath at 12 C for 1,800 s with zero added solvent. The second bath is a separate
+30-minute step. Coupon RH was 5.51% at 24.17 C and ambient RH was 24.55% at 23.69 C.
+Keep commanded N2, operator-confirmed supply, actual delivery and measured RH distinct.
 
-When the linked run17 result is saved, evaluate its
-final image, credible thickness, at least two stable paired fits from covered test sites,
-and whether toe correction or a suspect BP1 changes the interpretation. Use prior failure
-images as context. Keep measured RH, commanded N2, operator-confirmed supply, actual gas
-delivery and aspiration procedure provenance distinct. If this cast passes and the same
-revised aspiration procedure can be held for the comparison, it is a provisional baseline.
-Choose one first-bath contrast at 14 C, keeping every other V1 setting fixed. Do not treat
-earlier 14 C casts as controlled comparisons across aspiration procedures. Increased
-collapse space and interrupted solid load paths predict E down and possibly F up. Enhanced
-solvent extraction with near-unchanged structure predicts E up and F near unchanged; the
-actual F direction remains open. An E decrease with an F increase is a trade-off. A robust
-gain in one objective with the other preserved is a candidate for one independent confirmation
-when confirmation could change selection. Small, mixed, unusable or fit-sensitive results end
-this temperature branch. This branch does not automatically reopen 19 wt% or 60 s prebath.
+The robot protocol log commands 151 uL of pure NMP and 849 uL of polymer stock. Relative to
+run16, the logged stock addition-to-lift-marker interval increased from 318 to 349 s, and
+the solvent interval from 3 to 4 s. The shifts are consistent with checked-in revision
+1d86874f (30 s pause before stock-tip lift at 3 uL/s; solvent rate 200 to 100 uL/s), with
+move overhead and timestamp resolution in both intervals. Treat the timing as indirect
+evidence of the intended procedure. The loaded revision and actual transfer volumes remain
+unverified. Coverage failed in this cast and run16 was also unsuitable as a baseline.
+Run15 had poor coverage despite three passing fits and run14 had no usable membrane.
 
-If the verification fails the quality checks, stop same-condition attempts and report the
-failed check. If it is usable but its preparation cannot be matched, report the missing
-provenance and hold the temperature comparison. If a selected follow-up is already pending,
-wait for its result. When holding, reply in plain text with the reason and emit no JSON
-object, placeholder recipe, or example. The current loop requires JSON to continue and may
-report its no-parameter ValueError on a hold. The output format below applies only when a new
-cast is eligible; a parameter object always authorizes submission.
+**Next decision:** Ask what procedure was executed and what observation can discriminate
+short stock or solvent pickup from loss during final transfer, deposition or placement.
+If the revised procedure was absent, documented deployment may justify a targeted check.
+If it was used, require new operator evidence about a specific correctable cause before
+considering any repeat. A verification must have decision value and a stopping rule.
+Defer the 14 C bath contrast until a V1 cast gives covered test sites, credible thickness
+and stable paired E/F fits under a procedure that can be matched. Warming could lower E
+and possibly raise F through increased collapse space, or increase E with little F change
+through enhanced extraction. The F direction remains open. Run17 cannot test either
+mechanism. Do not reopen concentration or prebath exploration based on this result.
 
 ## Historical evidence and earlier decisions
 
