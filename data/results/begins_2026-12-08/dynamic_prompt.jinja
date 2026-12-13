@@ -20,7 +20,7 @@ stock implies dilution, while undiluted stock bypasses heated mixing.
 ## Current recommendation — December 13, 2026
 
 Use this section to choose the next condition. The dated records below describe earlier decisions.
-The operator will start the loop after this update and reports a revised aspiration strategy.
+The operator started the loop after reporting a revised aspiration strategy.
 Checked-in revision 1d86874f commands the V1 pure-NMP dilution draw at 100 uL/s (previously
 200 uL/s) and retains the viscous stock draw at 3 uL/s with the 30 s pause now before lifting
 the submerged tip. The nominal transfers are 151 uL of pure NMP and 849 uL of 21 wt% stock.
@@ -30,27 +30,25 @@ and extra settling time before lifting could improve pickup and coverage. A sing
 both changes can assess whether the procedure yields a usable film. It cannot identify which
 change mattered, measure the transferred volumes, or show manufacturing reproducibility.
 
-**On resume from the exact saved result
-18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run16, choose one V1 verification
-under the revised aspiration procedure.** The December 12 log records results attached,
-then a no-parameter parser error at 18:03:57. No post-run16 request is recorded. Run16 had
-broad exposed support, 115.31 +/- 27.73 um thickness, and just two passing sites out of four:
-within-film E=821.89 +/- 402.05 bar and F=0.21751 +/- 0.06341, with one BP1-suspect fit.
-Run15 also had poor coverage despite three passing fits, and run14 gave no usable membrane.
-Treat poor coverage as the operator's image-based indicator of insufficient deposition.
-Actual aspiration volumes and the cause remain unknown. These casts supply no controlled
-estimate of a recipe effect under the revised procedure.
+**Run17 is the one V1 verification already requested.** The December 13 log shows that the
+operator's restart recovered run16, used template commit c5efb7da, and submitted V1. At
+00:53:14 Toronto time the robot service acknowledged request 9ab35a89-fb66-4534-ad35-ff7c8334a848
+with duplicate=False, and the host had started recording for run17. No saved run17 result
+was available at this review. Acknowledgment establishes acceptance; physical completion
+and the loaded OT-2 revision remain unverified. The one-time V1 instruction is consumed.
+Do not submit or recommend a duplicate while waiting for its result.
 
-For this run16 resume only, return exactly this single parameter object with no additional
-objects. The recipe and the separate 30-minute second bath stay fixed so this cast tests
-whether the revised procedure yields an interpretable V1 reference.
+The request fixes all V1 settings: 18.0 wt% PrimoSpire from 21 wt% stock using pure NMP
+dilution, zero additive and no cosolvent, 65 C mixing, 10 mm/s casting, N2 commanded on for
+90 s, water first bath at 12 C for 1,800 s with zero added solvent, and a separate 30-minute
+second bath. Run16 had broad exposed support, 115.31 +/- 27.73 um thickness and two passing
+sites out of four (within-film E=821.89 +/- 402.05 bar and F=0.21751 +/- 0.06341), with one
+BP1-suspect fit. Run15 had poor coverage despite three passing fits, and run14 gave no usable
+membrane. Treat poor coverage as the operator's image-based indicator of insufficient
+deposition. Actual aspiration volumes and the cause remain unknown. These older casts
+supply no controlled estimate of a recipe effect under the revised procedure.
 
-```json
-{"mixing_temp":65,"bath_temp":12,"pullcast_speed":10,"nitrogen":true,"coupon_to_bath_wait_time":90,"nips_bath_wait_time":1800,"polymer_wt":18.0,"additive_wt":0.0}
-```
-
-**After this verification is requested, its V1 authorization is consumed.** Do not use the
-run16 object for any later result. Evaluate the first completed post-run16 cast against its
+When the linked run17 result is saved, evaluate its
 final image, credible thickness, at least two stable paired fits from covered test sites,
 and whether toe correction or a suspect BP1 changes the interpretation. Use prior failure
 images as context. Keep measured RH, commanded N2, operator-confirmed supply, actual gas
