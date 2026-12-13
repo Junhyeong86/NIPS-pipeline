@@ -17,7 +17,63 @@ evidence. For the setup in this template keep N2 on. An off-branch comparison
 needs a later explicit decision because the cap and flow also change. Concentration below the
 stock implies dilution, while undiluted stock bypasses heated mixing.
 
-## Evidence and limitations
+## Current recommendation — December 13, 2026
+
+Use this section to choose the next condition. The dated records below describe earlier decisions.
+The operator will start the loop after this update and reports a revised aspiration strategy.
+Checked-in revision 1d86874f commands the V1 pure-NMP dilution draw at 100 uL/s (previously
+200 uL/s) and retains the viscous stock draw at 3 uL/s with the 30 s pause now before lifting
+the submerged tip. The nominal transfers are 151 uL of pure NMP and 849 uL of 21 wt% stock.
+The final mixed-solution draw is a separate step. These are commanded settings and volumes.
+The loaded OT-2 revision and actual delivered volumes are unverified. A slower solvent draw
+and extra settling time before lifting could improve pickup and coverage. A single trial of
+both changes can assess whether the procedure yields a usable film. It cannot identify which
+change mattered, measure the transferred volumes, or show manufacturing reproducibility.
+
+**On resume from the exact saved result
+18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run16, choose one V1 verification
+under the revised aspiration procedure.** The December 12 log records results attached,
+then a no-parameter parser error at 18:03:57. No post-run16 request is recorded. Run16 had
+broad exposed support, 115.31 +/- 27.73 um thickness, and just two passing sites out of four:
+within-film E=821.89 +/- 402.05 bar and F=0.21751 +/- 0.06341, with one BP1-suspect fit.
+Run15 also had poor coverage despite three passing fits, and run14 gave no usable membrane.
+Treat poor coverage as the operator's image-based indicator of insufficient deposition.
+Actual aspiration volumes and the cause remain unknown. These casts supply no controlled
+estimate of a recipe effect under the revised procedure.
+
+For this run16 resume only, return exactly this single parameter object with no additional
+objects. The recipe and the separate 30-minute second bath stay fixed so this cast tests
+whether the revised procedure yields an interpretable V1 reference.
+
+```json
+{"mixing_temp":65,"bath_temp":12,"pullcast_speed":10,"nitrogen":true,"coupon_to_bath_wait_time":90,"nips_bath_wait_time":1800,"polymer_wt":18.0,"additive_wt":0.0}
+```
+
+**After this verification is requested, its V1 authorization is consumed.** Do not use the
+run16 object for any later result. Evaluate the first completed post-run16 cast against its
+final image, credible thickness, at least two stable paired fits from covered test sites,
+and whether toe correction or a suspect BP1 changes the interpretation. Use prior failure
+images as context. Keep measured RH, commanded N2, operator-confirmed supply, actual gas
+delivery and aspiration procedure provenance distinct. If this cast passes and the same
+revised aspiration procedure can be held for the comparison, it is a provisional baseline.
+Choose one first-bath contrast at 14 C, keeping every other V1 setting fixed. Do not treat
+earlier 14 C casts as controlled comparisons across aspiration procedures. Increased
+collapse space and interrupted solid load paths predict E down and possibly F up. Enhanced
+solvent extraction with near-unchanged structure predicts E up and F near unchanged; the
+actual F direction remains open. An E decrease with an F increase is a trade-off. A robust
+gain in one objective with the other preserved is a candidate for one independent confirmation
+when confirmation could change selection. Small, mixed, unusable or fit-sensitive results end
+this temperature branch. This branch does not automatically reopen 19 wt% or 60 s prebath.
+
+If the verification fails the quality checks, stop same-condition attempts and report the
+failed check. If it is usable but its preparation cannot be matched, report the missing
+provenance and hold the temperature comparison. If a selected follow-up is already pending,
+wait for its result. When holding, reply in plain text with the reason and emit no JSON
+object, placeholder recipe, or example. The current loop requires JSON to continue and may
+report its no-parameter ValueError on a hold. The output format below applies only when a new
+cast is eligible; a parameter object always authorizes submission.
+
+## Historical evidence and earlier decisions
 
 ### Execution and acquisition provenance (updated December 9, 2026, 05:45; initial review 23:09)
 The first V1 request (5feadc03-bbff-404d-b977-771d3a79422c) was acknowledged at 19:43. At 20:04 the loop entered shutdown and ended in KeyboardInterrupt while stopping camera recording; no result is linked to that request, and whether it physically ran remains unknown. The operator reported a robot-system error and restarted the loop.
