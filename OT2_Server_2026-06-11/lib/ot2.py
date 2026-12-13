@@ -60,6 +60,7 @@ conf = {
 
                 "non-viscous": {
                     "asp_rate": 200, "asp_delay": 0.1, "asp_with": 10,
+                    "solvent_asp_rate": 100,
                     "disp_rate": 400, "disp_delay": 0.1, "disp_air_delay": 0, "disp_with": 10, "blowout_rate": 1000,
                     "mix_asp_rate": 200, "mix_disp_rate": 400, "mix_delay": 0.1, "mix_times": 10, "mix_vol": 820,
                     "air_gap": 10},
@@ -213,6 +214,8 @@ class OT2:
         if (for_mixing):
             asp_rate = self.var[viscosity]["mix_asp_rate"]
             bot_adj = 4
+        elif not viscous and (slot_no, well_no) == (solvent_slot_no, solvent_well_no):
+            asp_rate = self.var[viscosity]["solvent_asp_rate"]
         if (position != "bottom"): # elevated, if we have more settings next time use a map
             bot_adj += 3 # used to be 7
 
@@ -223,14 +226,23 @@ class OT2:
             z = self.var["positional"]["bot_margin_general"] + bot_adj
 
         self.pipette.aspirate(vol, rate=asp_rate, location=well.bottom(z=z))
-        
-        if (not for_mixing and lift_after_aspirate):
+
+        aspiration_delay = self.var[viscosity]["asp_delay"]
+        lift = not for_mixing and lift_after_aspirate
+        settle_before_lift = (
+            lift and viscous and (slot_no, well_no) == (solution_slot_no, solution_well_no)
+        )
+        if settle_before_lift:
+            self.protocol.delay(aspiration_delay)
+
+        if lift:
             top_offset = 0
             if debug_bypass == 1:
                   top_offset = 0
             print("entered if statement!!!")
             self.pipette.move_to(well.top(z=top_offset), speed = self.var[viscosity]["asp_with"])
-        self.protocol.delay(self.var[viscosity]["asp_delay"])
+        if not settle_before_lift:
+            self.protocol.delay(aspiration_delay)
            
     
     def _dispense(self, slot_no, well_no, vol, viscous: bool = True, for_mixing: bool = False, blow_out: bool = True, \
