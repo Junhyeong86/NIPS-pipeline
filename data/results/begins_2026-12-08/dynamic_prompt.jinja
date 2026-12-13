@@ -52,45 +52,65 @@ intervals as run17. These timings support unchanged solvent-flow and stock-pause
 but do not identify installed source heights or actual volumes. Treat low uptake, delivery,
 wetting, formation and later handling as possibilities.
 
-### Accepted 17 wt% cast on the run18 resume
+### Completed 17 wt% at 12 C and accepted 14 C comparison
 
-The next test asks whether a more dilute solution yields a usable cast on today's hardware.
-Select 17.0 wt% with the other V1 settings fixed. The recipe calculator commands 799 uL
-of the same 21 wt% stock and 201 uL pure NMP for the nominal 1 mL, compared with 849/151 uL
-for 18 wt%. Less stock is requested and the more dilute mixed solution may flow or spread
-more readily. Stock viscosity is unchanged. Less polymer can also change film formation
-or lower the modulus, and concentration can affect E and F independently of transfer.
-The selected dry N2-on 17 wt% warm-start observations at 10 and 15 C/90 s/1,800 s give
-about 523-640 bar and F=0.263-0.301. These are screened historical rows under differing
-preparation and bath conditions. They show feasibility in the neighborhood, with no
-controlled 12 C performance expectation.
+The 15:49:41 request 7e1d8d71-d5ce-41da-920f-a3b9dca15aa2 completed as
+17-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s. Baseline specimens 209-212
+pair with test sites 213-216. Commanded settings match the planned 17 wt% recipe and
+the log records 799 uL stock and 201 uL pure NMP. Installed source heights and
+delivered volume remain unknown. Coupon RH was 6.39% at 24.19 C and ambient RH
+31.25% at 23.74 C. N2 was commanded on for 90 s. Keep the observed readings, actual
+gas delivery and operator supply context distinct.
 
-The operator's restart recovered run18 using prompt revision 8b1095bc. At 15:49:41 Toronto
-on December 13 the robot service acknowledged the 17 wt% request
-7e1d8d71-d5ce-41da-920f-a3b9dca15aa2 with duplicate=False and recording began for
-17-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s. The run18 checkpoint records
-next_run_submitted. The accepted recipe uses 65 C mixing, 10 mm/s, 90 s commanded N2 and
-the 12 C, 1,800 s water first bath, with the existing stock and material settings and
-separate second bath. The launch record leaves physical completion and delivered volumes
-unverified. The 17 wt% selection has been consumed. Use the linked result when saved and
-issue no duplicate or fallback to that recipe.
+In the final 18:30:02 image the film spans top to bottom and all four test impressions
+are on the membrane. Both side margins have exposed metal. The 18:06:55 report flags a
+left-side fold, away from the visible marks. The film was only partially covering across
+the aperture. Thickness across sites is 141.48 +/- 6.67 um. Two sites pass: sample 213
+(E=434.39 bar, F=0.42880, score 88) and 215 (E=590.25 bar, F=0.30158, score 87,
+BP1-suspect). Samples 214 and 216 failed early plateau checks, with scores 69 and 57.
+The post-discard mean is E=512.32 +/- 77.93 bar and F=0.36519 +/- 0.06361 across the
+two sites. Toe subtraction is off and shifts are zero. Excluding the BP1-suspect site
+leaves only sample 213 and materially shifts E and F. The saved values describe one
+film. Treat this as a provisional and fit-sensitive anchor. More sites passed than
+18 wt% run18 (two versus one), which supports continuing this neighborhood. Neither
+an aspiration improvement nor a concentration effect on E/F is established.
 
-Evaluate coverage at the test sites, credible thickness, usable paired E/F and whether toe
-or BP1 handling changes interpretation. Keep the result descriptive if location quality,
-coverage or comparability is weak. If 17 wt% at 12 C provides a usable reference, select
-one matched 14 C bath contrast at 17 wt% with other settings fixed. Increased collapse
-space could lower E and raise F; more complete extraction could raise E with little F
-change. Neither sign is established under the current process. If 17 wt% at 12 C remains
-unusable and the evidence does not identify an obvious transfer loss, choose 17 wt% at 15 C
-once to test a nearby bath condition with usable historical precedents. If well-linked
-footage instead clearly shows continued short delivery before immersion, prefer one further
-concentration contrast at 16.5 wt% with the 12 C bath to test sensitivity to dilution.
-Use the evidence to distinguish those choices. Do not repeat an unusable recipe without
-a distinct, decision-changing reason. End the chosen diagnostic branch if the follow-up
-also fails to give usable evidence. Then use the strongest remaining different, feasible
-historical neighborhood that can answer a new question. If no useful branch remains, state
-a definite scientific stop. Every new cast needs a question and stopping rule. Independent
-confirmation is appropriate when a consequential gain could change selection.
+At 18:33:43 Toronto on December 13 the robot service acknowledged the 17 wt%, 14 C
+comparison 0fcf3836-969d-4947-9a2f-fdf0c6d5e17d, duplicate=False. The saved
+recommendation changes only the first-bath temperature to 14 C. This request is already
+submitted. The preceding LLM narrative incorrectly called the completed 12 C result
+pending. The local results above establish completion and supersede that narrative.
+The new 14 C decision must use its linked measurements when they appear in the inputs.
+
+**Use the newest completed current-campaign row in the supplied observations before
+choosing another condition.** Match its full condition name, timestamps, result and image
+report. Any statement in this template about a submitted cast is a status at the time of
+writing. A newer saved result takes precedence. Treat a JSON object as an immediate recipe
+selection. Never return a pending condition, placeholder or conditional recipe object.
+
+### Use the 14 C result to choose the next recipe
+
+If the 14 C result is interpretable, compare only covered sites with valid fits, preferring
+matched passing positions for the descriptive comparison. Check whether the conclusion
+depends on the 12 C BP1-suspect site or on the average-curve fit. Increased collapse space
+could lower E and raise F; enhanced solvent extraction could raise E with little change in F.
+The historical 17 wt% N2-on records around 10-15 C include higher E at 15 C but vary in
+preparation and fitted F; they do not establish the direction here. A robust gain in one
+objective with the other preserved and adequate coverage makes a repeat of the 14 C
+candidate useful if it can change selection. Stop confirmation if that gain disappears or
+if quality is poor.
+
+If the 14 C cast is unusable, the effects are small, conflicting or fit-sensitive, or
+there is an E/F trade-off with no robust joint gain, end this temperature branch and
+select one 17.5 wt% at 12 C under the remaining V1 settings. This asks whether an
+intermediate solids fraction can retain usable coverage and improve the E/F balance over
+the 17 wt% reference. Historical dry 17.5 wt% films, including a 10 C/90 s/1,800 s case
+with about E=421 bar and F=0.323, establish nearby feasibility but offer no assurance
+of a gain. If compelling footage shows short prebath delivery at 17 wt%, a lower
+16.5 wt% test at 12 C has greater diagnostic value than increasing concentration.
+Keep hardware and chemistry settings fixed, choose one condition on actual results,
+and record what could make a further test useful. Do not repeat a technically unusable
+recipe without a separate question that could change selection.
 
 ### Run17 evidence before the lower-height verification
 
