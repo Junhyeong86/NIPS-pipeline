@@ -12,6 +12,8 @@ the current file layout as of 2026-08-13).
 
 ## Repo layout
 
+The [membrane SDL thesis chapter](thesis/chapters/membrane-sdl/README.txt) contains the standalone chapter and supplement, the archived film selection, and the analyses behind its figures.
+
 ```
 src/pipeline/     main pipeline: run_loop.py (entry point), curve_segmentation.py,
                    master_processing.py, activeLearning_29.py, llm_context.py,

@@ -109,7 +109,7 @@ def export_notebook_warm_start(frame, notebook_name, *, root=ROOT, settings=None
     if not {'screened_position_count', 'good_fit_position_count'}.issubset(frame):
         raise ValueError('Rerun the notebook position screen before exporting canonical warm-start data.')
     counts = frame['good_fit_position_count']
-    if not (counts.ge(2) & counts.eq(frame['screened_position_count'])).fillna(False).all():
+    if frame.empty or not (counts.ge(2) & counts.eq(frame['screened_position_count'])).fillna(False).all():
         raise ValueError('Each exported film must have at least two reviewed positions with Good Fit=True.')
     output = Path(root) / 'data' / 'warm_start' / NOTEBOOK_OUTPUTS[notebook_name]
     metadata = {'notebook': 'EVALUATE/' + notebook_name,
@@ -123,7 +123,7 @@ def export_notebook_warm_start(frame, notebook_name, *, root=ROOT, settings=None
     }
     return export_warm_start(
         frame, output,
-        selection_description=f'Exact selected rows from {notebook_name}; no additional export filters.',
+        selection_description=f'Position-reviewed films from {notebook_name}, with their reviewed punch statistics.',
         chemistry_verified=(notebook_name == 'primospire_nmp_campaign_trends.ipynb'
                             and frame['chemistry'].eq('Primospire / NMP').all()),
         selection_metadata=metadata)

@@ -16,6 +16,7 @@ reused without copying notebook cells.
 from __future__ import annotations
 
 import argparse
+import json
 import math
 import re
 from pathlib import Path
@@ -42,6 +43,23 @@ DEFAULT_PROPERTIES = (
 )
 
 _SPECIMEN_TIMESTAMP = re.compile(r"(\d{8})_(\d{6})")
+
+
+def dynamic_campaigns(results_root: Path, polymer: str, solvent: str) -> list[str]:
+    """Find measured dynamic campaigns for the recorded polymer/solvent pair."""
+    campaigns = []
+    for path in sorted(results_root.glob("begins_*/agg.csv")):
+        key = path.parent.name.removeprefix("begins_")
+        suggestion = path.with_name("initial_suggestion.json")
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", key) or not suggestion.is_file():
+            continue
+        record = json.loads(suggestion.read_text(encoding="utf-8-sig"))
+        material = record.get("next_params", {})
+        if (record.get("search_mode") == "dynamic"
+                and str(material.get("polymer_type")).casefold() == polymer.casefold()
+                and str(material.get("solvent_type")).casefold() == solvent.casefold()):
+            campaigns.append(key)
+    return campaigns
 
 
 def base_condition(name: object) -> str:

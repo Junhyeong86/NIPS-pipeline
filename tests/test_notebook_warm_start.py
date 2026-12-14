@@ -2,6 +2,7 @@
 import hashlib
 import json
 from pathlib import Path
+import shutil
 import sys
 import tempfile
 import unittest
@@ -16,6 +17,36 @@ from notebook_selection import load_notebook_selection, NOTEBOOK_OUTPUTS
 
 
 class NotebookWarmStartTests(unittest.TestCase):
+    def test_stock_changes_follow_the_material_and_nine_am_rollover(self):
+        for book, polymer, solvent, previous, change, campaign in [
+            ("campaign_trends.ipynb", "Polysulfone", "PolarClean", "2026-10-05", "2026-11-05", "2026-10-15"),
+            ("primospire_nmp_campaign_trends.ipynb", "Primospire", "NMP", "2026-10-29", "2026-12-02", "2026-10-30"),
+        ]:
+            with self.subTest(polymer=polymer), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                (root / "EVALUATE").mkdir()
+                shutil.copy(ROOT / "EVALUATE" / book, root / "EVALUATE" / book)
+                results = root / "data/results"
+                for key in ["2026-09-10-exploration-mode", "2026-09-30", campaign, change]:
+                    source = results / ("begins_" + key)
+                    source.mkdir(parents=True)
+                    pd.DataFrame(columns=["name", "Strain at 50 bar", "Trial", "Good Fit"]).to_csv(
+                        source / "reps.csv", index=False)
+                (source / "initial_suggestion.json").write_text(json.dumps({
+                    "search_mode": "dynamic", "next_params": {"polymer_type": polymer, "solvent_type": solvent}}))
+                params = dict(polymer_type=polymer, solvent_type=solvent, polymer_wt=17, additive_wt=0,
+                              nitrogen=True, coupon_to_bath_wait_time=120,
+                              **{"Thickness Mean": 100., "Strain at 50 bar Mean": .2, "Strain at 50 bar SD": .02, "CV Mean": .1,
+                                 "Elastic Modulus Mean": 120., "Pore Fraction Mean": .4,
+                                 "Yield Strength Mean": 32., "Slope Plateau Mean": 23., "Creep Strain Mean": .1})
+                old = results / ("begins_" + campaign)
+                pd.DataFrame([dict(params, name="prior", date=change + " 09:00:00")]).to_csv(old / "agg.csv", index=False)
+                pd.DataFrame([dict(params, name="new", date=change + " 09:00:01")]).to_csv(source / "agg.csv", index=False)
+                films, _ = load_notebook_selection(book, root, quiet=True, stage="aggregate")
+                self.assertEqual(films.stock_solution_prepared.tolist(), list(pd.to_datetime([previous, change])))
+                self.assertEqual(films.polymer_solution_age_days.tolist(),
+                                 [(pd.Timestamp(change) - pd.Timestamp(previous)).days - 1, 0])
+
     def test_serializer_has_no_hidden_date_strain_dedup_or_bath_filters(self):
         rows = []
         for i, (campaign, strain, bath) in enumerate([
@@ -49,10 +80,10 @@ class NotebookWarmStartTests(unittest.TestCase):
                 with patch('matplotlib.pyplot.subplots', side_effect=AssertionError('No plots should run')):
                     selected, settings = load_notebook_selection(name, quiet=True)
                 notebook = json.loads((ROOT / 'EVALUATE' / name).read_text(encoding='utf-8'))
-                marker = '# Keep AL warm-start history identical to the data selected for these plots.'
+                marker = '# Optional export of the position-reviewed cohort to canonical warm-start files.'
                 source = next(''.join(c['source']) for c in notebook['cells']
                               if c['cell_type'] == 'code' and marker in ''.join(c['source']))
-                namespace = dict(settings, campaign_detailed=selected, repo_root=Path(tmp))
+                namespace = dict(settings, reviewed_campaign=selected, repo_root=Path(tmp), EXPORT_WARM_START=True)
                 exec(source.split(marker, 1)[1], namespace)
                 path = Path(tmp) / 'data/warm_start' / output
                 exported = pd.read_csv(path, float_precision='round_trip')

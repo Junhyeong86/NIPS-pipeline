@@ -90,7 +90,7 @@ def refresh():
         namespace = {'display': lambda *args: None}
         for index in [1, 3]:
             exec(compile(''.join(notebook['cells'][index]['source']), name, 'exec'), namespace)
-        detailed, _ = load_notebook_selection(name, quiet=True)
+        detailed, _ = load_notebook_selection(name, quiet=True, stage='trends')
         namespace['campaign_detailed'] = detailed
         repeat = next(c for c in notebook['cells'] if ''.join(c['source']).startswith('import campaign_repeatability'))
         exec(compile(''.join(repeat['source']), name, 'exec'), namespace)
