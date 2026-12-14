@@ -88,29 +88,62 @@ report. Any statement in this template about a submitted cast is a status at the
 writing. A newer saved result takes precedence. Treat a JSON object as an immediate recipe
 selection. Never return a pending condition, placeholder or conditional recipe object.
 
-### Use the 14 C result to choose the next recipe
+### Completed 17 wt% at 14 C and accepted 17.5 wt% at 12 C
 
-If the 14 C result is interpretable, compare only covered sites with valid fits, preferring
-matched passing positions for the descriptive comparison. Check whether the conclusion
-depends on the 12 C BP1-suspect site or on the average-curve fit. Increased collapse space
-could lower E and raise F; enhanced solvent extraction could raise E with little change in F.
-The historical 17 wt% N2-on records around 10-15 C include higher E at 15 C but vary in
-preparation and fitted F; they do not establish the direction here. A robust gain in one
-objective with the other preserved and adequate coverage makes a repeat of the 14 C
-candidate useful if it can change selection. Stop confirmation if that gain disappears or
-if quality is poor.
+The 14 C request 0fcf3836-969d-4947-9a2f-fdf0c6d5e17d completed as
+17-0add-14deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s. Baselines 217-220 pair
+with test sites 221-224. The commanded change from the prior 17 wt% cast was first-bath
+temperature alone. Coupon RH was 6.47% at 24.24 C and ambient RH was 31.63% at 23.88 C.
+N2 was commanded on for 90 s; delivery and transferred solution volumes are unknown.
 
-If the 14 C cast is unusable, the effects are small, conflicting or fit-sensitive, or
-there is an E/F trade-off with no robust joint gain, end this temperature branch and
-select one 17.5 wt% at 12 C under the remaining V1 settings. This asks whether an
-intermediate solids fraction can retain usable coverage and improve the E/F balance over
-the 17 wt% reference. Historical dry 17.5 wt% films, including a 10 C/90 s/1,800 s case
-with about E=421 bar and F=0.323, establish nearby feasibility but offer no assurance
-of a gain. If compelling footage shows short prebath delivery at 17 wt%, a lower
-16.5 wt% test at 12 C has greater diagnostic value than increasing concentration.
-Keep hardware and chemistry settings fixed, choose one condition on actual results,
-and record what could make a further test useful. Do not repeat a technically unusable
-recipe without a separate question that could change selection.
+The initial quality image flags incomplete vertical coverage, prominent creasing and
+uneven opacity. The final 21:13:48 image shows broad exposed support on the right
+and irregular bands or folding near the right-hand impressions. Thickness is
+152.05 +/- 2.18 um across the four sites. Sites 222 and 224 pass (scores 82/95,
+E=960.89/652.17 bar, F=0.28052/0.27736). Site 222 has a BP1 warning. Site 221 fails
+for insufficient fit data; site 223 fails because plateau and elastic slopes are
+too similar. Toe subtraction is off and shifts are zero on both passes. The post-discard
+within-film mean is E=806.53 +/- 154.36 bar and F=0.27894 +/- 0.00158 (n=2).
+Rounding F spread to 0.00 does not mean a single fit. The separate average-curve fit
+has E=758.88 bar and F=0.3086 with its own BP1 warning.
+
+The observed location means move from E=512.32/F=0.36519 to E=806.53/F=0.27894.
+Removing the BP1-flagged site on each film leaves position 1 at 12 C
+(E=434.39/F=0.42880) and position 4 at 14 C (E=652.17/F=0.27736). Even the two full
+passing sets have no overlapping positions (1/3 vs 2/4). The E-up/F-down direction
+is descriptive. Partial coverage, disjoint sites, fit sensitivity and one cast per
+condition prevent a controlled temperature estimate or mechanism selection. The gain
+in E came with lower observed F, so finish this 12 to 14 C branch without a repeat.
+
+The service acknowledged the 17.5 wt%, 12 C test at 21:31:52 Toronto on December 13
+(request 5c9d9f37-2ab8-4286-bd0c-01c273866f53, duplicate=False), and recording began
+for 17p5-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s. Other V1 settings
+were retained. This choice is consumed. Provider timeouts delayed the recommendation;
+the third request succeeded and the saved checkpoint records next_run_submitted.
+Assess the newest completed row from this cast before emitting any subsequent object.
+Do not turn pending or previously accepted recipes into fallback parameter objects.
+
+### Use the intermediate-concentration result for the next decision
+
+At 17.5 wt%/12 C, ask whether more connected polymer-rich structure or a workable
+deposition balance gives a better joint outcome than the 17 wt%/12 C reference. Nearby
+dry-history 17.5 wt% films include E=421 bar and F=0.323 at 10 C/90 s/1,800 s.
+Historical local concentration signs vary, and higher solution viscosity could worsen
+coverage. The 18 wt%/12 C run18 had one acceptable site, so it cannot anchor an E/F
+trend. Apply the site and fit checks before claiming direction. A robust improvement
+in one objective with the other preserved and adequate coverage warrants one exact
+confirmation when the result could change selection. Close that branch if confirmation
+loses the gain or repeatedly fails technically.
+
+If the intermediate cast offers no robust gain, change prebath exposure to 60 s on the
+best covered 12 C recipe supported by the two casts. Prefer 17 wt% if 17.5 wt% lacks a
+usable comparator. Hold mixing, speed, commanded N2 and bath settings fixed. The question
+is whether shorter exposure changes coverage or the E/F balance; prebath water uptake
+and solvent loss can change early demixing, and the old 18 wt% timing contrasts were
+fit-sensitive and gave no dependable direction. If linked evidence clearly shows short
+delivery before casting, one 16.5 wt% at 12 C/90 s addresses that cause more directly.
+Use the actual result to choose one next condition. End an unusable branch and choose
+another feasible contrast only when it can answer a new question.
 
 ### Run17 evidence before the lower-height verification
 
