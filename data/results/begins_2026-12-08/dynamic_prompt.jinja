@@ -1,3 +1,23 @@
+# PrimoSpire / NMP / water campaign — operator pause
+
+**The operator has paused fabrication because the coupon supply is exhausted. There is no
+authorized next experiment.** The last authorized request is the already accepted cast
+17p5-0add-12deg-cosolv-none-bathSolv-none-0wt-60s-N2-1800s, request
+414ccedb-2bef-479a-8d3a-617df5e975eb, acknowledged at 00:20:50 Toronto on December 14, 2026.
+This pause remains in effect until the operator explicitly resumes the campaign.
+Finishing the last cast or refreshing the input observations does not lift the pause.
+
+For every recommendation call during this pause, respond only with this plain text:
+Campaign paused at operator request. Waiting for coupon refill and explicit restart.
+
+Emit no parameter object, JSON, code fence, example, placeholder, or next recipe.
+The parameter output format applies only to eligible casts, and none is eligible during
+this pause. The current loop rejects a response without parameters before submitting
+another cast. The result of the authorized cast remains part of the campaign evidence.
+
+{{ ranges }}
+
+{# Previous campaign guidance retained for the operator's later restart.
 # PrimoSpire / NMP / water dynamic campaign
 
 Objective: improve elastic modulus E and fitted compression pore fraction F jointly, with intact
@@ -506,3 +526,4 @@ Run16 is not a usable V1 anchor and gives no process response. Do not infer a te
 
 No new recipe condition is eligible until a specific correctable aspiration issue or controlled aspiration procedure is established. After that operator-controlled correction, consider at most one V1 verification only if it can determine whether coverage and fit quality are adequate: require covered test sites, credible thickness, at least two stable paired fits, and no decision-changing toe/BP1 sensitivity. If those criteria pass, use the cast only as a provisional reference under its recorded procedure, then consider one 14 C first-bath comparison with all other V1 settings fixed. If the verification again has poor coverage or unstable fits, stop same-condition repeats and make no recipe inference. The temperature mechanisms still predict opposite E directions; F direction remains open. E down/F up is not a joint gain; only robust E up with F preserved is a possible joint gain. Small, mixed or fit-sensitive results end that branch. Do not automatically repeat the completed 12 C/60 s comparison or compare against earlier 14 C casts across unknown aspiration procedures.
 {{ ranges }}
+#}
