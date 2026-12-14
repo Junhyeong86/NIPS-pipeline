@@ -1,0 +1,515 @@
+[2026-12-13 00:52:52] [master_processing] active branches: ['curve_segmentation', 'image_processing']
+
+[2026-12-13 00:52:57] server listening on 169.254.230.148:8000. Ctrl+C to stop.
+
+[2026-12-13 00:52:57] Recovering incomplete pipeline condition: 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run16
+
+[2026-12-13 00:52:57] 
+[1/5] organising files...
+
+[2026-12-13 00:52:57] [RESUME] continuing existing condition: 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run16
+
+[2026-12-13 00:52:57] [START] condition=18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run16
+
+[2026-12-13 00:52:57] [2/5] processing pipeline for: 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run16
+
+[2026-12-13 00:52:57] [3/5] generating initial report...
+
+[2026-12-13 00:52:57] [4/5] running active learning...
+
+[2026-12-13 00:52:57] [llm] destination=https://openrouter.ai/api/v1/ stage=experimental-report attempt=1/5 timeout=60s
+
+[2026-12-13 00:53:10] [llm] destination=https://openrouter.ai/api/v1/ stage=next-experiment-recommendation attempt=1/5 timeout=60s
+
+[2026-12-13 00:53:13] LLM suggestion: ```json
+{"mixing_temp":65,"bath_temp":12,"pullcast_speed":10,"nitrogen":true,"coupon_to_bath_wait_time":90,"nips_bath_wait_time":1800,"polymer_wt":18.0,"additive_wt":0.0}
+```
+
+[2026-12-13 00:53:13]   JSON result: C:\Users\opentrons\Documents\Auto-Membranes\data\llm_results\llm_result_18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run16.json
+
+[2026-12-13 00:53:13] [5/5] next params: {'mixing_temp': 65, 'bath_temp': 12, 'pullcast_speed': 10, 'nitrogen': True, 'coupon_to_bath_wait_time': 90, 'nips_bath_wait_time': 1800, 'polymer_wt': 18.0, 'additive_wt': 0.0, 'polymer_type': 'Primospire', 'solvent_type': 'NMP', 'cosolvent_type': 'none', 'nips_bath_solvent': 'none', 'nips_bath_solvent_wt_percent': 0.0, 'stock_metadata': {'polymer_stock_wt_percent': 21.0, 'additive_stock_polymer_wt_percent': 17.0, 'additive_stock_additive_wt_percent': 4.0, 'stock_mode': 'two_bottle'}}
+
+[2026-12-13 00:53:13] [CAMERA] Recording start: 2026-12-13/18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run17.mp4
+
+[2026-12-13 00:53:13] [robot] destination=http://169.254.46.48:8000/run stage=submission request_id=9ab35a89-fb66-4534-ad35-ff7c8334a848 attempt=1/3
+
+[2026-12-13 00:53:14] [robot] request_id=9ab35a89-fb66-4534-ad35-ff7c8334a848 stage=acknowledged duplicate=False
+
+[2026-12-13 00:53:14] [DONE] 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run16  elapsed=16.4s
+
+[2026-12-13 00:53:14] server ready — experiment loop active. Ctrl+C to stop.
+
+[2026-12-13 03:11:07] [CAMERA] Snapshot requested; warming up camera.
+
+[2026-12-13 03:11:12] [CAMERA] Snapshot saved: C:\Users\opentrons\Documents\auto-membranes\images\2026-12-13_03-11-12.jpg
+
+[2026-12-13 03:32:41] [CAMERA] Snapshot requested; warming up camera.
+
+[2026-12-13 03:32:46] [CAMERA] Snapshot saved: C:\Users\opentrons\Documents\auto-membranes\images\2026-12-13_03-32-46.jpg
+
+[2026-12-13 03:33:59] [CAMERA] Recording stop: 2026-12-13/18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run17.mp4
+
+[2026-12-13 03:33:59] ── PROTOCOL LOG (Opentrons) ────────────────────────────────────────
+
+[2026-12-13 03:33:59] [2026-12-04 18:42:05] Protocol stdout/stderr log: /var/lib/jupyter/notebooks/2026-06-11/logs/protocol-20261204-184205.log
+
+[2026-12-13 03:33:59] [2026-12-04 18:42:05] Ready to begin experiments.
+
+[2026-12-13 03:33:59] [2026-12-04 19:14:51] [robot] request_id=9ab35a89-fb66-4534-ad35-ff7c8334a848 stage=accepted
+
+[2026-12-13 03:33:59] [2026-12-04 19:14:51] Bath chilling process started.
+
+[2026-12-13 03:33:59] [2026-12-04 19:14:51] Beginning zero tests on coupons.
+
+[2026-12-13 03:33:59] [2026-12-04 19:14:51] Opentrons process started.
+
+[2026-12-13 03:33:59] [2026-12-04 19:14:51] Target: 18 wt% polymer, 0 wt% additive, 1000.00 uL
+
+[2026-12-13 03:33:59] [2026-12-04 19:14:51] Volumes (uL): polymer=849.00, polymer-additive=0.00, solvent=151.00
+
+[2026-12-13 03:33:59] [2026-12-04 19:14:51] Bottle inventory before preparation: {'all_mix_stock': {'remaining_uL': 20000.0, 'dead_volume_uL': 2000.0, 'available_uL': 18000.0}, 'polymer_stock': {'remaining_uL': 18524.0, 'dead_volume_uL': 2000.0, 'available_uL': 16524.0}, 'solvent': {'remaining_uL': 16476.0, 'dead_volume_uL': 2000.0, 'available_uL': 14476.0}, 'solvent_additive_stock': {'remaining_uL': 20000.0, 'dead_volume_uL': 2000.0, 'available_uL': 18000.0}}
+
+[2026-12-13 03:33:59] [2026-12-04 19:14:51] Current bath temperature: 11.99 C.
+
+[2026-12-13 03:33:59] [2026-12-04 19:14:51] Reached target temperature of 12 C.
+
+[2026-12-13 03:33:59] [2026-12-04 19:15:20] Test has started!
+
+[2026-12-13 03:33:59] [2026-12-04 19:17:51] Temperature set to 65.
+
+[2026-12-13 03:33:59] [2026-12-04 19:17:59] Adding 151.00 uL from pure solvent.
+
+[2026-12-13 03:33:59] [2026-12-04 19:18:03] entered if statement!!!
+
+[2026-12-13 03:33:59] [2026-12-04 19:18:49] Adding 849.00 uL from polymer stock.
+
+[2026-12-13 03:33:59] [2026-12-04 19:20:16] Test complete!
+
+[2026-12-13 03:33:59] [2026-12-04 19:20:21] Safe: True
+
+[2026-12-13 03:33:59] [2026-12-04 19:20:21] Recent: True
+
+[2026-12-13 03:33:59] [2026-12-04 19:20:21] Current Time: 1797141524.0649927
+
+[2026-12-13 03:33:59] [2026-12-04 19:20:21] Data Time: 1797141512.4284139
+
+[2026-12-13 03:33:59] [2026-12-04 19:20:21] Age: 11.636578798294067
+
+[2026-12-13 03:33:59] [2026-12-04 19:20:35] Test has started!
+
+[2026-12-13 03:33:59] [2026-12-04 19:24:38] entered if statement!!!
+
+[2026-12-13 03:33:59] [2026-12-04 19:25:20] Test complete!
+
+[2026-12-13 03:33:59] [2026-12-04 19:25:25] Safe: True
+
+[2026-12-13 03:33:59] [2026-12-04 19:25:25] Recent: True
+
+[2026-12-13 03:33:59] [2026-12-04 19:25:25] Current Time: 1797141827.8957214
+
+[2026-12-13 03:33:59] [2026-12-04 19:25:25] Data Time: 1797141816.930461
+
+[2026-12-13 03:33:59] [2026-12-04 19:25:25] Age: 10.96526050567627
+
+[2026-12-13 03:33:59] [2026-12-04 19:25:39] Test has started!
+
+[2026-12-13 03:33:59] [2026-12-04 19:30:28] Test complete!
+
+[2026-12-13 03:33:59] [2026-12-04 19:30:33] Safe: True
+
+[2026-12-13 03:33:59] [2026-12-04 19:30:33] Recent: True
+
+[2026-12-13 03:33:59] [2026-12-04 19:30:33] Current Time: 1797142136.5024462
+
+[2026-12-13 03:33:59] [2026-12-04 19:30:33] Data Time: 1797142125.4284718
+
+[2026-12-13 03:33:59] [2026-12-04 19:30:33] Age: 11.073974370956421
+
+[2026-12-13 03:33:59] [2026-12-04 19:30:47] Test has started!
+
+[2026-12-13 03:33:59] [2026-12-04 19:34:57] aspirate
+
+[2026-12-13 03:33:59] [2026-12-04 19:34:57] 0
+
+[2026-12-13 03:33:59] [2026-12-04 19:34:57] 10
+
+[2026-12-13 03:33:59] [2026-12-04 19:35:36] Test complete!
+
+[2026-12-13 03:33:59] [2026-12-04 19:35:42] Safe: True
+
+[2026-12-13 03:33:59] [2026-12-04 19:35:42] Recent: True
+
+[2026-12-13 03:33:59] [2026-12-04 19:35:42] Current Time: 1797142444.7493112
+
+[2026-12-13 03:33:59] [2026-12-04 19:35:42] Data Time: 1797142433.8067057
+
+[2026-12-13 03:33:59] [2026-12-04 19:35:42] Age: 10.94260549545288
+
+[2026-12-13 03:33:59] [2026-12-04 19:37:16] dispense
+
+[2026-12-13 03:33:59] [2026-12-04 19:37:16] 0
+
+[2026-12-13 03:33:59] [2026-12-04 19:37:16] 10
+
+[2026-12-13 03:33:59] [2026-12-04 19:38:45] aspirate
+
+[2026-12-13 03:33:59] [2026-12-04 19:38:45] 1
+
+[2026-12-13 03:33:59] [2026-12-04 19:38:45] 10
+
+[2026-12-13 03:33:59] [2026-12-04 19:41:04] dispense
+
+[2026-12-13 03:33:59] [2026-12-04 19:41:04] 1
+
+[2026-12-13 03:33:59] [2026-12-04 19:41:04] 10
+
+[2026-12-13 03:33:59] [2026-12-04 19:42:33] aspirate
+
+[2026-12-13 03:33:59] [2026-12-04 19:42:33] 2
+
+[2026-12-13 03:33:59] [2026-12-04 19:42:33] 10
+
+[2026-12-13 03:33:59] [2026-12-04 19:44:51] dispense
+
+[2026-12-13 03:33:59] [2026-12-04 19:44:51] 2
+
+[2026-12-13 03:33:59] [2026-12-04 19:44:51] 10
+
+[2026-12-13 03:33:59] [2026-12-04 19:46:20] aspirate
+
+[2026-12-13 03:33:59] [2026-12-04 19:46:20] 3
+
+[2026-12-13 03:33:59] [2026-12-04 19:46:20] 10
+
+[2026-12-13 03:33:59] [2026-12-04 19:48:39] dispense
+
+[2026-12-13 03:33:59] [2026-12-04 19:48:39] 3
+
+[2026-12-13 03:33:59] [2026-12-04 19:48:39] 10
+
+[2026-12-13 03:33:59] [2026-12-04 19:50:08] aspirate
+
+[2026-12-13 03:33:59] [2026-12-04 19:50:08] 4
+
+[2026-12-13 03:33:59] [2026-12-04 19:50:08] 10
+
+[2026-12-13 03:33:59] [2026-12-04 19:52:26] dispense
+
+[2026-12-13 03:33:59] [2026-12-04 19:52:26] 4
+
+[2026-12-13 03:33:59] [2026-12-04 19:52:26] 10
+
+[2026-12-13 03:33:59] [2026-12-04 19:53:55] aspirate
+
+[2026-12-13 03:33:59] [2026-12-04 19:53:55] 5
+
+[2026-12-13 03:33:59] [2026-12-04 19:53:55] 10
+
+[2026-12-13 03:33:59] [2026-12-04 19:56:14] dispense
+
+[2026-12-13 03:33:59] [2026-12-04 19:56:14] 5
+
+[2026-12-13 03:33:59] [2026-12-04 19:56:14] 10
+
+[2026-12-13 03:33:59] [2026-12-04 19:57:43] aspirate
+
+[2026-12-13 03:33:59] [2026-12-04 19:57:43] 6
+
+[2026-12-13 03:33:59] [2026-12-04 19:57:43] 10
+
+[2026-12-13 03:33:59] [2026-12-04 20:00:01] dispense
+
+[2026-12-13 03:33:59] [2026-12-04 20:00:01] 6
+
+[2026-12-13 03:33:59] [2026-12-04 20:00:01] 10
+
+[2026-12-13 03:33:59] [2026-12-04 20:01:30] aspirate
+
+[2026-12-13 03:33:59] [2026-12-04 20:01:30] 7
+
+[2026-12-13 03:33:59] [2026-12-04 20:01:30] 10
+
+[2026-12-13 03:33:59] [2026-12-04 20:03:49] dispense
+
+[2026-12-13 03:33:59] [2026-12-04 20:03:49] 7
+
+[2026-12-13 03:33:59] [2026-12-04 20:03:49] 10
+
+[2026-12-13 03:33:59] [2026-12-04 20:05:18] aspirate
+
+[2026-12-13 03:33:59] [2026-12-04 20:05:18] 8
+
+[2026-12-13 03:33:59] [2026-12-04 20:05:18] 10
+
+[2026-12-13 03:33:59] [2026-12-04 20:07:37] dispense
+
+[2026-12-13 03:33:59] [2026-12-04 20:07:37] 8
+
+[2026-12-13 03:33:59] [2026-12-04 20:07:37] 10
+
+[2026-12-13 03:33:59] [2026-12-04 20:09:06] aspirate
+
+[2026-12-13 03:33:59] [2026-12-04 20:09:06] 9
+
+[2026-12-13 03:33:59] [2026-12-04 20:09:06] 10
+
+[2026-12-13 03:33:59] [2026-12-04 20:11:40] dispense
+
+[2026-12-13 03:33:59] [2026-12-04 20:11:40] 9
+
+[2026-12-13 03:33:59] [2026-12-04 20:11:40] 10
+
+[2026-12-13 03:33:59] [2026-12-04 20:11:40] 2292.3322529800353
+
+[2026-12-13 03:33:59] [2026-12-04 20:11:40] Cooling mixing module to 25 C before casting.
+
+[2026-12-13 03:33:59] [2026-12-04 20:19:19] Temperature set to 25.
+
+[2026-12-13 03:33:59] [2026-12-04 20:19:19] Waiting 2 minutes at 25 C before casting.
+
+[2026-12-13 03:33:59] [2026-12-04 20:27:34] entered if statement!!!
+
+[2026-12-13 03:33:59] [2026-12-04 20:29:05] Bottle inventory after preparation: {'all_mix_stock': {'remaining_uL': 20000.0, 'dead_volume_uL': 2000.0, 'available_uL': 18000.0}, 'polymer_stock': {'remaining_uL': 17675.0, 'dead_volume_uL': 2000.0, 'available_uL': 15675.0}, 'solvent': {'remaining_uL': 16325.0, 'dead_volume_uL': 2000.0, 'available_uL': 14325.0}, 'solvent_additive_stock': {'remaining_uL': 20000.0, 'dead_volume_uL': 2000.0, 'available_uL': 18000.0}}
+
+[2026-12-13 03:33:59] [2026-12-04 20:29:05] Joined both subprocesses.
+
+[2026-12-13 03:33:59] [2026-12-04 20:29:56] Pullcast complete.
+
+[2026-12-13 03:33:59] [2026-12-04 20:29:56] Nitrogen on.
+
+[2026-12-13 03:33:59] [2026-12-04 20:31:38] Nitrogen off.
+
+[2026-12-13 03:33:59] [2026-12-04 20:31:38] Membrane air data: {'temperature': '24.17', 'humidity': '5.51'}
+
+[2026-12-13 03:33:59] [2026-12-04 20:31:38] Ambient air data: {'temperature': '23.69', 'humidity': '24.55'}
+
+[2026-12-13 03:33:59] [2026-12-04 20:31:50] Membrane sitting in bath for 1800 seconds.
+
+[2026-12-13 03:33:59] [2026-12-04 20:32:01] Nitrogen cap has been put away.
+
+[2026-12-13 03:33:59] [2026-12-04 20:32:17] Ring has been placed on the coupon.
+
+[2026-12-13 03:33:59] [2026-12-04 20:34:56] Cleaning knife
+
+[2026-12-13 03:33:59] [2026-12-04 20:35:56] Knife cleaning finished.
+
+[2026-12-13 03:33:59] [2026-12-04 21:32:50] Initial membrane picture taken.
+
+[2026-12-13 03:33:59] [2026-12-04 21:33:28] Test has started!
+
+[2026-12-13 03:33:59] [2026-12-04 21:38:13] Test complete!
+
+[2026-12-13 03:33:59] [2026-12-04 21:38:19] Safe: True
+
+[2026-12-13 03:33:59] [2026-12-04 21:38:19] Recent: True
+
+[2026-12-13 03:33:59] [2026-12-04 21:38:19] Current Time: 1797149801.7399948
+
+[2026-12-13 03:33:59] [2026-12-04 21:38:19] Data Time: 1797149790.7681658
+
+[2026-12-13 03:33:59] [2026-12-04 21:38:19] Age: 10.971828937530518
+
+[2026-12-13 03:33:59] [2026-12-04 21:38:32] Test has started!
+
+[2026-12-13 03:33:59] [2026-12-04 21:43:14] Test complete!
+
+[2026-12-13 03:33:59] [2026-12-04 21:43:19] Safe: True
+
+[2026-12-13 03:33:59] [2026-12-04 21:43:19] Recent: True
+
+[2026-12-13 03:33:59] [2026-12-04 21:43:19] Current Time: 1797150102.4935448
+
+[2026-12-13 03:33:59] [2026-12-04 21:43:19] Data Time: 1797150091.3397808
+
+[2026-12-13 03:33:59] [2026-12-04 21:43:19] Age: 11.153764009475708
+
+[2026-12-13 03:33:59] [2026-12-04 21:43:33] Test has started!
+
+[2026-12-13 03:33:59] [2026-12-04 21:48:24] Test complete!
+
+[2026-12-13 03:33:59] [2026-12-04 21:48:30] Safe: True
+
+[2026-12-13 03:33:59] [2026-12-04 21:48:30] Recent: True
+
+[2026-12-13 03:33:59] [2026-12-04 21:48:30] Current Time: 1797150412.6463816
+
+[2026-12-13 03:33:59] [2026-12-04 21:48:30] Data Time: 1797150401.6727593
+
+[2026-12-13 03:33:59] [2026-12-04 21:48:30] Age: 10.97362232208252
+
+[2026-12-13 03:33:59] [2026-12-04 21:48:44] Test has started!
+
+[2026-12-13 03:33:59] [2026-12-04 21:53:30] Test complete!
+
+[2026-12-13 03:33:59] [2026-12-04 21:53:35] Safe: True
+
+[2026-12-13 03:33:59] [2026-12-04 21:53:35] Recent: True
+
+[2026-12-13 03:33:59] [2026-12-04 21:53:35] Current Time: 1797150718.4690182
+
+[2026-12-13 03:33:59] [2026-12-04 21:53:35] Data Time: 1797150707.5046215
+
+[2026-12-13 03:33:59] [2026-12-04 21:53:35] Age: 10.964396715164185
+
+[2026-12-13 03:33:59] [2026-12-04 21:54:24] Final membrane picture taken.
+
+[2026-12-13 03:33:59] [2026-12-04 21:54:50] Coupon successfully discarded.
+
+[2026-12-13 03:33:59] [2026-12-04 21:55:36] Done
+
+[2026-12-13 03:33:59] ── END PROTOCOL LOG ───────────────────────────────────────────────
+
+[2026-12-13 03:33:59] 
+[1/5] organising files...
+
+[2026-12-13 03:33:59] Condition already tested. New folder: 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run17
+
+[2026-12-13 03:33:59] [START] condition=18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run17
+
+[2026-12-13 03:33:59] [2/5] processing pipeline for: 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run17
+
+[2026-12-13 03:33:59] ==============================================================================================================
+
+[2026-12-13 03:33:59] Condition: 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run17 | pairs: 4
+
+[2026-12-13 03:34:00] 
+
+------------ NEW REP ---------------
+
+[2026-12-13 03:34:00] Average Standard Deviation: 44.1288408248877
+
+[2026-12-13 03:34:00] Skipping GAM for 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run17 | rep 1 (thickness=-9.2 µm — no membrane)
+
+[2026-12-13 03:34:01] 
+
+------------ NEW REP ---------------
+
+[2026-12-13 03:34:01] Average Standard Deviation: 43.44984965662957
+
+[2026-12-13 03:34:01] Skipping GAM for 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run17 | rep 2 (thickness=-1.5 µm — no membrane)
+
+[2026-12-13 03:34:02] 
+
+------------ NEW REP ---------------
+
+[2026-12-13 03:34:02] Average Standard Deviation: 46.26678327092523
+
+[2026-12-13 03:34:02] Skipping GAM for 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run17 | rep 3 (thickness=-0.7 µm — no membrane)
+
+[2026-12-13 03:34:03] 
+
+------------ NEW REP ---------------
+
+[2026-12-13 03:34:03] Average Standard Deviation: 42.593500458571505
+
+[2026-12-13 03:34:03] Skipping GAM for 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run17 | rep 4 (thickness=-3.5 µm — no membrane)
+
+[2026-12-13 03:34:03] CV (18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run17) [preDiscard]: nan
+
+[2026-12-13 03:34:04] CV (18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run17) [postDiscard]: nan
+
+[2026-12-13 03:34:04]   All fits failed for 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run17 — postDiscard row built from all-discarded reps
+
+[2026-12-13 03:34:09] [3/5] generating initial report...
+
+[2026-12-13 03:34:09] [4/5] running active learning...
+
+[2026-12-13 03:34:09] [llm] destination=https://openrouter.ai/api/v1/ stage=experimental-report attempt=1/5 timeout=60s
+
+[2026-12-13 03:34:28] [llm] destination=https://openrouter.ai/api/v1/ stage=next-experiment-recommendation attempt=1/5 timeout=60s
+
+[2026-12-13 03:34:45] LLM suggestion: ## Status assessment
+
+Run17 is the one accepted V1 verification (request 9ab35a89-fb66-4534-ad35-ff7c8334a848, acknowledged at 00:53:14 December 13). The saved run17 result shows thickness −3.73 µm (no-membrane sentinel), all four fits failed for insufficient data, and the image shows a membrane coupon seated only in the lower portion of the aperture with a large top gap. This is a coverage failure under the operator's image rule.
+
+The one-time V1 instruction is consumed. Run17 failed the quality checks: no membrane across the tested locations, implausible thickness, zero valid paired fits. Per the stated rule: **stop same-condition attempts and report the failed check.**
+
+## Failed check report
+
+Run17 has no usable membrane at the tested locations. The thickness sentinel (−3.73 µm), four insufficient-data fit failures, and the image showing bare metal over the upper aperture all confirm this. The revised aspiration procedure (commit 1d86874f, 100 µL/s NMP draw, 3 µL/s stock draw, 30 s pause before lifting) did not produce a covered film in this cast. Whether the procedure was correctly loaded at runtime remains unverified.
+
+No new recipe condition is eligible. The aspiration problem that has recurred across runs 8–17 (with the exception of run11's partial coverage) has not been resolved by the procedure revision alone. Do not submit another V1 cast automatically.
+
+**Operator action required before the next submission:** confirm whether commit 1d86874f was actually loaded and executed for run17, identify any specific correctable cause for the continued coverage failure, and report whether a further aspiration correction is planned. Only after a specific operator-confirmed correction with a plausible mechanism for improving coverage should another V1 verification be attempted.
+
+No JSON parameter object is returned. The loop requires operator direction before the next cast.
+
+[2026-12-13 03:34:45] [ERROR] 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run17  ValueError: LLM returned no parseable params:
+## Status assessment
+
+Run17 is the one accepted V1 verification (request 9ab35a89-fb66-4534-ad35-ff7c8334a848, acknowledged at 00:53:14 December 13). The saved run17 result shows thickness −3.73 µm (no-membrane sentinel), all four fits failed for insufficient data, and the image shows a membrane cou
+
+[2026-12-13 03:34:45] Pipeline error — loop stopped: LLM returned no parseable params:
+## Status assessment
+
+Run17 is the one accepted V1 verification (request 9ab35a89-fb66-4534-ad35-ff7c8334a848, acknowledged at 00:53:14 December 13). The saved run17 result shows thickness −3.73 µm (no-membrane sentinel), all four fits failed for insufficient data, and the image shows a membrane cou
+
+[2026-12-13 03:34:45] Exception in thread 
+[2026-12-13 03:34:45] Thread-5 (_process_completed_experiment)
+[2026-12-13 03:34:45] :
+[2026-12-13 03:34:45] Traceback (most recent call last):
+[2026-12-13 03:34:45]   File "C:\Users\opentrons\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\threading.py", line 1045, in _bootstrap_inner
+    [2026-12-13 03:34:45] self.run()
+
+[2026-12-13 03:34:45]   File "C:\Users\opentrons\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\threading.py", line 982, in run
+    [2026-12-13 03:34:45] self._target(*self._args, **self._kwargs)
+
+[2026-12-13 03:34:45]   File "C:\Users\opentrons\Documents\Auto-Membranes\src\pipeline\run_loop.py", line 997, in _process_completed_experiment
+    [2026-12-13 03:34:45] _run_pipeline_and_trigger_next(params, protocol_log)
+
+[2026-12-13 03:34:45]   File "C:\Users\opentrons\Documents\Auto-Membranes\src\pipeline\run_loop.py", line 915, in _run_pipeline_and_trigger_next
+    [2026-12-13 03:34:45] llm_new_params = _extract_next_params(params_suggestion)
+
+                     [2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+[2026-12-13 03:34:45] ^
+
+[2026-12-13 03:34:45]   File "C:\Users\opentrons\Documents\Auto-Membranes\src\pipeline\run_loop.py", line 518, in _extract_next_params
+    [2026-12-13 03:34:45] raise ValueError(f"LLM returned no parseable params:\n{raw_text[:300]}")
+
+[2026-12-13 03:34:45] ValueError
+[2026-12-13 03:34:45] : 
+[2026-12-13 03:34:45] LLM returned no parseable params:
+## Status assessment
+
+Run17 is the one accepted V1 verification (request 9ab35a89-fb66-4534-ad35-ff7c8334a848, acknowledged at 00:53:14 December 13). The saved run17 result shows thickness −3.73 µm (no-membrane sentinel), all four fits failed for insufficient data, and the image shows a membrane cou
+
+[2026-12-13 12:08:04] 
+stopping server...
+

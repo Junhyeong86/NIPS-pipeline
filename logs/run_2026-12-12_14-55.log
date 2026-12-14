@@ -1,0 +1,111 @@
+[2026-12-12 14:55:44] [master_processing] active branches: ['curve_segmentation', 'image_processing']
+
+[2026-12-12 14:55:49] server listening on 169.254.230.148:8000. Ctrl+C to stop.
+
+[2026-12-12 14:55:49] Recovering incomplete pipeline condition: 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run15
+
+[2026-12-12 14:55:49] 
+[1/5] organising files...
+
+[2026-12-12 14:55:49] [RESUME] continuing existing condition: 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run15
+
+[2026-12-12 14:55:49] [START] condition=18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run15
+
+[2026-12-12 14:55:49] [2/5] processing pipeline for: 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run15
+
+[2026-12-12 14:55:49] [3/5] generating initial report...
+
+[2026-12-12 14:55:49] [4/5] running active learning...
+
+[2026-12-12 14:55:49] [llm] destination=https://openrouter.ai/api/v1/ stage=experimental-report attempt=1/5 timeout=60s
+
+[2026-12-12 14:56:02] [llm] destination=https://openrouter.ai/api/v1/ stage=next-experiment-recommendation attempt=1/5 timeout=60s
+
+[2026-12-12 14:56:18] LLM suggestion: ## Situation assessment
+
+**Current state:** Run15 is the most recent completed result. It has three passing location fits (E=577.99±71.79 bar, F=0.27801±0.02636, n=3) but poor coverage (top and bottom gaps, non-uniform opacity, wrinkles). Aspiration is image-assessed as insufficient. The parser exception after run15 means no run16 was submitted.
+
+**What the evidence shows across V1 runs 5–15:**
+- Runs with passing fits and credible thickness: run6 (E=726.73, F=0.3041, n=3), run11 (E=587.72, F=0.2490, n=4), run12 (E=746.90, F=0.2377, n=2), run15 (E=577.99, F=0.2780, n=3)
+- Runs with no membrane or sentinel thickness: run7, run14, run2(19wt%)
+- Runs with poor coverage and/or few passing fits: run5, run8, run9, run10, run13
+- Coverage is consistently poor across nearly all current-campaign V1 casts; aspiration is image-assessed as insufficient on most
+
+**What is scientifically eligible:** No new recipe condition is eligible. The aspiration problem is the dominant operational issue. The operator has not confirmed a specific aspiration correction. The loop has repeatedly submitted V1 JSON despite cautionary prose; the instructions are explicit that when no condition is eligible, no JSON parameter object should be returned.
+
+**Decision:** No parameter JSON is returned. The operator must address aspiration before another cast is scientifically interpretable. If the operator confirms a specific aspiration correction (e.g., verified sufficient volume, code change confirmed at runtime), the next eligible cast is one more V1 check under that confirmed procedure. Only after a covered, fit-stable V1 result with confirmed aspiration can a one-factor comparison (14°C first bath, or 19 wt% concentration) be considered.
+
+---
+
+**No JSON parameter object is returned.** Submitting another cast without operator-confirmed aspiration correction would produce another uninterpretable result and waste experimental time. The operator should confirm the aspiration fix before the loop proceeds.
+
+[2026-12-12 14:56:18] [ERROR] 18-0add-12deg-cosolv-none-bathSolv-none-0wt-90s-N2-1800s_run15  ValueError: LLM returned no parseable params:
+## Situation assessment
+
+**Current state:** Run15 is the most recent completed result. It has three passing location fits (E=577.99±71.79 bar, F=0.27801±0.02636, n=3) but poor coverage (top and bottom gaps, non-uniform opacity, wrinkles). Aspiration is image-assessed as insufficient. The parser exce
+
+[2026-12-12 14:56:18] Pipeline error — loop stopped: LLM returned no parseable params:
+## Situation assessment
+
+**Current state:** Run15 is the most recent completed result. It has three passing location fits (E=577.99±71.79 bar, F=0.27801±0.02636, n=3) but poor coverage (top and bottom gaps, non-uniform opacity, wrinkles). Aspiration is image-assessed as insufficient. The parser exce
+
+[2026-12-12 14:56:18] Traceback (most recent call last):
+[2026-12-12 14:56:18]   File "C:\Users\opentrons\Documents\Auto-Membranes\src\pipeline\run_loop.py", line 1122, in <module>
+    [2026-12-12 14:56:18] _start_campaign()
+
+[2026-12-12 14:56:18]   File "C:\Users\opentrons\Documents\Auto-Membranes\src\pipeline\run_loop.py", line 1075, in _start_campaign
+    [2026-12-12 14:56:18] _run_pipeline_and_trigger_next(resume_params, resume_condition=incomplete_condition)
+
+[2026-12-12 14:56:18]   File "C:\Users\opentrons\Documents\Auto-Membranes\src\pipeline\run_loop.py", line 915, in _run_pipeline_and_trigger_next
+    [2026-12-12 14:56:18] llm_new_params = _extract_next_params(params_suggestion)
+
+                     [2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+[2026-12-12 14:56:18] ^
+
+[2026-12-12 14:56:18]   File "C:\Users\opentrons\Documents\Auto-Membranes\src\pipeline\run_loop.py", line 518, in _extract_next_params
+    [2026-12-12 14:56:18] raise ValueError(f"LLM returned no parseable params:\n{raw_text[:300]}")
+
+[2026-12-12 14:56:18] ValueError
+[2026-12-12 14:56:18] : 
+[2026-12-12 14:56:18] LLM returned no parseable params:
+## Situation assessment
+
+**Current state:** Run15 is the most recent completed result. It has three passing location fits (E=577.99±71.79 bar, F=0.27801±0.02636, n=3) but poor coverage (top and bottom gaps, non-uniform opacity, wrinkles). Aspiration is image-assessed as insufficient. The parser exce
+
